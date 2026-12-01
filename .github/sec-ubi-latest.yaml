@@ -4964,6 +4964,7 @@
     CweIDs:
     - CWE-297
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     References:
@@ -4997,6 +4998,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     References:
@@ -5031,6 +5033,7 @@
     CweIDs:
     - CWE-415
     VendorSeverity:
+      azure: 3
       redhat: 3
     CVSS:
       redhat:
@@ -5042,6 +5045,7 @@
     - http://www.openwall.com/lists/oss-security/2026/11/22/11
     - http://www.openwall.com/lists/oss-security/2026/11/22/6
     - http://www.openwall.com/lists/oss-security/2026/11/23/14
+    - https://access.redhat.com/errata/RHBA-2020:4548
     - https://access.redhat.com/errata/RHSA-2026:102781
     - https://access.redhat.com/security/cve/CVE-2026-129975
     - https://bugzilla.redhat.com/show_bug.cgi?id=2574514
@@ -5050,7 +5054,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-129975
     - https://www.cve.org/CVERecord?id=CVE-2026-129975
     PublishedDate: '2026-11-23T16:17:26.243Z'
-    LastModifiedDate: '2026-11-28T03:16:59.97Z'
+    LastModifiedDate: '2026-11-30T12:18:01.84Z'
   - VulnerabilityID: CVE-2026-91403
     PkgID: java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64
     PkgName: java-21-openjdk-headless
@@ -5157,7 +5161,7 @@
     CweIDs:
     - CWE-125
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       cbl-mariner: 2
       julia: 2
@@ -8833,6 +8837,8 @@
     Title: 'zstd: Zstandard Information Disclosure via Uninitialized Buffer'
     Description: An information disclosure vulnerability in Zstandard versions 1.5.1 through 1.5.7 allows specially crafted compressed data to expose the contents of an internal buffer through decompressed output. The buffer is 64 KiB in the default configuration and may contain uninitialized memory or literals from earlier decompressions performed using the same decompression context. An attacker who can submit compressed data and observe the resulting output can recover the buffer's contents.
     Severity: HIGH
+    CweIDs:
+    - CWE-226
     VendorSeverity:
       redhat: 3
     CVSS:
@@ -8847,7 +8853,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-124851
     - https://www.facebook.com/security/advisories/cve-2026-124851
     PublishedDate: '2026-11-24T00:17:28.767Z'
-    LastModifiedDate: '2026-11-28T03:16:59.557Z'
+    LastModifiedDate: '2026-11-30T15:17:15.763Z'
   - VulnerabilityID: CVE-2023-50495
     PkgID: ncurses-base@6.2-12.20210508.el9.noarch
     PkgName: ncurses-base
@@ -11422,7 +11428,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -11613,7 +11619,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -11707,7 +11713,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -11806,7 +11812,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -12407,7 +12413,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       nvd: 3
       oracle-oval: 3
@@ -12505,7 +12511,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       nvd: 3
@@ -12797,7 +12803,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       nvd: 2
       oracle-oval: 3
@@ -13256,7 +13262,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -13345,7 +13351,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -13536,7 +13542,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -13630,7 +13636,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -13729,7 +13735,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -14330,7 +14336,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       nvd: 3
       oracle-oval: 3
@@ -14428,7 +14434,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       nvd: 3
@@ -14720,7 +14726,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       nvd: 2
       oracle-oval: 3
@@ -15179,7 +15185,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -15268,7 +15274,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -15459,7 +15465,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -15553,7 +15559,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -15652,7 +15658,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -16253,7 +16259,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       nvd: 3
       oracle-oval: 3
@@ -16351,7 +16357,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       nvd: 3
@@ -16643,7 +16649,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       nvd: 2
       oracle-oval: 3
@@ -17102,7 +17108,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -18485,7 +18491,7 @@
     - CWE-908
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       oracle-oval: 3
@@ -18637,7 +18643,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       oracle-oval: 3
