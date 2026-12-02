@@ -8,7 +8,7 @@
 │                       │       ├ PkgName         : alsa-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/alsa-lib@1.2.16.1-1.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4afbb72ff37749b7 
+│                       │       │                  ╰ UID : db68c92da1eb8381 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -59,7 +59,7 @@
 │                       │       ├ PkgName         : alsa-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/alsa-lib@1.2.16.1-1.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4afbb72ff37749b7 
+│                       │       │                  ╰ UID : db68c92da1eb8381 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -120,7 +120,7 @@
 │                       │       ├ PkgName         : alsa-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/alsa-lib@1.2.16.1-1.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4afbb72ff37749b7 
+│                       │       │                  ╰ UID : db68c92da1eb8381 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -169,7 +169,7 @@
 │                       │       ├ PkgName         : alsa-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/alsa-lib@1.2.16.1-1.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4afbb72ff37749b7 
+│                       │       │                  ╰ UID : db68c92da1eb8381 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -217,7 +217,7 @@
 │                       │       ├ PkgName         : alsa-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/alsa-lib@1.2.16.1-1.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4afbb72ff37749b7 
+│                       │       │                  ╰ UID : db68c92da1eb8381 
 │                       │       ├ InstalledVersion: 1.2.16.1-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -241,7 +241,8 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-129 
 │                       │       ├ VendorSeverity   ╭ amazon: 2 
 │                       │       │                  ├ azure : 2 
-│                       │       │                  ╰ redhat: 2 
+│                       │       │                  ├ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.5 
@@ -261,7 +262,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -329,7 +330,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -376,7 +377,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -420,7 +421,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -463,7 +464,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -519,7 +520,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -563,7 +564,7 @@
 │                       │       ├ PkgName         : avahi-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/avahi-libs@0.8-24.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : d863da7b31f1b950 
+│                       │       │                  ╰ UID : fc2407c32699b9c1 
 │                       │       ├ InstalledVersion: 0.8-24.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -624,7 +625,7 @@
 │                       │       ├ PkgName         : bzip2-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/bzip2-libs@1.0.8-11.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : eabb1cf55078a204 
+│                       │       │                  ╰ UID : d5d14c357896d4c1 
 │                       │       ├ InstalledVersion: 1.0.8-11.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -670,7 +671,7 @@
 │                       │       ├ PkgName         : coreutils-single 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/coreutils-single@8.32-43.el9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : e8880ccc518f8c19 
+│                       │       │                  ╰ UID : d8176d70c3101f26 
 │                       │       ├ InstalledVersion: 8.32-43.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -746,7 +747,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -817,7 +818,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -862,7 +863,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -908,7 +909,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -960,7 +961,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1009,7 +1010,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1051,7 +1052,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1101,7 +1102,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1154,7 +1155,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1207,7 +1208,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1267,7 +1268,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1314,7 +1315,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1372,7 +1373,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1422,7 +1423,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1473,7 +1474,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1520,7 +1521,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1569,7 +1570,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1623,7 +1624,7 @@
 │                       │       ├ PkgName         : cups-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cups-libs@2.3.3op2-39.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : f7543cdb44086519 
+│                       │       │                  ╰ UID : 752dad5f218232d9 
 │                       │       ├ InstalledVersion: 1:2.3.3op2-39.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1668,7 +1669,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1723,7 +1724,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1800,7 +1801,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1824,17 +1825,22 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-488 
 │                       │       ├ VendorSeverity   ╭ amazon: 2 
 │                       │       │                  ├ azure : 2 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.8 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           L/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-19931 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-19931.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-19931.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3923520 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-19931 
-│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-19931 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-rhw6-3rrg-mwjq 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3923520 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-19931 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-19931 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.733Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.29Z 
 │                       ├ [35]  ╭ VulnerabilityID : CVE-2026-4873 
@@ -1842,7 +1848,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1894,7 +1900,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -1962,7 +1968,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2011,7 +2017,7 @@
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2049,138 +2055,34 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-416 
 │                       │       ├ VendorSeverity   ╭ azure : 4 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           L/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92388 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92388.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92388.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4022070 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92388 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92388 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-r22r-3m6c-qv5r 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4022070 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92388 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92388 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.227Z 
-│                       ├ [39]  ╭ VulnerabilityID : CVE-2026-9545 
+│                       ├ [39]  ╭ VulnerabilityID : CVE-2024-11053 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
-│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
-│                       │       │                  │         5df64eb3894eaa651b9c1 
-│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
-│                       │       │                            798cb462a806f2c221fe7 
-│                       │       ├ SeveritySource  : redhat 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9545 
-│                       │       ├ Fingerprint     : sha256:4c7d1706d1918997ea647c7e6f88526f30a4c70c96084b028985
-│                       │       │                   d025cb545fb1 
-│                       │       ├ Title           : libcurl: libcurl: Information disclosure via cached SSL
-│                       │       │                   session and early data 
-│                       │       ├ Description     : In this scenario, libcurl first uses a proper HTTP/3 server
-│                       │       │                    for the initial
-│                       │       │                   transfers, and when it makes a second transfer to the same
-│                       │       │                   site it has been
-│                       │       │                   replaced by the attacker's impostor machine - without a
-│                       │       │                   valid certificate.
-│                       │       │                   
-│                       │       │                   When libcurl returns to the hostname the second time with a
-│                       │       │                    cached SSL session
-│                       │       │                   (`CURLOPT_SSL_SESSIONID_CACHE` is not disabled) and early
-│                       │       │                   data enabled (the
-│                       │       │                   `CURLSSLOPT_EARLYDATA` bit is set in
-│                       │       │                   `CURLOPT_SSL_OPTIONS`), libcurl might
-│                       │       │                   send off the second request's bytes on that new connection
-│                       │       │                   *before* enforcing
-│                       │       │                   the certificate verification failure. Potentially leaking
-│                       │       │                   sensitive
-│                       │       │                   information. 
-│                       │       ├ Severity        : MEDIUM 
-│                       │       ├ CweIDs           ─ [0]: CWE-200 
-│                       │       ├ VendorSeverity   ╭ amazon: 2 
-│                       │       │                  ├ julia : 3 
-│                       │       │                  ├ photon: 3 
-│                       │       │                  ├ redhat: 2 
-│                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                  │        │           N/A:N 
-│                       │       │                  │        ╰ V3Score : 7.5 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                           │           N/A:N 
-│                       │       │                           ╰ V3Score : 7.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-9545 
-│                       │       │                  ├ [1]: https://curl.se/L7HzKXisfJ/CVE-2026-9545.md 
-│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-9545.html 
-│                       │       │                  ├ [3]: https://curl.se/docs/CVE-2026-9545.json 
-│                       │       │                  ├ [4]: https://github.com/advisories/GHSA-6v72-wfcj-jv53 
-│                       │       │                  ├ [5]: https://hackerone.com/reports/3752888 
-│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-9545 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8487-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-9545 
-│                       │       ├ PublishedDate   : 2026-07-03T07:16:25.807Z 
-│                       │       ╰ LastModifiedDate: 2026-09-15T07:16:34.947Z 
-│                       ├ [40]  ╭ VulnerabilityID : CVE-2026-9546 
-│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
-│                       │       ├ PkgName         : curl-minimal 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
-│                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
-│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
-│                       │       │                  │         5df64eb3894eaa651b9c1 
-│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
-│                       │       │                            798cb462a806f2c221fe7 
-│                       │       ├ SeveritySource  : redhat 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9546 
-│                       │       ├ Fingerprint     : sha256:362f5ca52d3f98b173a0d7c57b93611a874b173c1cbc3c6d9dfb
-│                       │       │                   ff076b880ba0 
-│                       │       ├ Title           : libcurl: libcurl: Information disclosure due to persistent
-│                       │       │                   Referer header 
-│                       │       ├ Description     : A vulnerability in libcurl caused the HTTP `Referer:`
-│                       │       │                   header to persist even
-│                       │       │                   when explicitly cleared. While the documentation states
-│                       │       │                   that passing NULL to
-│                       │       │                   `CURLOPT_REFERER` suppresses the header, the option failed
-│                       │       │                   to clear the
-│                       │       │                   internal state. As a result, the previous referrer string
-│                       │       │                   was erroneously
-│                       │       │                   reused and sent in subsequent requests, potentially leaking
-│                       │       │                    sensitive
-│                       │       │                   information to unintended servers. 
-│                       │       ├ Severity        : MEDIUM 
-│                       │       ├ CweIDs           ─ [0]: CWE-200 
-│                       │       ├ VendorSeverity   ╭ julia : 3 
-│                       │       │                  ├ photon: 3 
-│                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                  │        │           N/A:N 
-│                       │       │                  │        ╰ V3Score : 7.5 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                           │           N/A:N 
-│                       │       │                           ╰ V3Score : 7.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-9546 
-│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-9546.html 
-│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-9546.json 
-│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-25rx-86v8-32c6 
-│                       │       │                  ├ [4]: https://hackerone.com/reports/3754343 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-9546 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-9546 
-│                       │       ├ PublishedDate   : 2026-07-03T07:16:25.893Z 
-│                       │       ╰ LastModifiedDate: 2026-09-15T07:16:35.13Z 
-│                       ├ [41]  ╭ VulnerabilityID : CVE-2024-11053 
-│                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
-│                       │       ├ PkgName         : curl-minimal 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
-│                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2455,12 +2357,12 @@
 │                       │       │                           tml#AppendixMSQL 
 │                       │       ├ PublishedDate   : 2024-12-11T08:15:05.307Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:18.513Z 
-│                       ├ [42]  ╭ VulnerabilityID : CVE-2024-9681 
+│                       ├ [40]  ╭ VulnerabilityID : CVE-2024-9681 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2551,12 +2453,12 @@
 │                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2024-9681 
 │                       │       ├ PublishedDate   : 2024-11-06T08:15:03.74Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:25:03.177Z 
-│                       ├ [43]  ╭ VulnerabilityID : CVE-2025-14524 
+│                       ├ [41]  ╭ VulnerabilityID : CVE-2025-14524 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2603,12 +2505,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-14524 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:46.607Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:24.02Z 
-│                       ├ [44]  ╭ VulnerabilityID : CVE-2025-15079 
+│                       ├ [42]  ╭ VulnerabilityID : CVE-2025-15079 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2652,12 +2554,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2025-15079 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.1Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T16:10:00.25Z 
-│                       ├ [45]  ╭ VulnerabilityID : CVE-2025-15224 
+│                       ├ [43]  ╭ VulnerabilityID : CVE-2025-15224 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2699,12 +2601,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2025-15224 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.207Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T19:10:00.297Z 
-│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-18924 
+│                       ├ [44]  ╭ VulnerabilityID : CVE-2026-18924 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2727,12 +2629,16 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 2 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 4 
 │                       │       │                  ├ oracle-oval: 2 
 │                       │       │                  ├ photon     : 4 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 2 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:102194 
@@ -2754,22 +2660,23 @@
 │                       │       │                  │       026-80230 
 │                       │       │                  ├ [14]: https://errata.almalinux.org/8/ALSA-2026-102194.html 
 │                       │       │                  ├ [15]: https://errata.rockylinux.org/RLSA-2026:102194 
-│                       │       │                  ├ [16]: https://github.com/curl/curl/commit/90325ff0444cbdff
+│                       │       │                  ├ [16]: https://github.com/advisories/GHSA-xcm8-9xjx-f5jq 
+│                       │       │                  ├ [17]: https://github.com/curl/curl/commit/90325ff0444cbdff
 │                       │       │                  │       368bda5d26d6 
-│                       │       │                  ├ [17]: https://hackerone.com/reports/3916059 
-│                       │       │                  ├ [18]: https://linux.oracle.com/cve/CVE-2026-18924.html 
-│                       │       │                  ├ [19]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
-│                       │       │                  ├ [20]: https://nvd.nist.gov/vuln/detail/CVE-2026-18924 
-│                       │       │                  ├ [21]: https://ubuntu.com/security/notices/USN-8820-1 
-│                       │       │                  ╰ [22]: https://www.cve.org/CVERecord?id=CVE-2026-18924 
+│                       │       │                  ├ [18]: https://hackerone.com/reports/3916059 
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-18924.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-18924 
+│                       │       │                  ├ [22]: https://ubuntu.com/security/notices/USN-8820-1 
+│                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-18924 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.553Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.063Z 
-│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-6276 
+│                       ├ [45]  ╭ VulnerabilityID : CVE-2026-6276 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2821,12 +2728,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-6276 
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.8Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [48]  ╭ VulnerabilityID : CVE-2026-80230 
+│                       ├ [46]  ╭ VulnerabilityID : CVE-2026-80230 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2856,12 +2763,16 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 2 
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 1 
+│                       │       │                  ├ julia      : 3 
 │                       │       │                  ├ oracle-oval: 2 
 │                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 2 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           N/A:H 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:102194 
@@ -2883,22 +2794,23 @@
 │                       │       │                  │       026-80230 
 │                       │       │                  ├ [14]: https://errata.almalinux.org/8/ALSA-2026-102194.html 
 │                       │       │                  ├ [15]: https://errata.rockylinux.org/RLSA-2026:102194 
-│                       │       │                  ├ [16]: https://github.com/curl/curl/commit/5267ed859d545534
+│                       │       │                  ├ [16]: https://github.com/advisories/GHSA-2xgv-7q8p-67gc 
+│                       │       │                  ├ [17]: https://github.com/curl/curl/commit/5267ed859d545534
 │                       │       │                  │       d0c21 
-│                       │       │                  ├ [17]: https://hackerone.com/reports/3969300 
-│                       │       │                  ├ [18]: https://linux.oracle.com/cve/CVE-2026-80230.html 
-│                       │       │                  ├ [19]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
-│                       │       │                  ├ [20]: https://nvd.nist.gov/vuln/detail/CVE-2026-80230 
-│                       │       │                  ├ [21]: https://ubuntu.com/security/notices/USN-8820-1 
-│                       │       │                  ╰ [22]: https://www.cve.org/CVERecord?id=CVE-2026-80230 
+│                       │       │                  ├ [18]: https://hackerone.com/reports/3969300 
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-80230.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-80230 
+│                       │       │                  ├ [22]: https://ubuntu.com/security/notices/USN-8820-1 
+│                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-80230 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.327Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:30.337Z 
-│                       ├ [49]  ╭ VulnerabilityID : CVE-2026-82209 
+│                       ├ [47]  ╭ VulnerabilityID : CVE-2026-82209 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2948,12 +2860,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-82209 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.847Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:31.233Z 
-│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-86409 
+│                       ├ [48]  ╭ VulnerabilityID : CVE-2026-86409 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -2975,28 +2887,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-201 
 │                       │       ├ VendorSeverity   ╭ azure : 1 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-86409 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-86409.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-86409.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3973135 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-86409 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-86409 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-57hx-469r-xq3r 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3973135 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-86409 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-86409 
 │                       │       ├ PublishedDate   : 2026-10-20T20:17:25.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T19:17:27.08Z 
-│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-86414 
+│                       ├ [49]  ╭ VulnerabilityID : CVE-2026-86414 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3018,29 +2935,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-201 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:N 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-86414 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-86414.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-86414.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3993566 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-86414 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-86414 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-6qvf-c7g3-j256 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3993566 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-86414 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-86414 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:19.947Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:45.243Z 
-│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-87864 
+│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-87864 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3064,28 +2986,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-130 
 │                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:
 │                       │       │                           │           L/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-87864 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-87864.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-87864.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3972403 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-87864 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-87864 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-mxp6-wxxv-r9rj 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3972403 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-87864 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-87864 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:20.497Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:46.137Z 
-│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-92389 
+│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-92389 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3114,29 +3041,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-200 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92389 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92389.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92389.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4022568 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92389 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-2 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92389 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-9rxv-c97x-mrjr 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4022568 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92389 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-2 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92389 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.457Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.97Z 
-│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-92390 
+│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-92390 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3165,28 +3097,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-73 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:N 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:
 │                       │       │                           │           H/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92390 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92390.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92390.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4023192 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92390 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-92390 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-g522-776c-cvvq 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4023192 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92390 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92390 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.703Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.07Z 
-│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-92391 
+│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-92391 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3209,29 +3146,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-674 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           N/A:H 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92391 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92391.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92391.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4024222 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92391 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92391 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-gm44-4wrm-hqf2 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4024222 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92391 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92391 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.92Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.32Z 
-│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-94266 
+│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-94266 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/curl-minimal@7.76.1-44.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : c0d4c5094912b5e2 
+│                       │       │                  ╰ UID : 83c0634883b6c6b0 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3251,29 +3193,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-522 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           N/A:N 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.3 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-94266 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-94266.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-94266.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4041053 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-94266 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-94266 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-75f7-vf86-pvgm 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4041053 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-94266 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-94266 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:22.29Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.937Z 
-│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-107161 
+│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-107161 
 │                       │       ├ PkgID           : cyrus-sasl-lib@2.1.27-22.el9.x86_64 
 │                       │       ├ PkgName         : cyrus-sasl-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cyrus-sasl-lib@2.1.27-22.el9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : b54a02577e402d2c 
+│                       │       │                  ╰ UID : f8ffd949d100c227 
 │                       │       ├ InstalledVersion: 2.1.27-22.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3316,15 +3263,16 @@
 │                       │       │                  ├ [4]: https://lists.debian.org/debian-lts-announce/2026/10/
 │                       │       │                  │      msg00064.html 
 │                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107161 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107161 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9275-1 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107161 
 │                       │       ├ PublishedDate   : 2026-10-07T20:17:10.977Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:41.92Z 
-│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-132138 
+│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-132138 
 │                       │       ├ PkgID           : cyrus-sasl-lib@2.1.27-22.el9.x86_64 
 │                       │       ├ PkgName         : cyrus-sasl-lib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/cyrus-sasl-lib@2.1.27-22.el9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : b54a02577e402d2c 
+│                       │       │                  ╰ UID : f8ffd949d100c227 
 │                       │       ├ InstalledVersion: 2.1.27-22.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3358,12 +3306,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-132138 
 │                       │       ├ PublishedDate   : 2026-11-18T14:17:44.33Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:10.09Z 
-│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-120749 
+│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-120749 
 │                       │       ├ PkgID           : dbus-libs@1.12.20-10.el9.x86_64 
 │                       │       ├ PkgName         : dbus-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/dbus-libs@1.12.20-10.el9?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 82d9f221a5a27fb9 
+│                       │       │                  ╰ UID : 84425016360e0eb 
 │                       │       ├ InstalledVersion: 1:1.12.20-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3408,12 +3356,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120749 
 │                       │       ├ PublishedDate   : 2026-11-06T07:17:06.153Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:06.917Z 
-│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-76641 
+│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-76641 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3467,12 +3415,12 @@
 │                       │       │                          unds-read-via-dtdcopy 
 │                       │       ├ PublishedDate   : 2026-08-20T18:16:51.887Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T10:10:00.14Z 
-│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-32776 
+│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-32776 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3517,12 +3465,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-32776 
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.6Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.153Z 
-│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-32777 
+│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-32777 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3569,12 +3517,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-32777 
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.78Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.373Z 
-│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-32778 
+│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-32778 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3620,12 +3568,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-32778 
 │                       │       ├ PublishedDate   : 2026-03-16T14:19:44.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.543Z 
-│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-56131 
+│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-56131 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3665,12 +3613,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-56131 
 │                       │       ├ PublishedDate   : 2026-06-19T06:17:10.107Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.447Z 
-│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-56403 
+│                       ├ [63]  ╭ VulnerabilityID : CVE-2026-56403 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3711,12 +3659,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-56403 
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:26.59Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.787Z 
-│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-56404 
+│                       ├ [64]  ╭ VulnerabilityID : CVE-2026-56404 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3758,12 +3706,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-56404 
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.62Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:26.96Z 
-│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-56405 
+│                       ├ [65]  ╭ VulnerabilityID : CVE-2026-56405 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3806,12 +3754,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-56405 
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.74Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.123Z 
-│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-56406 
+│                       ├ [66]  ╭ VulnerabilityID : CVE-2026-56406 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3850,12 +3798,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-56406 
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.87Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.28Z 
-│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-56407 
+│                       ├ [67]  ╭ VulnerabilityID : CVE-2026-56407 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3893,12 +3841,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-56407 
 │                       │       ├ PublishedDate   : 2026-06-21T16:16:27.987Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:27.43Z 
-│                       ├ [70]  ╭ VulnerabilityID : CVE-2026-56412 
+│                       ├ [68]  ╭ VulnerabilityID : CVE-2026-56412 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3944,12 +3892,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-56412 
 │                       │       ├ PublishedDate   : 2026-06-21T17:16:44.657Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:28.347Z 
-│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-76957 
+│                       ├ [69]  ╭ VulnerabilityID : CVE-2026-76957 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -3994,12 +3942,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-76957 
 │                       │       ├ PublishedDate   : 2026-08-20T05:16:29.747Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:39.67Z 
-│                       ├ [72]  ╭ VulnerabilityID : CVE-2025-66382 
+│                       ├ [70]  ╭ VulnerabilityID : CVE-2025-66382 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4042,12 +3990,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2025-66382 
 │                       │       ├ PublishedDate   : 2025-11-28T07:15:57.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-19T13:10:00.11Z 
-│                       ├ [73]  ╭ VulnerabilityID : CVE-2026-24515 
+│                       ├ [71]  ╭ VulnerabilityID : CVE-2026-24515 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4092,12 +4040,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-24515 
 │                       │       ├ PublishedDate   : 2026-01-23T08:16:01.49Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:49.29Z 
-│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-41080 
+│                       ├ [72]  ╭ VulnerabilityID : CVE-2026-41080 
 │                       │       ├ PkgID           : expat@2.5.0-9.el9_9.8.x86_64 
 │                       │       ├ PkgName         : expat 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : bc2bea82d2e4aa82 
+│                       │       │                  ╰ UID : 2d82f87a22c1f8d0 
 │                       │       ├ InstalledVersion: 2.5.0-9.el9_9.8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4142,12 +4090,12 @@
 │                       │       │                          26/1 
 │                       │       ├ PublishedDate   : 2026-04-16T17:16:54.917Z 
 │                       │       ╰ LastModifiedDate: 2026-07-14T13:18:51.257Z 
-│                       ├ [75]  ╭ VulnerabilityID : CVE-2023-4156 
+│                       ├ [73]  ╭ VulnerabilityID : CVE-2023-4156 
 │                       │       ├ PkgID           : gawk@5.1.0-7.el9.x86_64 
 │                       │       ├ PkgName         : gawk 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gawk@5.1.0-7.el9?arch=x86_64&distro=r
 │                       │       │                  │       edhat-9.9 
-│                       │       │                  ╰ UID : 8c01832987ec7147 
+│                       │       │                  ╰ UID : 3c33c161e9fb3fb7 
 │                       │       ├ InstalledVersion: 5.1.0-7.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4190,12 +4138,133 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2023-4156 
 │                       │       ├ PublishedDate   : 2023-09-25T18:15:11.013Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:37:11.89Z 
-│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-1484 
+│                       ├ [74]  ╭ VulnerabilityID : CVE-2026-139844 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
+│                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-139844 
+│                       │       ├ Fingerprint     : sha256:75b1421c008fddd98b69bb09a8801d75125f02aee4401273c5d0
+│                       │       │                   fa3c7f663e9d 
+│                       │       ├ Title           : glib2: glib2: Denial of Service via file descriptor
+│                       │       │                   exhaustion in GDBus 
+│                       │       ├ Description     : A flaw was found in glib2. A local attacker can cause a
+│                       │       │                   Denial of Service (DoS) by exhausting file descriptors in
+│                       │       │                   an application that communicates over UNIX domain sockets
+│                       │       │                   using GDBus. By repeatedly sending malformed or incomplete
+│                       │       │                   messages with attached file descriptors, the attacker
+│                       │       │                   causes the receiving service to accumulate descriptors
+│                       │       │                   without releasing them when message decoding fails. This
+│                       │       │                   resource exhaustion can crash the process or degrade
+│                       │       │                   performance, preventing the service from handling
+│                       │       │                   subsequent requests. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-770 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-139844 
+│                       │       │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2470419 
+│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/glib/-/merge_requests/
+│                       │       │                  │      5426 
+│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-139844 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-139844 
+│                       │       ├ PublishedDate   : 2026-12-01T00:17:14Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T14:18:15.613Z 
+│                       ├ [75]  ╭ VulnerabilityID : CVE-2026-140063 
+│                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
+│                       │       ├ PkgName         : glib2 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
+│                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140063 
+│                       │       ├ Fingerprint     : sha256:706422aa407d88b15871e968286caaef9497a7cee5723883d4d1
+│                       │       │                   3fe8661a084d 
+│                       │       ├ Title           : glib2: Authenticated DoS via pre-emptive 128MiB read-buffer
+│                       │       │                    allocation in GDBusWorker 
+│                       │       ├ Description     : A flaw was found in glib2. An authenticated remote attacker
+│                       │       │                    can cause a Denial of Service (DoS) by sending a crafted
+│                       │       │                   D-Bus message header declaring a maximum message length
+│                       │       │                   before transmitting the message body. This causes the GDBus
+│                       │       │                    message worker to immediately allocate a large memory
+│                       │       │                   buffer for each connection. By establishing multiple
+│                       │       │                   concurrent authenticated connections and withholding
+│                       │       │                   subsequent data, an attacker can exhaust system memory and
+│                       │       │                   terminate the affected service. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-770 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-140063 
+│                       │       │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2471775 
+│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-140063 
+│                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-140063 
+│                       │       ├ PublishedDate   : 2026-12-01T03:17:14.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T03:17:14.937Z 
+│                       ├ [76]  ╭ VulnerabilityID : CVE-2026-140124 
+│                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
+│                       │       ├ PkgName         : glib2 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
+│                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140124 
+│                       │       ├ Fingerprint     : sha256:da9bec9d16a4eb906de25f9ea75318b87f7fa728dee1e9ebf4c5
+│                       │       │                   bc1ff4854beb 
+│                       │       ├ Title           : glib2: Unbounded authentication line read in GDBus client
+│                       │       │                   enables memory exhaustion denial of service 
+│                       │       ├ Description     : A flaw was found in glib2. When an application initiates a
+│                       │       │                   connection to an untrusted D-Bus endpoint, a malicious peer
+│                       │       │                    can transmit an excessively long authentication line
+│                       │       │                   without a terminating newline. Because the GDBus client
+│                       │       │                   does not enforce a maximum line length during
+│                       │       │                   authentication, the process continuously allocates memory
+│                       │       │                   until it is terminated or crashes, resulting in a Denial of
+│                       │       │                    Service (DoS). 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-400 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-140124 
+│                       │       │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2465558 
+│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/glib/-/merge_requests/
+│                       │       │                  │      5438 
+│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-140124 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-140124 
+│                       │       ├ PublishedDate   : 2026-12-01T03:17:14.987Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T15:17:55.087Z 
+│                       ├ [77]  ╭ VulnerabilityID : CVE-2026-1484 
+│                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
+│                       │       ├ PkgName         : glib2 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4240,12 +4309,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-1484 
 │                       │       ├ PublishedDate   : 2026-01-27T14:15:56.05Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:18.383Z 
-│                       ├ [77]  ╭ VulnerabilityID : CVE-2026-1489 
+│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-1489 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4290,12 +4359,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-1489 
 │                       │       ├ PublishedDate   : 2026-01-27T15:15:57.37Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:18.617Z 
-│                       ├ [78]  ╭ VulnerabilityID : CVE-2026-86469 
+│                       ├ [79]  ╭ VulnerabilityID : CVE-2026-86469 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4331,12 +4400,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-86469 
 │                       │       ├ PublishedDate   : 2026-09-07T16:17:30.713Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:18:57.87Z 
-│                       ├ [79]  ╭ VulnerabilityID : CVE-2023-32636 
+│                       ├ [80]  ╭ VulnerabilityID : CVE-2023-32636 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4401,12 +4470,12 @@
 │                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2023-32636 
 │                       │       ├ PublishedDate   : 2023-09-14T20:15:09.653Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T00:16:32.51Z 
-│                       ├ [80]  ╭ VulnerabilityID : CVE-2025-3360 
+│                       ├ [81]  ╭ VulnerabilityID : CVE-2025-3360 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4452,12 +4521,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2025-3360 
 │                       │       ├ PublishedDate   : 2025-04-07T13:15:43.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T15:17:36.477Z 
-│                       ├ [81]  ╭ VulnerabilityID : CVE-2025-7039 
+│                       ├ [82]  ╭ VulnerabilityID : CVE-2025-7039 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4498,12 +4567,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2025-7039 
 │                       │       ├ PublishedDate   : 2025-09-03T02:15:38.12Z 
 │                       │       ╰ LastModifiedDate: 2026-10-18T21:10:00.12Z 
-│                       ├ [82]  ╭ VulnerabilityID : CVE-2026-0988 
+│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-0988 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4542,12 +4611,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-0988 
 │                       │       ├ PublishedDate   : 2026-01-21T12:15:55.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.41Z 
-│                       ├ [83]  ╭ VulnerabilityID : CVE-2026-1485 
+│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-1485 
 │                       │       ├ PkgID           : glib2@2.68.4-29.el9_9.1.x86_64 
 │                       │       ├ PkgName         : glib2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glib2@2.68.4-29.el9_9.1?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 8b8b1a0e15dd0948 
+│                       │       │                  ╰ UID : f17bd8bc2e799d07 
 │                       │       ├ InstalledVersion: 2.68.4-29.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4590,12 +4659,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-1485 
 │                       │       ├ PublishedDate   : 2026-01-27T14:15:56.223Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:50.93Z 
-│                       ├ [84]  ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4636,7 +4705,8 @@
 │                       │       │                   GNU C Library. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-193 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           L/A:L 
 │                       │       │                           ╰ V3Score : 4.8 
@@ -4648,12 +4718,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-115819 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [85]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [86]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4683,7 +4753,8 @@
 │                       │       │                   encoding needs to be attacker controlled. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-126 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
@@ -4692,15 +4763,17 @@
 │                       │       │                  ├ [2]: https://sourceware.org/bugzilla/show_bug.cgi?id=35016 
 │                       │       │                  ├ [3]: https://sourceware.org/git/?p=glibc.git;a=blob_plain;
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0029 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ├ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ╰ [5]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         7/32 
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [86]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [87]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4764,12 +4837,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-84243 
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [87]  ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [88]  ╭ VulnerabilityID : CVE-2026-100290 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4807,7 +4880,8 @@
 │                       │       │                   ABIs supported by the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -4820,12 +4894,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-100290 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [88]  ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4857,7 +4931,8 @@
 │                       │       │                    the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -4869,15 +4944,17 @@
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0032 
 │                       │       │                  ├ [5]: https://sourceware.org/pipermail/libc-alpha/2026-Nove
 │                       │       │                  │      mber/182067.html 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ├ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ╰ [7]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         9/9 
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [89]  ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc@2.34-290.el9_9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : a33f663f082f8156 
+│                       │       │                  ╰ UID : 9b8ae572f488141c 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4919,12 +4996,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-97399 
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [90]  ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -4965,7 +5042,8 @@
 │                       │       │                   GNU C Library. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-193 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           L/A:L 
 │                       │       │                           ╰ V3Score : 4.8 
@@ -4977,12 +5055,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-115819 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [91]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5012,7 +5090,8 @@
 │                       │       │                   encoding needs to be attacker controlled. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-126 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
@@ -5021,15 +5100,17 @@
 │                       │       │                  ├ [2]: https://sourceware.org/bugzilla/show_bug.cgi?id=35016 
 │                       │       │                  ├ [3]: https://sourceware.org/git/?p=glibc.git;a=blob_plain;
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0029 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ├ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ╰ [5]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         7/32 
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [92]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5093,12 +5174,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-84243 
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [93]  ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-100290 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5136,7 +5217,8 @@
 │                       │       │                   ABIs supported by the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -5149,12 +5231,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-100290 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [94]  ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [95]  ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5186,7 +5268,8 @@
 │                       │       │                    the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -5198,15 +5281,17 @@
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0032 
 │                       │       │                  ├ [5]: https://sourceware.org/pipermail/libc-alpha/2026-Nove
 │                       │       │                  │      mber/182067.html 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ├ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ╰ [7]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         9/9 
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [95]  ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc-common@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-common@2.34-290.el9_9?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 3c7a0e0cb47bf07f 
+│                       │       │                  ╰ UID : 4559b281b766ce96 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5248,12 +5333,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-97399 
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [96]  ╭ VulnerabilityID : CVE-2026-115819 
+│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-115819 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5294,7 +5379,8 @@
 │                       │       │                   GNU C Library. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-193 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           L/A:L 
 │                       │       │                           ╰ V3Score : 4.8 
@@ -5306,12 +5392,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-115819 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.98Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:31.913Z 
-│                       ├ [97]  ╭ VulnerabilityID : CVE-2026-121757 
+│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-121757 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5341,7 +5427,8 @@
 │                       │       │                   encoding needs to be attacker controlled. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-126 
-│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ VendorSeverity   ╭ redhat: 2 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
@@ -5350,15 +5437,17 @@
 │                       │       │                  ├ [2]: https://sourceware.org/bugzilla/show_bug.cgi?id=35016 
 │                       │       │                  ├ [3]: https://sourceware.org/git/?p=glibc.git;a=blob_plain;
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0029 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ├ [4]: https://www.cve.org/CVERecord?id=CVE-2026-121757 
+│                       │       │                  ╰ [5]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         7/32 
 │                       │       ├ PublishedDate   : 2026-11-17T23:17:45.723Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [98]  ╭ VulnerabilityID : CVE-2026-84243 
+│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-84243 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5422,12 +5511,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-84243 
 │                       │       ├ PublishedDate   : 2026-10-30T18:18:13.65Z 
 │                       │       ╰ LastModifiedDate: 2026-10-31T04:18:21.89Z 
-│                       ├ [99]  ╭ VulnerabilityID : CVE-2026-100290 
+│                       ├ [100] ╭ VulnerabilityID : CVE-2026-100290 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5465,7 +5554,8 @@
 │                       │       │                   ABIs supported by the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -5478,12 +5568,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-100290 
 │                       │       ├ PublishedDate   : 2026-11-11T16:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T15:17:27.667Z 
-│                       ├ [100] ╭ VulnerabilityID : CVE-2026-126765 
+│                       ├ [101] ╭ VulnerabilityID : CVE-2026-126765 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5515,7 +5605,8 @@
 │                       │       │                    the GNU C Library. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ redhat: 1 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
@@ -5527,15 +5618,17 @@
 │                       │       │                  │      f=advisories/GLIBC-SA-2026-0032 
 │                       │       │                  ├ [5]: https://sourceware.org/pipermail/libc-alpha/2026-Nove
 │                       │       │                  │      mber/182067.html 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ├ [6]: https://www.cve.org/CVERecord?id=CVE-2026-126765 
+│                       │       │                  ╰ [7]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                         9/9 
 │                       │       ├ PublishedDate   : 2026-11-19T19:17:19.113Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:22:17.953Z 
-│                       ├ [101] ╭ VulnerabilityID : CVE-2026-97399 
+│                       ├ [102] ╭ VulnerabilityID : CVE-2026-97399 
 │                       │       ├ PkgID           : glibc-minimal-langpack@2.34-290.el9_9.x86_64 
 │                       │       ├ PkgName         : glibc-minimal-langpack 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/glibc-minimal-langpack@2.34-290.el9_9
 │                       │       │                  │       ?arch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 39eb9c3577852d0a 
+│                       │       │                  ╰ UID : d856ff84772fed78 
 │                       │       ├ InstalledVersion: 2.34-290.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5577,12 +5670,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-97399 
 │                       │       ├ PublishedDate   : 2026-09-28T16:17:18.55Z 
 │                       │       ╰ LastModifiedDate: 2026-09-29T21:36:39.547Z 
-│                       ├ [102] ╭ VulnerabilityID : CVE-2025-68972 
+│                       ├ [103] ╭ VulnerabilityID : CVE-2025-68972 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5628,12 +5721,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2025-68972 
 │                       │       ├ PublishedDate   : 2025-12-27T23:15:40.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-13T09:10:00.323Z 
-│                       ├ [103] ╭ VulnerabilityID : CVE-2022-3219 
+│                       ├ [104] ╭ VulnerabilityID : CVE-2022-3219 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5670,12 +5763,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2022-3219 
 │                       │       ├ PublishedDate   : 2023-02-23T20:15:12.393Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T04:59:05.937Z 
-│                       ├ [104] ╭ VulnerabilityID : CVE-2025-30258 
+│                       ├ [105] ╭ VulnerabilityID : CVE-2025-30258 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5722,12 +5815,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2025-30258 
 │                       │       ├ PublishedDate   : 2025-03-19T20:15:20.14Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:08:24.79Z 
-│                       ├ [105] ╭ VulnerabilityID : CVE-2026-105712 
+│                       ├ [106] ╭ VulnerabilityID : CVE-2026-105712 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5766,12 +5859,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-105712 
 │                       │       ├ PublishedDate   : 2026-10-05T19:17:19.527Z 
 │                       │       ╰ LastModifiedDate: 2026-10-06T16:00:36.547Z 
-│                       ├ [106] ╭ VulnerabilityID : CVE-2026-24883 
+│                       ├ [107] ╭ VulnerabilityID : CVE-2026-24883 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5811,12 +5904,12 @@
 │                       │       │                         7/8 
 │                       │       ├ PublishedDate   : 2026-01-27T19:16:16.823Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:23:44.71Z 
-│                       ├ [107] ╭ VulnerabilityID : CVE-2026-57062 
+│                       ├ [108] ╭ VulnerabilityID : CVE-2026-57062 
 │                       │       ├ PkgID           : gnupg2@2.3.3-5.el9_7.x86_64 
 │                       │       ├ PkgName         : gnupg2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnupg2@2.3.3-5.el9_7?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 240a30318e9ab5ee 
+│                       │       │                  ╰ UID : 78bc7b7e68fe15e3 
 │                       │       ├ InstalledVersion: 2.3.3-5.el9_7 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5856,12 +5949,12 @@
 │                       │       │                  ╰ [7]: https://www.gnupg.org/download/ 
 │                       │       ├ PublishedDate   : 2026-06-23T18:18:10.973Z 
 │                       │       ╰ LastModifiedDate: 2026-06-25T20:16:05.473Z 
-│                       ├ [108] ╭ VulnerabilityID : CVE-2026-67693 
+│                       ├ [109] ╭ VulnerabilityID : CVE-2026-67693 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 30bdd8451b5a3325 
+│                       │       │                  ╰ UID : 39927cccdc03b982 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5903,12 +5996,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-67693 
 │                       │       ├ PublishedDate   : 2026-10-08T19:18:41.28Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:00.233Z 
-│                       ├ [109] ╭ VulnerabilityID : CVE-2026-88647 
+│                       ├ [110] ╭ VulnerabilityID : CVE-2026-88647 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 30bdd8451b5a3325 
+│                       │       │                  ╰ UID : 39927cccdc03b982 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5948,12 +6041,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88647 
 │                       │       ├ PublishedDate   : 2026-10-08T17:17:17.783Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:04.98Z 
-│                       ├ [110] ╭ VulnerabilityID : CVE-2026-88648 
+│                       ├ [111] ╭ VulnerabilityID : CVE-2026-88648 
 │                       │       ├ PkgID           : gnutls@3.8.10-9.el9_8.x86_64 
 │                       │       ├ PkgName         : gnutls 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gnutls@3.8.10-9.el9_8?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 30bdd8451b5a3325 
+│                       │       │                  ╰ UID : 39927cccdc03b982 
 │                       │       ├ InstalledVersion: 3.8.10-9.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -5992,67 +6085,12 @@
 │                       │       │                  ╰ [8]: https://www.rfc-editor.org/rfc/rfc5280#section-6.1.4 
 │                       │       ├ PublishedDate   : 2026-10-08T19:20:52.703Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T05:19:05.203Z 
-│                       ├ [111] ╭ VulnerabilityID : CVE-2026-129975 
-│                       │       ├ PkgID           : gpgme@1.15.1-6.el9.x86_64 
-│                       │       ├ PkgName         : gpgme 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/gpgme@1.15.1-6.el9?arch=x86_64&distro
-│                       │       │                  │       =redhat-9.9 
-│                       │       │                  ╰ UID : fc8fe8447b099c0 
-│                       │       ├ InstalledVersion: 1.15.1-6.el9 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
-│                       │       │                  │         5df64eb3894eaa651b9c1 
-│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
-│                       │       │                            798cb462a806f2c221fe7 
-│                       │       ├ SeveritySource  : redhat 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-129975 
-│                       │       ├ Fingerprint     : sha256:13954a09e50e6b49de2d954369474881b3e3090f24b9d8b12d87
-│                       │       │                   948c70965ba5 
-│                       │       ├ Title           : gpgme: gpgme: double free in read_status() via crafted
-│                       │       │                   signature 
-│                       │       ├ Description     : A flaw was found in gpgme. When processing crafted input,
-│                       │       │                   an early return following memory reallocation can leave
-│                       │       │                   internal buffer pointers referencing previously freed
-│                       │       │                   memory, resulting in a double-free condition during
-│                       │       │                   cleanup. A remote attacker could exploit this vulnerability
-│                       │       │                    to corrupt process memory, potentially leading to
-│                       │       │                   arbitrary code execution or a Denial of Service (DoS)
-│                       │       │                   crash. 
-│                       │       ├ Severity        : HIGH 
-│                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ╭ azure : 3 
-│                       │       │                  ╰ redhat: 3 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                           │           H/A:H 
-│                       │       │                           ╰ V3Score : 8.1 
-│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/2
-│                       │       │                  │       0/13 
-│                       │       │                  ├ [1] : http://www.openwall.com/lists/oss-security/2026/11/2
-│                       │       │                  │       1/1 
-│                       │       │                  ├ [2] : http://www.openwall.com/lists/oss-security/2026/11/2
-│                       │       │                  │       2/11 
-│                       │       │                  ├ [3] : http://www.openwall.com/lists/oss-security/2026/11/2
-│                       │       │                  │       2/6 
-│                       │       │                  ├ [4] : http://www.openwall.com/lists/oss-security/2026/11/2
-│                       │       │                  │       3/14 
-│                       │       │                  ├ [5] : https://access.redhat.com/errata/RHBA-2020:4548 
-│                       │       │                  ├ [6] : https://access.redhat.com/errata/RHSA-2026:102781 
-│                       │       │                  ├ [7] : https://access.redhat.com/security/cve/CVE-2026-129975 
-│                       │       │                  ├ [8] : https://bugzilla.redhat.com/show_bug.cgi?id=2574514 
-│                       │       │                  ├ [9] : https://lists.debian.org/debian-lts-announce/2026/11
-│                       │       │                  │       /msg00050.html 
-│                       │       │                  ├ [10]: https://lists.gnu.org/archive/html/info-gnu/2026-11/
-│                       │       │                  │       msg00006.html 
-│                       │       │                  ├ [11]: https://nvd.nist.gov/vuln/detail/CVE-2026-129975 
-│                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-129975 
-│                       │       ├ PublishedDate   : 2026-11-23T16:17:26.243Z 
-│                       │       ╰ LastModifiedDate: 2026-11-30T12:18:01.84Z 
 │                       ├ [112] ╭ VulnerabilityID : CVE-2026-91403 
 │                       │       ├ PkgID           : java-21-openjdk-headless@21.0.13.1.2-1.2.el9.x86_64 
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6123,7 +6161,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6167,7 +6205,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6227,7 +6265,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6286,7 +6324,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6341,7 +6379,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6407,7 +6445,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6455,7 +6493,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6497,7 +6535,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6534,7 +6572,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6724,7 +6762,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6771,7 +6809,7 @@
 │                       │       ├ PkgName         : java-21-openjdk-headless 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/java-21-openjdk-headless@21.0.13.1.2-
 │                       │       │                  │       1.2.el9?arch=x86_64&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 9f9641e76afe12b2 
+│                       │       │                  ╰ UID : 7e4c6d671802a36b 
 │                       │       ├ InstalledVersion: 1:21.0.13.1.2-1.2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6825,13 +6863,15 @@
 │                       │       ├ PublishedDate   : 2026-02-18T04:16:01.263Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:26:47.357Z 
 │                       ├ [124] ╭ VulnerabilityID : CVE-2026-120194 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104787 
 │                       │       ├ PkgID           : json-glib@1.6.6-1.el9.x86_64 
 │                       │       ├ PkgName         : json-glib 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/json-glib@1.6.6-1.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : aa47d4f260a5f145 
+│                       │       │                  ╰ UID : 72d3b3316c770fd7 
 │                       │       ├ InstalledVersion: 1.6.6-1.el9 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.6.6-1.el9_9.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -6850,23 +6890,34 @@
 │                       │       │                   of service. 
 │                       │       ├ Severity        : HIGH 
 │                       │       ├ CweIDs           ─ [0]: CWE-835 
-│                       │       ├ VendorSeverity   ─ redhat: 3 
+│                       │       ├ VendorSeverity   ╭ oracle-oval: 3 
+│                       │       │                  ╰ redhat     : 3 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 7.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120194 
-│                       │       │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2564418 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/json-glib/-/issues/96 
-│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-120194 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-120194 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:104770 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104786 
+│                       │       │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:104787 
+│                       │       │                  ├ [3] : https://access.redhat.com/errata/RHSA-2026:104788 
+│                       │       │                  ├ [4] : https://access.redhat.com/errata/RHSA-2026:104790 
+│                       │       │                  ├ [5] : https://access.redhat.com/errata/RHSA-2026:105857 
+│                       │       │                  ├ [6] : https://access.redhat.com/errata/RHSA-2026:105858 
+│                       │       │                  ├ [7] : https://access.redhat.com/errata/RHSA-2026:105859 
+│                       │       │                  ├ [8] : https://access.redhat.com/security/cve/CVE-2026-120194 
+│                       │       │                  ├ [9] : https://bugzilla.redhat.com/show_bug.cgi?id=2564418 
+│                       │       │                  ├ [10]: https://gitlab.gnome.org/GNOME/json-glib/-/issues/96 
+│                       │       │                  ├ [11]: https://linux.oracle.com/cve/CVE-2026-120194.html 
+│                       │       │                  ├ [12]: https://linux.oracle.com/errata/ELSA-2026-104770.html 
+│                       │       │                  ├ [13]: https://nvd.nist.gov/vuln/detail/CVE-2026-120194 
+│                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-120194 
 │                       │       ├ PublishedDate   : 2026-10-31T10:16:38.31Z 
-│                       │       ╰ LastModifiedDate: 2026-11-23T15:17:27.76Z 
+│                       │       ╰ LastModifiedDate: 2026-12-01T13:17:10.893Z 
 │                       ├ [125] ╭ VulnerabilityID : CVE-2026-11850 
 │                       │       ├ PkgID           : krb5-libs@1.21.1-10.el9_9.2.x86_64 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/krb5-libs@1.21.1-10.el9_9.2?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 6cc9d71d397f2c1b 
+│                       │       │                  ╰ UID : 4e4ad59453715f7b 
 │                       │       ├ InstalledVersion: 1.21.1-10.el9_9.2 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6915,7 +6966,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -6964,7 +7015,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7010,7 +7061,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7069,7 +7120,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7113,7 +7164,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7157,7 +7208,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7212,7 +7263,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7268,7 +7319,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7327,7 +7378,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7384,7 +7435,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7437,7 +7488,7 @@
 │                       │       ├ PkgName         : libarchive 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libarchive@3.5.3-11.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : dfce9386b27175ba 
+│                       │       │                  ╰ UID : c615eab3e2a6aea5 
 │                       │       ├ InstalledVersion: 3.5.3-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7480,7 +7531,7 @@
 │                       │       ├ PkgName         : libblkid 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libblkid@2.37.4-28.el9_9.1?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : d5ecf6a2d2999bfd 
+│                       │       │                  ╰ UID : 9854515e4d6f1a7f 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7587,7 +7638,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7642,7 +7693,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7719,7 +7770,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7743,17 +7794,22 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-488 
 │                       │       ├ VendorSeverity   ╭ amazon: 2 
 │                       │       │                  ├ azure : 2 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.8 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           L/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-19931 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-19931.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-19931.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3923520 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-19931 
-│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-19931 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-rhw6-3rrg-mwjq 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3923520 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-19931 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-19931 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.733Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.29Z 
 │                       ├ [141] ╭ VulnerabilityID : CVE-2026-4873 
@@ -7761,7 +7817,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7813,7 +7869,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7881,7 +7937,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7930,7 +7986,7 @@
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -7968,138 +8024,34 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-416 
 │                       │       ├ VendorSeverity   ╭ azure : 4 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ├ redhat: 2 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           L/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92388 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92388.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92388.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4022070 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92388 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92388 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-r22r-3m6c-qv5r 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4022070 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92388 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92388 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.227Z 
-│                       ├ [145] ╭ VulnerabilityID : CVE-2026-9545 
+│                       ├ [145] ╭ VulnerabilityID : CVE-2024-11053 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
-│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
-│                       │       │                  │         5df64eb3894eaa651b9c1 
-│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
-│                       │       │                            798cb462a806f2c221fe7 
-│                       │       ├ SeveritySource  : redhat 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9545 
-│                       │       ├ Fingerprint     : sha256:aea9187df0f529ad78ed930ae70944f677a95f47636387479754
-│                       │       │                   235554fa70ac 
-│                       │       ├ Title           : libcurl: libcurl: Information disclosure via cached SSL
-│                       │       │                   session and early data 
-│                       │       ├ Description     : In this scenario, libcurl first uses a proper HTTP/3 server
-│                       │       │                    for the initial
-│                       │       │                   transfers, and when it makes a second transfer to the same
-│                       │       │                   site it has been
-│                       │       │                   replaced by the attacker's impostor machine - without a
-│                       │       │                   valid certificate.
-│                       │       │                   
-│                       │       │                   When libcurl returns to the hostname the second time with a
-│                       │       │                    cached SSL session
-│                       │       │                   (`CURLOPT_SSL_SESSIONID_CACHE` is not disabled) and early
-│                       │       │                   data enabled (the
-│                       │       │                   `CURLSSLOPT_EARLYDATA` bit is set in
-│                       │       │                   `CURLOPT_SSL_OPTIONS`), libcurl might
-│                       │       │                   send off the second request's bytes on that new connection
-│                       │       │                   *before* enforcing
-│                       │       │                   the certificate verification failure. Potentially leaking
-│                       │       │                   sensitive
-│                       │       │                   information. 
-│                       │       ├ Severity        : MEDIUM 
-│                       │       ├ CweIDs           ─ [0]: CWE-200 
-│                       │       ├ VendorSeverity   ╭ amazon: 2 
-│                       │       │                  ├ julia : 3 
-│                       │       │                  ├ photon: 3 
-│                       │       │                  ├ redhat: 2 
-│                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                  │        │           N/A:N 
-│                       │       │                  │        ╰ V3Score : 7.5 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                           │           N/A:N 
-│                       │       │                           ╰ V3Score : 7.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-9545 
-│                       │       │                  ├ [1]: https://curl.se/L7HzKXisfJ/CVE-2026-9545.md 
-│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-9545.html 
-│                       │       │                  ├ [3]: https://curl.se/docs/CVE-2026-9545.json 
-│                       │       │                  ├ [4]: https://github.com/advisories/GHSA-6v72-wfcj-jv53 
-│                       │       │                  ├ [5]: https://hackerone.com/reports/3752888 
-│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-9545 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8487-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-9545 
-│                       │       ├ PublishedDate   : 2026-07-03T07:16:25.807Z 
-│                       │       ╰ LastModifiedDate: 2026-09-15T07:16:34.947Z 
-│                       ├ [146] ╭ VulnerabilityID : CVE-2026-9546 
-│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
-│                       │       ├ PkgName         : libcurl-minimal 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
-│                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
-│                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
-│                       │       ├ Status          : affected 
-│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
-│                       │       │                  │         5df64eb3894eaa651b9c1 
-│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
-│                       │       │                            798cb462a806f2c221fe7 
-│                       │       ├ SeveritySource  : redhat 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-9546 
-│                       │       ├ Fingerprint     : sha256:03b49b5f97af105098c56f6f21f7ed46f0a156b2dc670bf6aa20
-│                       │       │                   fac3b416b3ab 
-│                       │       ├ Title           : libcurl: libcurl: Information disclosure due to persistent
-│                       │       │                   Referer header 
-│                       │       ├ Description     : A vulnerability in libcurl caused the HTTP `Referer:`
-│                       │       │                   header to persist even
-│                       │       │                   when explicitly cleared. While the documentation states
-│                       │       │                   that passing NULL to
-│                       │       │                   `CURLOPT_REFERER` suppresses the header, the option failed
-│                       │       │                   to clear the
-│                       │       │                   internal state. As a result, the previous referrer string
-│                       │       │                   was erroneously
-│                       │       │                   reused and sent in subsequent requests, potentially leaking
-│                       │       │                    sensitive
-│                       │       │                   information to unintended servers. 
-│                       │       ├ Severity        : MEDIUM 
-│                       │       ├ CweIDs           ─ [0]: CWE-200 
-│                       │       ├ VendorSeverity   ╭ julia : 3 
-│                       │       │                  ├ photon: 3 
-│                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                  │        │           N/A:N 
-│                       │       │                  │        ╰ V3Score : 7.5 
-│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
-│                       │       │                           │           N/A:N 
-│                       │       │                           ╰ V3Score : 7.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-9546 
-│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-9546.html 
-│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-9546.json 
-│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-25rx-86v8-32c6 
-│                       │       │                  ├ [4]: https://hackerone.com/reports/3754343 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-9546 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-9546 
-│                       │       ├ PublishedDate   : 2026-07-03T07:16:25.893Z 
-│                       │       ╰ LastModifiedDate: 2026-09-15T07:16:35.13Z 
-│                       ├ [147] ╭ VulnerabilityID : CVE-2024-11053 
-│                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
-│                       │       ├ PkgName         : libcurl-minimal 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
-│                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8374,12 +8326,12 @@
 │                       │       │                           tml#AppendixMSQL 
 │                       │       ├ PublishedDate   : 2024-12-11T08:15:05.307Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:18.513Z 
-│                       ├ [148] ╭ VulnerabilityID : CVE-2024-9681 
+│                       ├ [146] ╭ VulnerabilityID : CVE-2024-9681 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8470,12 +8422,12 @@
 │                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2024-9681 
 │                       │       ├ PublishedDate   : 2024-11-06T08:15:03.74Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:25:03.177Z 
-│                       ├ [149] ╭ VulnerabilityID : CVE-2025-14524 
+│                       ├ [147] ╭ VulnerabilityID : CVE-2025-14524 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8522,12 +8474,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-14524 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:46.607Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:24.02Z 
-│                       ├ [150] ╭ VulnerabilityID : CVE-2025-15079 
+│                       ├ [148] ╭ VulnerabilityID : CVE-2025-15079 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8571,12 +8523,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2025-15079 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.1Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T16:10:00.25Z 
-│                       ├ [151] ╭ VulnerabilityID : CVE-2025-15224 
+│                       ├ [149] ╭ VulnerabilityID : CVE-2025-15224 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8618,12 +8570,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2025-15224 
 │                       │       ├ PublishedDate   : 2026-01-08T10:15:47.207Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T19:10:00.297Z 
-│                       ├ [152] ╭ VulnerabilityID : CVE-2026-18924 
+│                       ├ [150] ╭ VulnerabilityID : CVE-2026-18924 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8646,12 +8598,16 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 2 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 4 
 │                       │       │                  ├ oracle-oval: 2 
 │                       │       │                  ├ photon     : 4 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 2 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:102194 
@@ -8673,22 +8629,23 @@
 │                       │       │                  │       026-80230 
 │                       │       │                  ├ [14]: https://errata.almalinux.org/8/ALSA-2026-102194.html 
 │                       │       │                  ├ [15]: https://errata.rockylinux.org/RLSA-2026:102194 
-│                       │       │                  ├ [16]: https://github.com/curl/curl/commit/90325ff0444cbdff
+│                       │       │                  ├ [16]: https://github.com/advisories/GHSA-xcm8-9xjx-f5jq 
+│                       │       │                  ├ [17]: https://github.com/curl/curl/commit/90325ff0444cbdff
 │                       │       │                  │       368bda5d26d6 
-│                       │       │                  ├ [17]: https://hackerone.com/reports/3916059 
-│                       │       │                  ├ [18]: https://linux.oracle.com/cve/CVE-2026-18924.html 
-│                       │       │                  ├ [19]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
-│                       │       │                  ├ [20]: https://nvd.nist.gov/vuln/detail/CVE-2026-18924 
-│                       │       │                  ├ [21]: https://ubuntu.com/security/notices/USN-8820-1 
-│                       │       │                  ╰ [22]: https://www.cve.org/CVERecord?id=CVE-2026-18924 
+│                       │       │                  ├ [18]: https://hackerone.com/reports/3916059 
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-18924.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-18924 
+│                       │       │                  ├ [22]: https://ubuntu.com/security/notices/USN-8820-1 
+│                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-18924 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:20.553Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:27.063Z 
-│                       ├ [153] ╭ VulnerabilityID : CVE-2026-6276 
+│                       ├ [151] ╭ VulnerabilityID : CVE-2026-6276 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8740,12 +8697,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-6276 
 │                       │       ├ PublishedDate   : 2026-05-13T13:01:56.8Z 
 │                       │       ╰ LastModifiedDate: 2026-11-11T20:10:00.273Z 
-│                       ├ [154] ╭ VulnerabilityID : CVE-2026-80230 
+│                       ├ [152] ╭ VulnerabilityID : CVE-2026-80230 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8775,12 +8732,16 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 2 
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 1 
+│                       │       │                  ├ julia      : 3 
 │                       │       │                  ├ oracle-oval: 2 
 │                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 2 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           N/A:H 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:102194 
@@ -8802,22 +8763,23 @@
 │                       │       │                  │       026-80230 
 │                       │       │                  ├ [14]: https://errata.almalinux.org/8/ALSA-2026-102194.html 
 │                       │       │                  ├ [15]: https://errata.rockylinux.org/RLSA-2026:102194 
-│                       │       │                  ├ [16]: https://github.com/curl/curl/commit/5267ed859d545534
+│                       │       │                  ├ [16]: https://github.com/advisories/GHSA-2xgv-7q8p-67gc 
+│                       │       │                  ├ [17]: https://github.com/curl/curl/commit/5267ed859d545534
 │                       │       │                  │       d0c21 
-│                       │       │                  ├ [17]: https://hackerone.com/reports/3969300 
-│                       │       │                  ├ [18]: https://linux.oracle.com/cve/CVE-2026-80230.html 
-│                       │       │                  ├ [19]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
-│                       │       │                  ├ [20]: https://nvd.nist.gov/vuln/detail/CVE-2026-80230 
-│                       │       │                  ├ [21]: https://ubuntu.com/security/notices/USN-8820-1 
-│                       │       │                  ╰ [22]: https://www.cve.org/CVERecord?id=CVE-2026-80230 
+│                       │       │                  ├ [18]: https://hackerone.com/reports/3969300 
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-80230.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-102194.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-80230 
+│                       │       │                  ├ [22]: https://ubuntu.com/security/notices/USN-8820-1 
+│                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-80230 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.327Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:30.337Z 
-│                       ├ [155] ╭ VulnerabilityID : CVE-2026-82209 
+│                       ├ [153] ╭ VulnerabilityID : CVE-2026-82209 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8867,12 +8829,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-82209 
 │                       │       ├ PublishedDate   : 2026-09-06T18:17:22.847Z 
 │                       │       ╰ LastModifiedDate: 2026-09-15T07:16:31.233Z 
-│                       ├ [156] ╭ VulnerabilityID : CVE-2026-86409 
+│                       ├ [154] ╭ VulnerabilityID : CVE-2026-86409 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8894,28 +8856,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-201 
 │                       │       ├ VendorSeverity   ╭ azure : 1 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-86409 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-86409.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-86409.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3973135 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-86409 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-86409 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-57hx-469r-xq3r 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3973135 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-86409 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-86409 
 │                       │       ├ PublishedDate   : 2026-10-20T20:17:25.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T19:17:27.08Z 
-│                       ├ [157] ╭ VulnerabilityID : CVE-2026-86414 
+│                       ├ [155] ╭ VulnerabilityID : CVE-2026-86414 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8937,29 +8904,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-201 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 4 
 │                       │       │                  ├ photon: 4 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:N 
+│                       │       │                  │        ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-86414 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-86414.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-86414.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3993566 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-86414 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-86414 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-6qvf-c7g3-j256 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3993566 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-86414 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-86414 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:19.947Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:45.243Z 
-│                       ├ [158] ╭ VulnerabilityID : CVE-2026-87864 
+│                       ├ [156] ╭ VulnerabilityID : CVE-2026-87864 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -8983,28 +8955,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-130 
 │                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:
 │                       │       │                           │           L/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-87864 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-87864.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-87864.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/3972403 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-87864 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-87864 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-mxp6-wxxv-r9rj 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/3972403 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-87864 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-87864 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:20.497Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T12:16:46.137Z 
-│                       ├ [159] ╭ VulnerabilityID : CVE-2026-92389 
+│                       ├ [157] ╭ VulnerabilityID : CVE-2026-92389 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9033,29 +9010,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-200 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           H/A:H 
+│                       │       │                  │        ╰ V3Score : 8.1 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92389 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92389.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92389.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4022568 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92389 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-2 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92389 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-9rxv-c97x-mrjr 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4022568 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92389 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-2 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92389 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.457Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T13:20:53.97Z 
-│                       ├ [160] ╭ VulnerabilityID : CVE-2026-92390 
+│                       ├ [158] ╭ VulnerabilityID : CVE-2026-92390 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9084,28 +9066,33 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-73 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           H/A:N 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:
 │                       │       │                           │           H/A:N 
 │                       │       │                           ╰ V3Score : 6.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92390 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92390.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92390.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4023192 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92390 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-92390 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-g522-776c-cvvq 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4023192 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92390 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92390 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.703Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.07Z 
-│                       ├ [161] ╭ VulnerabilityID : CVE-2026-92391 
+│                       ├ [159] ╭ VulnerabilityID : CVE-2026-92391 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9128,29 +9115,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-674 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                  │        │           N/A:H 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-92391 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-92391.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-92391.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4024222 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-92391 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92391 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-gm44-4wrm-hqf2 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4024222 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92391 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-92391 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:21.92Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.32Z 
-│                       ├ [162] ╭ VulnerabilityID : CVE-2026-94266 
+│                       ├ [160] ╭ VulnerabilityID : CVE-2026-94266 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libcurl-minimal@7.76.1-44.el9_9.1?arc
 │                       │       │                  │       h=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 478291ad5d687434 
+│                       │       │                  ╰ UID : 4380f2443a08f507 
 │                       │       ├ InstalledVersion: 7.76.1-44.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9170,29 +9162,34 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-522 
 │                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 1 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:
+│                       │       │                  │        │           N/A:N 
+│                       │       │                  │        ╰ V3Score : 7.5 
+│                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:N 
 │                       │       │                           ╰ V3Score : 3.3 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-94266 
 │                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-94266.html 
 │                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-94266.json 
-│                       │       │                  ├ [3]: https://hackerone.com/reports/4041053 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-94266 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-8927-1 
-│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-2 
-│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8932-1 
-│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-94266 
+│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-75f7-vf86-pvgm 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4041053 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-94266 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-8927-1 
+│                       │       │                  ├ [7]: https://ubuntu.com/security/notices/USN-8927-2 
+│                       │       │                  ├ [8]: https://ubuntu.com/security/notices/USN-8932-1 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-94266 
 │                       │       ├ PublishedDate   : 2026-10-20T21:17:22.29Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T17:17:31.937Z 
-│                       ├ [163] ╭ VulnerabilityID : CVE-2026-125709 
+│                       ├ [161] ╭ VulnerabilityID : CVE-2026-125709 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f0619993b4d439dd 
+│                       │       │                  ╰ UID : 203675e7522ff0a6 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9225,12 +9222,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-125709 
 │                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T12:17:19.36Z 
-│                       ├ [164] ╭ VulnerabilityID : CVE-2021-46195 
+│                       ├ [162] ╭ VulnerabilityID : CVE-2021-46195 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f0619993b4d439dd 
+│                       │       │                  ╰ UID : 203675e7522ff0a6 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9278,12 +9275,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2021-46195 
 │                       │       ├ PublishedDate   : 2022-01-14T20:15:15.6Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T13:17:12.637Z 
-│                       ├ [165] ╭ VulnerabilityID : CVE-2022-27943 
+│                       ├ [163] ╭ VulnerabilityID : CVE-2022-27943 
 │                       │       ├ PkgID           : libgcc@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libgcc 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcc@11.5.0-17.el9_9?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f0619993b4d439dd 
+│                       │       │                  ╰ UID : 203675e7522ff0a6 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9334,12 +9331,12 @@
 │                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2022-27943 
 │                       │       ├ PublishedDate   : 2022-03-26T13:15:07.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T17:17:37.83Z 
-│                       ├ [166] ╭ VulnerabilityID : CVE-2026-41990 
+│                       ├ [164] ╭ VulnerabilityID : CVE-2026-41990 
 │                       │       ├ PkgID           : libgcrypt@1.10.0-13.el9_8.x86_64 
 │                       │       ├ PkgName         : libgcrypt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libgcrypt@1.10.0-13.el9_8?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : d81e51ffb5a5880 
+│                       │       │                  ╰ UID : 569dcc258e300da3 
 │                       │       ├ InstalledVersion: 1.10.0-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9379,12 +9376,12 @@
 │                       │       │                         1/1 
 │                       │       ├ PublishedDate   : 2026-04-23T05:16:05.897Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [167] ╭ VulnerabilityID : CVE-2026-92822 
+│                       ├ [165] ╭ VulnerabilityID : CVE-2026-92822 
 │                       │       ├ PkgID           : libmodulemd@2.13.0-2.el9.x86_64 
 │                       │       ├ PkgName         : libmodulemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmodulemd@2.13.0-2.el9?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9 
-│                       │       │                  ╰ UID : eac4e1030433c088 
+│                       │       │                  ╰ UID : 1ebae260defacaaa 
 │                       │       ├ InstalledVersion: 2.13.0-2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9410,22 +9407,24 @@
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.2 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:95982 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-92822 
-│                       │       │                  ├ [2]: https://bugzilla.redhat.com/show_bug.cgi?id=2479002 
-│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-85r9-7wj5-x6x5 
-│                       │       │                  ├ [4]: https://github.com/fedora-modularity/libmodulemd/pull
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:104763 
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:106119 
+│                       │       │                  ├ [2]: https://access.redhat.com/errata/RHSA-2026:95982 
+│                       │       │                  ├ [3]: https://access.redhat.com/security/cve/CVE-2026-92822 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/show_bug.cgi?id=2479002 
+│                       │       │                  ├ [5]: https://github.com/advisories/GHSA-85r9-7wj5-x6x5 
+│                       │       │                  ├ [6]: https://github.com/fedora-modularity/libmodulemd/pull
 │                       │       │                  │      /645 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92822 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-92822 
+│                       │       │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2026-92822 
+│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92822 
 │                       │       ├ PublishedDate   : 2026-10-21T04:18:11.98Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T22:19:02.84Z 
-│                       ├ [168] ╭ VulnerabilityID : CVE-2026-92823 
+│                       │       ╰ LastModifiedDate: 2026-12-01T17:17:45.097Z 
+│                       ├ [166] ╭ VulnerabilityID : CVE-2026-92823 
 │                       │       ├ PkgID           : libmodulemd@2.13.0-2.el9.x86_64 
 │                       │       ├ PkgName         : libmodulemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmodulemd@2.13.0-2.el9?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9 
-│                       │       │                  ╰ UID : eac4e1030433c088 
+│                       │       │                  ╰ UID : 1ebae260defacaaa 
 │                       │       ├ InstalledVersion: 2.13.0-2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9451,22 +9450,24 @@
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.2 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:95982 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-92823 
-│                       │       │                  ├ [2]: https://bugzilla.redhat.com/show_bug.cgi?id=2478703 
-│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-x9m8-9g38-v659 
-│                       │       │                  ├ [4]: https://github.com/fedora-modularity/libmodulemd/pull
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:104763 
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:106119 
+│                       │       │                  ├ [2]: https://access.redhat.com/errata/RHSA-2026:95982 
+│                       │       │                  ├ [3]: https://access.redhat.com/security/cve/CVE-2026-92823 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/show_bug.cgi?id=2478703 
+│                       │       │                  ├ [5]: https://github.com/advisories/GHSA-x9m8-9g38-v659 
+│                       │       │                  ├ [6]: https://github.com/fedora-modularity/libmodulemd/pull
 │                       │       │                  │      /644 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92823 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-92823 
+│                       │       │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2026-92823 
+│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92823 
 │                       │       ├ PublishedDate   : 2026-10-21T04:18:12.127Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T22:19:03.27Z 
-│                       ├ [169] ╭ VulnerabilityID : CVE-2026-92824 
+│                       │       ╰ LastModifiedDate: 2026-12-01T17:17:45.37Z 
+│                       ├ [167] ╭ VulnerabilityID : CVE-2026-92824 
 │                       │       ├ PkgID           : libmodulemd@2.13.0-2.el9.x86_64 
 │                       │       ├ PkgName         : libmodulemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmodulemd@2.13.0-2.el9?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9 
-│                       │       │                  ╰ UID : eac4e1030433c088 
+│                       │       │                  ╰ UID : 1ebae260defacaaa 
 │                       │       ├ InstalledVersion: 2.13.0-2.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9493,22 +9494,24 @@
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.2 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:95982 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-92824 
-│                       │       │                  ├ [2]: https://bugzilla.redhat.com/show_bug.cgi?id=2478495 
-│                       │       │                  ├ [3]: https://github.com/advisories/GHSA-j65x-29mg-x4cj 
-│                       │       │                  ├ [4]: https://github.com/fedora-modularity/libmodulemd/pull
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/errata/RHSA-2026:104763 
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:106119 
+│                       │       │                  ├ [2]: https://access.redhat.com/errata/RHSA-2026:95982 
+│                       │       │                  ├ [3]: https://access.redhat.com/security/cve/CVE-2026-92824 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/show_bug.cgi?id=2478495 
+│                       │       │                  ├ [5]: https://github.com/advisories/GHSA-j65x-29mg-x4cj 
+│                       │       │                  ├ [6]: https://github.com/fedora-modularity/libmodulemd/pull
 │                       │       │                  │      /643 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-92824 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-92824 
+│                       │       │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2026-92824 
+│                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-92824 
 │                       │       ├ PublishedDate   : 2026-10-21T04:18:12.263Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T22:19:03.51Z 
-│                       ├ [170] ╭ VulnerabilityID : CVE-2026-27456 
+│                       │       ╰ LastModifiedDate: 2026-12-01T17:17:45.62Z 
+│                       ├ [168] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libmount@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libmount 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libmount@2.37.4-28.el9_9.1?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 8c23fec4da8e38d0 
+│                       │       │                  ╰ UID : 831c355b77f94083 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9610,12 +9613,12 @@
 │                       │       │                  ╰ [31]: https://www.cve.org/CVERecord?id=CVE-2026-27456 
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [171] ╭ VulnerabilityID : CVE-2023-24056 
+│                       ├ [169] ╭ VulnerabilityID : CVE-2023-24056 
 │                       │       ├ PkgID           : libpkgconf@1.7.3-10.el9.x86_64 
 │                       │       ├ PkgName         : libpkgconf 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libpkgconf@1.7.3-10.el9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 75e8b60ae22816b2 
+│                       │       │                  ╰ UID : 9dcc0f31dd56e0d6 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9654,12 +9657,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2023-24056 
 │                       │       ├ PublishedDate   : 2023-01-22T04:15:11.617Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T05:38:34.31Z 
-│                       ├ [172] ╭ VulnerabilityID : CVE-2026-27456 
+│                       ├ [170] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libsmartcols@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libsmartcols 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsmartcols@2.37.4-28.el9_9.1?arch=x
 │                       │       │                  │       86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 44c614b3b77ef972 
+│                       │       │                  ╰ UID : 3797e5d10f497997 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9761,12 +9764,12 @@
 │                       │       │                  ╰ [31]: https://www.cve.org/CVERecord?id=CVE-2026-27456 
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [173] ╭ VulnerabilityID : CVE-2026-82327 
+│                       ├ [171] ╭ VulnerabilityID : CVE-2026-82327 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f99bf3e5eebcad40 
+│                       │       │                  ╰ UID : d71ef3581c1bc512 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9807,12 +9810,12 @@
 │                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-82327 
 │                       │       ├ PublishedDate   : 2026-08-28T16:18:34.067Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:18:54.787Z 
-│                       ├ [174] ╭ VulnerabilityID : CVE-2026-9149 
+│                       ├ [172] ╭ VulnerabilityID : CVE-2026-9149 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f99bf3e5eebcad40 
+│                       │       │                  ╰ UID : d71ef3581c1bc512 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9869,12 +9872,12 @@
 │                       │       │                  ╰ [16]: https://www.cve.org/CVERecord?id=CVE-2026-9149 
 │                       │       ├ PublishedDate   : 2026-05-21T00:16:35.63Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:19:05.597Z 
-│                       ├ [175] ╭ VulnerabilityID : CVE-2026-9150 
+│                       ├ [173] ╭ VulnerabilityID : CVE-2026-9150 
 │                       │       ├ PkgID           : libsolv@0.7.24-6.el9_8.x86_64 
 │                       │       ├ PkgName         : libsolv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libsolv@0.7.24-6.el9_8?arch=x86_64&di
 │                       │       │                  │       stro=redhat-9.9 
-│                       │       │                  ╰ UID : f99bf3e5eebcad40 
+│                       │       │                  ╰ UID : d71ef3581c1bc512 
 │                       │       ├ InstalledVersion: 0.7.24-6.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9928,12 +9931,12 @@
 │                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2026-9150 
 │                       │       ├ PublishedDate   : 2026-05-20T23:16:36.01Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T22:19:05.87Z 
-│                       ├ [176] ╭ VulnerabilityID : CVE-2026-125709 
+│                       ├ [174] ╭ VulnerabilityID : CVE-2026-125709 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
 │                       │       │                  │       6_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 74cfade7d5425bc 
+│                       │       │                  ╰ UID : 663ae58aced8c1f9 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -9966,12 +9969,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-125709 
 │                       │       ├ PublishedDate   : 2026-11-10T12:17:18.407Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T12:17:19.36Z 
-│                       ├ [177] ╭ VulnerabilityID : CVE-2021-46195 
+│                       ├ [175] ╭ VulnerabilityID : CVE-2021-46195 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
 │                       │       │                  │       6_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 74cfade7d5425bc 
+│                       │       │                  ╰ UID : 663ae58aced8c1f9 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10019,12 +10022,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2021-46195 
 │                       │       ├ PublishedDate   : 2022-01-14T20:15:15.6Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T13:17:12.637Z 
-│                       ├ [178] ╭ VulnerabilityID : CVE-2022-27943 
+│                       ├ [176] ╭ VulnerabilityID : CVE-2022-27943 
 │                       │       ├ PkgID           : libstdc++@11.5.0-17.el9_9.x86_64 
 │                       │       ├ PkgName         : libstdc++ 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libstdc%2B%2B@11.5.0-17.el9_9?arch=x8
 │                       │       │                  │       6_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 74cfade7d5425bc 
+│                       │       │                  ╰ UID : 663ae58aced8c1f9 
 │                       │       ├ InstalledVersion: 11.5.0-17.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10075,12 +10078,12 @@
 │                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2022-27943 
 │                       │       ├ PublishedDate   : 2022-03-26T13:15:07.9Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T17:17:37.83Z 
-│                       ├ [179] ╭ VulnerabilityID : CVE-2026-27456 
+│                       ├ [177] ╭ VulnerabilityID : CVE-2026-27456 
 │                       │       ├ PkgID           : libuuid@2.37.4-28.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libuuid 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libuuid@2.37.4-28.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : af6770fff339b419 
+│                       │       │                  ╰ UID : f3f42248033468ec 
 │                       │       ├ InstalledVersion: 2.37.4-28.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10182,12 +10185,12 @@
 │                       │       │                  ╰ [31]: https://www.cve.org/CVERecord?id=CVE-2026-27456 
 │                       │       ├ PublishedDate   : 2026-04-03T22:16:25.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T22:10:00.14Z 
-│                       ├ [180] ╭ VulnerabilityID : CVE-2026-0990 
+│                       ├ [178] ╭ VulnerabilityID : CVE-2026-0990 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10234,12 +10237,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-0990 
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.503Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:36.157Z 
-│                       ├ [181] ╭ VulnerabilityID : CVE-2026-1757 
+│                       ├ [179] ╭ VulnerabilityID : CVE-2026-1757 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10280,12 +10283,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-1757 
 │                       │       ├ PublishedDate   : 2026-02-02T13:15:58.58Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T11:17:19.123Z 
-│                       ├ [182] ╭ VulnerabilityID : CVE-2023-45322 
+│                       ├ [180] ╭ VulnerabilityID : CVE-2023-45322 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10329,12 +10332,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2023-45322 
 │                       │       ├ PublishedDate   : 2023-10-06T22:15:11.66Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T00:16:38.26Z 
-│                       ├ [183] ╭ VulnerabilityID : CVE-2025-27113 
+│                       ├ [181] ╭ VulnerabilityID : CVE-2025-27113 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10392,12 +10395,12 @@
 │                       │       │                          18/2 
 │                       │       ├ PublishedDate   : 2025-02-18T23:15:10.96Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:03:03.627Z 
-│                       ├ [184] ╭ VulnerabilityID : CVE-2026-0989 
+│                       ├ [182] ╭ VulnerabilityID : CVE-2026-0989 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10442,12 +10445,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-0989 
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.35Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.657Z 
-│                       ├ [185] ╭ VulnerabilityID : CVE-2026-0992 
+│                       ├ [183] ╭ VulnerabilityID : CVE-2026-0992 
 │                       │       ├ PkgID           : libxml2@2.9.13-18.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libxml2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libxml2@2.9.13-18.el9_9.1?arch=x86_64
 │                       │       │                  │       &distro=redhat-9.9 
-│                       │       │                  ╰ UID : e6b8301d88d02a27 
+│                       │       │                  ╰ UID : b80f9d037e636c8e 
 │                       │       ├ InstalledVersion: 2.9.13-18.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10492,12 +10495,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-0992 
 │                       │       ├ PublishedDate   : 2026-01-15T15:15:52.657Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T16:17:32.9Z 
-│                       ├ [186] ╭ VulnerabilityID : CVE-2026-124851 
+│                       ├ [184] ╭ VulnerabilityID : CVE-2026-124851 
 │                       │       ├ PkgID           : libzstd@1.5.5-1.el9.x86_64 
 │                       │       ├ PkgName         : libzstd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/libzstd@1.5.5-1.el9?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : f4d3e871eb952d78 
+│                       │       │                  ╰ UID : d070d038d790d149 
 │                       │       ├ InstalledVersion: 1.5.5-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10535,12 +10538,12 @@
 │                       │       │                         -124851 
 │                       │       ├ PublishedDate   : 2026-11-24T00:17:28.767Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T15:17:15.763Z 
-│                       ├ [187] ╭ VulnerabilityID : CVE-2023-50495 
+│                       ├ [185] ╭ VulnerabilityID : CVE-2023-50495 
 │                       │       ├ PkgID           : ncurses-base@6.2-12.20210508.el9.noarch 
 │                       │       ├ PkgName         : ncurses-base 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/ncurses-base@6.2-12.20210508.el9?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : d864ddfd41ee2e06 
+│                       │       │                  ╰ UID : d95a0c20daef2f60 
 │                       │       ├ InstalledVersion: 6.2-12.20210508.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10583,12 +10586,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2023-50495 
 │                       │       ├ PublishedDate   : 2023-12-12T15:15:07.867Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:11.997Z 
-│                       ├ [188] ╭ VulnerabilityID : CVE-2023-50495 
+│                       ├ [186] ╭ VulnerabilityID : CVE-2023-50495 
 │                       │       ├ PkgID           : ncurses-libs@6.2-12.20210508.el9.x86_64 
 │                       │       ├ PkgName         : ncurses-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/ncurses-libs@6.2-12.20210508.el9?arch
 │                       │       │                  │       =x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : f1b6337ab67ada96 
+│                       │       │                  ╰ UID : 24ac181259b1fb16 
 │                       │       ├ InstalledVersion: 6.2-12.20210508.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10631,12 +10634,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2023-50495 
 │                       │       ├ PublishedDate   : 2023-12-12T15:15:07.867Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:17:11.997Z 
-│                       ├ [189] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [187] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nspr@4.39.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nspr 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nspr@4.39.0-5.el9_6?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : 6cde8ab03c3d7af3 
+│                       │       │                  ╰ UID : adbf857263d8193a 
 │                       │       ├ InstalledVersion: 4.39.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10672,12 +10675,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [190] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [188] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nspr@4.39.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nspr 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nspr@4.39.0-5.el9_6?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : 6cde8ab03c3d7af3 
+│                       │       │                  ╰ UID : adbf857263d8193a 
 │                       │       ├ InstalledVersion: 4.39.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10729,12 +10732,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [191] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [189] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss@3.124.0-5.el9_6?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : bfda4a95ac2cdb26 
+│                       │       │                  ╰ UID : 4ad1aaba92d79dba 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10770,12 +10773,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [192] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [190] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss@3.124.0-5.el9_6?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : bfda4a95ac2cdb26 
+│                       │       │                  ╰ UID : 4ad1aaba92d79dba 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10827,12 +10830,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [193] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [191] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-softokn@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn@3.124.0-5.el9_6?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 5b186587286fd654 
+│                       │       │                  ╰ UID : 6daf464e1e008a5f 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10868,12 +10871,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [194] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [192] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-softokn@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn@3.124.0-5.el9_6?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 5b186587286fd654 
+│                       │       │                  ╰ UID : 6daf464e1e008a5f 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10925,12 +10928,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [195] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [193] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-softokn-freebl@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn-freebl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn-freebl@3.124.0-5.el9_6?ar
 │                       │       │                  │       ch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 954223e6b75ddeb0 
+│                       │       │                  ╰ UID : 6cb7d6fbc13633b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -10966,12 +10969,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [196] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [194] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-softokn-freebl@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-softokn-freebl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-softokn-freebl@3.124.0-5.el9_6?ar
 │                       │       │                  │       ch=x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 954223e6b75ddeb0 
+│                       │       │                  ╰ UID : 6cb7d6fbc13633b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11023,12 +11026,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [197] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [195] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-sysinit@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-sysinit 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-sysinit@3.124.0-5.el9_6?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7cfeed5ae1ae2f02 
+│                       │       │                  ╰ UID : 92d30c5c58ef4f3b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11064,12 +11067,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [198] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [196] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-sysinit@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-sysinit 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-sysinit@3.124.0-5.el9_6?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7cfeed5ae1ae2f02 
+│                       │       │                  ╰ UID : 92d30c5c58ef4f3b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11121,12 +11124,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [199] ╭ VulnerabilityID : CVE-2020-12413 
+│                       ├ [197] ╭ VulnerabilityID : CVE-2020-12413 
 │                       │       ├ PkgID           : nss-util@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-util 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-util@3.124.0-5.el9_6?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9 
-│                       │       │                  ╰ UID : 78652ead870cde41 
+│                       │       │                  ╰ UID : 34b27e052347c23b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11162,12 +11165,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2020-12413 
 │                       │       ├ PublishedDate   : 2023-02-16T22:15:10.58Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T02:51:47.26Z 
-│                       ├ [200] ╭ VulnerabilityID : CVE-2024-7531 
+│                       ├ [198] ╭ VulnerabilityID : CVE-2024-7531 
 │                       │       ├ PkgID           : nss-util@3.124.0-5.el9_6.x86_64 
 │                       │       ├ PkgName         : nss-util 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/nss-util@3.124.0-5.el9_6?arch=x86_64&
 │                       │       │                  │       distro=redhat-9.9 
-│                       │       │                  ╰ UID : 78652ead870cde41 
+│                       │       │                  ╰ UID : 34b27e052347c23b 
 │                       │       ├ InstalledVersion: 3.124.0-5.el9_6 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11219,12 +11222,12 @@
 │                       │       │                         35/ 
 │                       │       ├ PublishedDate   : 2024-08-06T13:15:57.787Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:20:23.663Z 
-│                       ├ [201] ╭ VulnerabilityID : CVE-2026-22185 
+│                       ├ [199] ╭ VulnerabilityID : CVE-2026-22185 
 │                       │       ├ PkgID           : openldap@2.6.13-1.el9.x86_64 
 │                       │       ├ PkgName         : openldap 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openldap@2.6.13-1.el9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : 171425db5a9a0f8d 
+│                       │       │                  ╰ UID : afbd55c920dd5ad 
 │                       │       ├ InstalledVersion: 2.6.13-1.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11265,12 +11268,12 @@
 │                       │       │                         b-load-heap-buffer-underflow-in-readline 
 │                       │       ├ PublishedDate   : 2026-01-07T21:16:01.733Z 
 │                       │       ╰ LastModifiedDate: 2026-10-29T21:17:22.293Z 
-│                       ├ [202] ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [200] ╭ VulnerabilityID : CVE-2026-107496 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11356,12 +11359,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │       ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [203] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [201] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11429,12 +11432,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │       ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [204] ╭ VulnerabilityID : CVE-2026-95690 
+│                       ├ [202] ╭ VulnerabilityID : CVE-2026-95690 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11514,12 +11517,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95690 
 │                       │       ├ PublishedDate   : 2026-11-18T12:17:24.037Z 
 │                       │       ╰ LastModifiedDate: 2026-11-20T12:18:25.127Z 
-│                       ├ [205] ╭ VulnerabilityID : CVE-2024-41996 
+│                       ├ [203] ╭ VulnerabilityID : CVE-2024-41996 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11567,12 +11570,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2024-41996 
 │                       │       ├ PublishedDate   : 2024-08-26T06:15:04.603Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:18:41.927Z 
-│                       ├ [206] ╭ VulnerabilityID : CVE-2025-9232 
+│                       ├ [204] ╭ VulnerabilityID : CVE-2025-9232 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11665,12 +11668,12 @@
 │                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2025-9232 
 │                       │       ├ PublishedDate   : 2025-09-30T14:15:41.313Z 
 │                       │       ╰ LastModifiedDate: 2026-11-09T21:02:53.39Z 
-│                       ├ [207] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [205] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11768,12 +11771,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │       ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                       ├ [208] ╭ VulnerabilityID : CVE-2026-28387 
+│                       ├ [206] ╭ VulnerabilityID : CVE-2026-28387 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11859,12 +11862,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.7Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [209] ╭ VulnerabilityID : CVE-2026-28388 
+│                       ├ [207] ╭ VulnerabilityID : CVE-2026-28388 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -11954,12 +11957,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.863Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [210] ╭ VulnerabilityID : CVE-2026-28389 
+│                       ├ [208] ╭ VulnerabilityID : CVE-2026-28389 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12040,12 +12043,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.03Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [211] ╭ VulnerabilityID : CVE-2026-31789 
+│                       ├ [209] ╭ VulnerabilityID : CVE-2026-31789 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12131,12 +12134,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.617Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [212] ╭ VulnerabilityID : CVE-2026-42765 
+│                       ├ [210] ╭ VulnerabilityID : CVE-2026-42765 
 │                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : 6f8b983a1458bad0 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12200,12 +12203,97 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-42765 
 │                       │       ├ PublishedDate   : 2026-06-09T17:17:07.843Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T08:10:00.137Z 
-│                       ├ [213] ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [211] ╭ VulnerabilityID : CVE-2026-84785 
+│                       │       ├ PkgID           : openssl@3.5.9-1.el9_9.x86_64 
+│                       │       ├ PkgName         : openssl 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&dis
+│                       │       │                  │       tro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : f2ec3eb73d195929 
+│                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
+│                       │       ├ Fingerprint     : sha256:b2a12fbe4aeedc339c5f9cc29447d0838c2015f5c3b159b43943
+│                       │       │                   803d7bfe33f9 
+│                       │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
+│                       │       │                   out-of-order QUIC stream fragment buffering 
+│                       │       ├ Description     : Issue summary: A QUIC peer that sends many small
+│                       │       │                   out-of-order STREAM fragments
+│                       │       │                   while withholding the first byte of the stream may cause
+│                       │       │                   OpenSSL to buffer
+│                       │       │                   a large number of reassembly nodes occupying much larger
+│                       │       │                   memory than
+│                       │       │                   the actual data sent.
+│                       │       │                   
+│                       │       │                   Impact summary: A remote peer can pin large amounts of
+│                       │       │                   memory on a server that
+│                       │       │                   accepts incoming QUIC streams, potentially exhausting
+│                       │       │                   memory and causing
+│                       │       │                   Denial of Service.
+│                       │       │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                       │       │                   Throttling
+│                       │       │                   Description: QUIC receive flow control limits the highest
+│                       │       │                   byte offset a peer
+│                       │       │                   may reach on a stream. It does not limit how many
+│                       │       │                   out-of-order fragments the
+│                       │       │                   receiver buffers. OpenSSL allocates a reassembly node for
+│                       │       │                   each non-adjacent
+│                       │       │                   STREAM fragment and never caps the count. A peer that opens
+│                       │       │                    a stream and sends
+│                       │       │                   many one-byte fragments at increasing offsets, while
+│                       │       │                   withholding the first
+│                       │       │                   byte, makes the receiver retain one node per fragment
+│                       │       │                   without delivering any
+│                       │       │                   data.
+│                       │       │                   Only applications that accept incoming streams are exposed.
+│                       │       │                    With the default
+│                       │       │                   policy, which rejects peer-initiated streams, the stream is
+│                       │       │                    torn down before
+│                       │       │                   state accumulates. Because the read side never advances
+│                       │       │                   past the missing
+│                       │       │                   prefix, the flow control window never slides and the nodes
+│                       │       │                   stay pinned for the
+│                       │       │                   life of the connection.
+│                       │       │                   The per-stream window bounds the highest offset, so the
+│                       │       │                   memory one stream can
+│                       │       │                   pin is finite, but it can reach tens of megabytes and,
+│                       │       │                   across many streams and
+│                       │       │                   connections, drive memory pressure and Denial of Service.
+│                       │       │                   The severity is
+│                       │       │                   limited because the exhaustion is bounded by flow control
+│                       │       │                   and requires a
+│                       │       │                   non-default configuration.
+│                       │       │                   FIPS impact: no
+│                       │       │                   The affected code is outside the FIPS module boundary. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ CweIDs           ─ [0]: CWE-770 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 3.7 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-84785 
+│                       │       │                  ├ [1]: https://github.com/openssl/openssl/commit/05bfccf6818
+│                       │       │                  │      4665b989dc7001fc5f1f885f84194 
+│                       │       │                  ├ [2]: https://github.com/openssl/openssl/commit/7a14b6e410c
+│                       │       │                  │      881365881596231ea6f88e7d27c6e 
+│                       │       │                  ├ [3]: https://github.com/openssl/openssl/commit/fead004f52d
+│                       │       │                  │      6e5efffa62019ea451218c0aa79e9 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
+│                       │       │                  ├ [5]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
+│                       │       ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
+│                       │       ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
+│                       ├ [212] ╭ VulnerabilityID : CVE-2026-107496 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12291,12 +12379,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │       ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [214] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [213] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12364,12 +12452,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │       ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [215] ╭ VulnerabilityID : CVE-2026-95690 
+│                       ├ [214] ╭ VulnerabilityID : CVE-2026-95690 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12449,12 +12537,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95690 
 │                       │       ├ PublishedDate   : 2026-11-18T12:17:24.037Z 
 │                       │       ╰ LastModifiedDate: 2026-11-20T12:18:25.127Z 
-│                       ├ [216] ╭ VulnerabilityID : CVE-2024-41996 
+│                       ├ [215] ╭ VulnerabilityID : CVE-2024-41996 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12502,12 +12590,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2024-41996 
 │                       │       ├ PublishedDate   : 2024-08-26T06:15:04.603Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T01:18:41.927Z 
-│                       ├ [217] ╭ VulnerabilityID : CVE-2025-9232 
+│                       ├ [216] ╭ VulnerabilityID : CVE-2025-9232 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12600,12 +12688,12 @@
 │                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2025-9232 
 │                       │       ├ PublishedDate   : 2025-09-30T14:15:41.313Z 
 │                       │       ╰ LastModifiedDate: 2026-11-09T21:02:53.39Z 
-│                       ├ [218] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [217] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12703,12 +12791,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │       ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                       ├ [219] ╭ VulnerabilityID : CVE-2026-28387 
+│                       ├ [218] ╭ VulnerabilityID : CVE-2026-28387 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12794,12 +12882,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.7Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [220] ╭ VulnerabilityID : CVE-2026-28388 
+│                       ├ [219] ╭ VulnerabilityID : CVE-2026-28388 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12889,12 +12977,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:20.863Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [221] ╭ VulnerabilityID : CVE-2026-28389 
+│                       ├ [220] ╭ VulnerabilityID : CVE-2026-28389 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -12975,12 +13063,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.03Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [222] ╭ VulnerabilityID : CVE-2026-31789 
+│                       ├ [221] ╭ VulnerabilityID : CVE-2026-31789 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13066,12 +13154,12 @@
 │                       │       │                          07/11 
 │                       │       ├ PublishedDate   : 2026-04-07T22:16:21.617Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T23:10:00.563Z 
-│                       ├ [223] ╭ VulnerabilityID : CVE-2026-42765 
+│                       ├ [222] ╭ VulnerabilityID : CVE-2026-42765 
 │                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
 │                       │       ├ PkgName         : openssl-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9&epoch=1 
-│                       │       │                  ╰ UID : b0cc970221247a8c 
+│                       │       │                  ╰ UID : a998fa0204c18440 
 │                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13135,12 +13223,97 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-42765 
 │                       │       ├ PublishedDate   : 2026-06-09T17:17:07.843Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T08:10:00.137Z 
+│                       ├ [223] ╭ VulnerabilityID : CVE-2026-84785 
+│                       │       ├ PkgID           : openssl-libs@3.5.9-1.el9_9.x86_64 
+│                       │       ├ PkgName         : openssl-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_6
+│                       │       │                  │       4&distro=redhat-9.9&epoch=1 
+│                       │       │                  ╰ UID : a998fa0204c18440 
+│                       │       ├ InstalledVersion: 1:3.5.9-1.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
+│                       │       ├ Fingerprint     : sha256:fec2779234f60f2c69ad987bd6acc4690e30d37d7266b5b70886
+│                       │       │                   48c9b85184ab 
+│                       │       ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
+│                       │       │                   out-of-order QUIC stream fragment buffering 
+│                       │       ├ Description     : Issue summary: A QUIC peer that sends many small
+│                       │       │                   out-of-order STREAM fragments
+│                       │       │                   while withholding the first byte of the stream may cause
+│                       │       │                   OpenSSL to buffer
+│                       │       │                   a large number of reassembly nodes occupying much larger
+│                       │       │                   memory than
+│                       │       │                   the actual data sent.
+│                       │       │                   
+│                       │       │                   Impact summary: A remote peer can pin large amounts of
+│                       │       │                   memory on a server that
+│                       │       │                   accepts incoming QUIC streams, potentially exhausting
+│                       │       │                   memory and causing
+│                       │       │                   Denial of Service.
+│                       │       │                   CWE: CWE-770: Allocation of Resources Without Limits or
+│                       │       │                   Throttling
+│                       │       │                   Description: QUIC receive flow control limits the highest
+│                       │       │                   byte offset a peer
+│                       │       │                   may reach on a stream. It does not limit how many
+│                       │       │                   out-of-order fragments the
+│                       │       │                   receiver buffers. OpenSSL allocates a reassembly node for
+│                       │       │                   each non-adjacent
+│                       │       │                   STREAM fragment and never caps the count. A peer that opens
+│                       │       │                    a stream and sends
+│                       │       │                   many one-byte fragments at increasing offsets, while
+│                       │       │                   withholding the first
+│                       │       │                   byte, makes the receiver retain one node per fragment
+│                       │       │                   without delivering any
+│                       │       │                   data.
+│                       │       │                   Only applications that accept incoming streams are exposed.
+│                       │       │                    With the default
+│                       │       │                   policy, which rejects peer-initiated streams, the stream is
+│                       │       │                    torn down before
+│                       │       │                   state accumulates. Because the read side never advances
+│                       │       │                   past the missing
+│                       │       │                   prefix, the flow control window never slides and the nodes
+│                       │       │                   stay pinned for the
+│                       │       │                   life of the connection.
+│                       │       │                   The per-stream window bounds the highest offset, so the
+│                       │       │                   memory one stream can
+│                       │       │                   pin is finite, but it can reach tens of megabytes and,
+│                       │       │                   across many streams and
+│                       │       │                   connections, drive memory pressure and Denial of Service.
+│                       │       │                   The severity is
+│                       │       │                   limited because the exhaustion is bounded by flow control
+│                       │       │                   and requires a
+│                       │       │                   non-default configuration.
+│                       │       │                   FIPS impact: no
+│                       │       │                   The affected code is outside the FIPS module boundary. 
+│                       │       ├ Severity        : LOW 
+│                       │       ├ CweIDs           ─ [0]: CWE-770 
+│                       │       ├ VendorSeverity   ╭ redhat: 1 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:L 
+│                       │       │                           ╰ V3Score : 3.7 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-84785 
+│                       │       │                  ├ [1]: https://github.com/openssl/openssl/commit/05bfccf6818
+│                       │       │                  │      4665b989dc7001fc5f1f885f84194 
+│                       │       │                  ├ [2]: https://github.com/openssl/openssl/commit/7a14b6e410c
+│                       │       │                  │      881365881596231ea6f88e7d27c6e 
+│                       │       │                  ├ [3]: https://github.com/openssl/openssl/commit/fead004f52d
+│                       │       │                  │      6e5efffa62019ea451218c0aa79e9 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
+│                       │       │                  ├ [5]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
+│                       │       ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
+│                       │       ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                       ├ [224] ╭ VulnerabilityID : CVE-2026-12610 
 │                       │       ├ PkgID           : pam@1.5.1-29.el9.x86_64 
 │                       │       ├ PkgName         : pam 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pam@1.5.1-29.el9?arch=x86_64&distro=r
 │                       │       │                  │       edhat-9.9 
-│                       │       │                  ╰ UID : f5ccc4c06adb5673 
+│                       │       │                  ╰ UID : 74f2cb88a0e2d43f 
 │                       │       ├ InstalledVersion: 1.5.1-29.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13197,7 +13370,7 @@
 │                       │       ├ PkgName         : pcre2 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pcre2@10.40-7.el9_8?arch=x86_64&distr
 │                       │       │                  │       o=redhat-9.9 
-│                       │       │                  ╰ UID : c43a05b66b04c09e 
+│                       │       │                  ╰ UID : 445f640b2f1451dd 
 │                       │       ├ InstalledVersion: 10.40-7.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13245,7 +13418,7 @@
 │                       │       ├ PkgName         : pcre2-syntax 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pcre2-syntax@10.40-7.el9_8?arch=noarc
 │                       │       │                  │       h&distro=redhat-9.9 
-│                       │       │                  ╰ UID : fb3c4bf3775e9150 
+│                       │       │                  ╰ UID : 948cd22fe076cc27 
 │                       │       ├ InstalledVersion: 10.40-7.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13293,7 +13466,7 @@
 │                       │       ├ PkgName         : pkgconf 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf@1.7.3-10.el9?arch=x86_64&dist
 │                       │       │                  │       ro=redhat-9.9 
-│                       │       │                  ╰ UID : 7ff168431a38695b 
+│                       │       │                  ╰ UID : e84fc69ffe723da 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13337,7 +13510,7 @@
 │                       │       ├ PkgName         : pkgconf-m4 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf-m4@1.7.3-10.el9?arch=noarch&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 6c91fbe17a4282d8 
+│                       │       │                  ╰ UID : fa96120d520617f8 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13381,7 +13554,7 @@
 │                       │       ├ PkgName         : pkgconf-pkg-config 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/pkgconf-pkg-config@1.7.3-10.el9?arch=
 │                       │       │                  │       x86_64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : e2bfffe66cb008b5 
+│                       │       │                  ╰ UID : fc7a0170741b459b 
 │                       │       ├ InstalledVersion: 1.7.3-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13425,7 +13598,7 @@
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
 │                       │       │                  │       dhat-9.9 
-│                       │       │                  ╰ UID : 5e6f66ae95c496f2 
+│                       │       │                  ╰ UID : 40d240100e9a1e04 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : under_investigation 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13463,7 +13636,7 @@
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
 │                       │       │                  │       dhat-9.9 
-│                       │       │                  ╰ UID : 5e6f66ae95c496f2 
+│                       │       │                  ╰ UID : 40d240100e9a1e04 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : under_investigation 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13503,7 +13676,7 @@
 │                       │       ├ PkgName         : popt 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/popt@1.18-8.el9?arch=x86_64&distro=re
 │                       │       │                  │       dhat-9.9 
-│                       │       │                  ╰ UID : 5e6f66ae95c496f2 
+│                       │       │                  ╰ UID : 40d240100e9a1e04 
 │                       │       ├ InstalledVersion: 1.18-8.el9 
 │                       │       ├ Status          : under_investigation 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13539,7 +13712,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13561,7 +13734,8 @@
 │                       │       │                   extracted tree. 
 │                       │       ├ Severity        : HIGH 
 │                       │       ├ CweIDs           ─ [0]: CWE-59 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ╰ redhat : 3 
@@ -13573,30 +13747,34 @@
 │                       │       │                            ╰ V3Score : 7.1 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
 │                       │       │                  │       4/27 
-│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-82049 
-│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/197663d63af
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-82049 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/197663d63af
 │                       │       │                  │       ed27f66e10e23c194e8a634e60913 
-│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/28f315486b3
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/28f315486b3
 │                       │       │                  │       da0352b9a1de1c3c97f4127ba4771 
-│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/5a57248b22a
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5a57248b22a
 │                       │       │                  │       d3b9aafcaaadae2c304a1923daeca 
-│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/b38be2e6cf9
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/b38be2e6cf9
 │                       │       │                  │       d989075ab73412c63e003ebad4ff3 
-│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/b8f23e30709
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/b8f23e30709
 │                       │       │                  │       7552eaea2604383a12ab280520d0d 
-│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/c66df4e7043
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c66df4e7043
 │                       │       │                  │       5d257fd488b35ea129c6f317433a8 
-│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/cc1689830c6
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/cc1689830c6
 │                       │       │                  │       b9aaddded2fb9f2fe8116867e2c0e 
-│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/cccc7ec3021
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/cccc7ec3021
 │                       │       │                  │       2dba2abef53ce4a2bed112ddb690c 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/157190 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/157191 
-│                       │       │                  ├ [12]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157190 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157191 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/EFJWGAZJA56AKSBR2WHMHQZO7RRLZP
 │                       │       │                  │       RH/ 
-│                       │       │                  ├ [13]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
-│                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
 │                       │       ├ PublishedDate   : 2026-09-14T19:17:50.927Z 
 │                       │       ╰ LastModifiedDate: 2026-10-11T01:16:25.82Z 
 │                       ├ [234] ╭ VulnerabilityID : CVE-2025-11468 
@@ -13604,7 +13782,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13663,7 +13841,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13705,9 +13883,16 @@
 │                       │       │                   outside of altchars. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-704 
-│                       │       ├ VendorSeverity   ╭ nvd   : 2 
+│                       │       ├ VendorSeverity   ╭ julia : 2 
+│                       │       │                  ├ nvd   : 2 
 │                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.3 
+│                       │       │                  │        ╰ V40Score : 6.3 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 5.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -13738,7 +13923,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13759,6 +13944,7 @@
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 1 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -13768,6 +13954,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:L/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
@@ -13856,7 +14048,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -13971,7 +14163,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14099,7 +14291,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14217,7 +14409,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14242,12 +14434,19 @@
 │                       │       ├ VendorSeverity   ╭ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 2 
 │                       │       │                  ├ photon : 2 
 │                       │       │                  ├ redhat : 2 
 │                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
 │                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 4.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:H/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
 │                       │       │                  │         ╰ V40Score : 4.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :H/A:N 
@@ -14280,13 +14479,15 @@
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
 │                       ├ [241] ╭ VulnerabilityID : CVE-2026-116566 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104736 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.9.25-17.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -14350,7 +14551,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14395,7 +14596,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14420,7 +14621,8 @@
 │                       │       │                  ├ azure  : 3 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ├ photon : 3 
-│                       │       │                  ╰ redhat : 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
 │                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                  │         ╰ V40Score : 8.2 
@@ -14456,7 +14658,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14515,7 +14717,7 @@
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14627,12 +14829,174 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-1502 
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [246] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [246] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
+│                       │       ├ Fingerprint     : sha256:b6220b77fb6c7d6c6c46893086d757f47bd5f81b518ccf8c3c05
+│                       │       │                   a65d671490de 
+│                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
+│                       │       │                   memory pre-allocation 
+│                       │       ├ Description     : When decompressing crafted zip files using the
+│                       │       │                   bzip/LZMA/Zstandard 
+│                       │       │                   
+│                       │       │                   compressions, Python could use an attacker-controlled size
+│                       │       │                   to 
+│                       │       │                   pre-allocate memory, possibly resulting in memory
+│                       │       │                   exhaustion. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-400 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 1 
+│                       │       │                  ├ bitnami: 1 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 2.1 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :N/A:H 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-15310 
+│                       │       │                  ├ [2] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [4] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/09a2e7e6678
+│                       │       │                  │       b4f65449e7ad8f112c48f944591e2 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1b424c0178a
+│                       │       │                  │       01e155fd0267dc28a8fc1159b33a8 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/31980e84b9a
+│                       │       │                  │       708424a0a1dfecde3fc991e313f89 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/6257029de42
+│                       │       │                  │       ef89b67f3d20137de87d43e197530 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/9d167992b59
+│                       │       │                  │       cf5e23c66b9ed742b13f5925f7d70 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c2bfbcdd1a1
+│                       │       │                  │       1690507a10bc0998f95b8dc6b6fac 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/dcdd406ddbf
+│                       │       │                  │       c4cb29b24c3df17cbabe21d316ce1 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e2311cfb3dd
+│                       │       │                  │       518f008f312fe0631f4f7490d237a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/f507e6946a3
+│                       │       │                  │       194e83e1d7b8ee6e14567175e46de 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/commit/f897dbf2f36
+│                       │       │                  │       a5935700b7c2d94d4681d2136b7d4 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/issues/156002 
+│                       │       │                  ├ [17]: https://github.com/python/cpython/pull/156003 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/YUHXURX2WZGKGNA4ANYBQS2VZRYQ5J
+│                       │       │                  │       NK/ 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-15310 
+│                       │       │                  ╰ [20]: https://www.cve.org/CVERecord?id=CVE-2026-15310 
+│                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
+│                       ├ [247] ╭ VulnerabilityID : CVE-2026-15806 
+│                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
+│                       │       ├ PkgName         : python-unversioned-command 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
+│                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
+│                       │       ├ Fingerprint     : sha256:4d36a08b7d021222f74c850c81589d69d866c24f165401608c86
+│                       │       │                   3c11dee0f22a 
+│                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
+│                       │       │                    scheme matching 
+│                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
+│                       │       │                   along with its subclasses HTTPPasswordMgrWithDefaultRealm
+│                       │       │                   and HTTPPasswordMgrWithPriorAuth, did not take the URL
+│                       │       │                   scheme into account when matching stored credentials
+│                       │       │                   against a requested URL. Credentials added for an https://
+│                       │       │                   URL were also used for requests to the same host over
+│                       │       │                   http://, so an attacker able to redirect or downgrade a
+│                       │       │                   client to plain HTTP (for example, via an HTTPS-to-HTTP
+│                       │       │                   redirect or an on-path position) could capture credentials
+│                       │       │                   in cleartext. Credentials added for http:// URLs could
+│                       │       │                   likewise be sent over https://.
+│                       │       │                   
+│                       │       │                   Credential matching is now scoped by URL scheme.
+│                       │       │                   Credentials registered with a URL that includes a scheme
+│                       │       │                   are only used for requests with the same scheme.
+│                       │       │                   Credentials registered with a bare authority (such as
+│                       │       │                   example.com or example.com:8080) continue to match any
+│                       │       │                   scheme, preserving compatibility with existing code,
+│                       │       │                   including proxy authentication.
+│                       │       │                   Users who cannot upgrade immediately can mitigate by
+│                       │       │                   ensuring that applications never make plain http://
+│                       │       │                   requests to hosts for which credentials are registered, for
+│                       │       │                    example by not following redirects to http:// URLs. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-319 
+│                       │       │                  ╰ [1]: CWE-522 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ photon : 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            H/VI:N/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I
+│                       │       │                            │           :N/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/3 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-15806 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/641be42bb07
+│                       │       │                  │       921ba0f8bffe228b1dc706b092ef6 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/851cf9a7142
+│                       │       │                  │       ecbdd39f831055533f58284ad2bcc 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/95355ee3a8e
+│                       │       │                  │       1d3c3d4858d1973aa42a9b91a2801 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a0d023fbd23
+│                       │       │                  │       773e24b35d8368789470e22cda5d8 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/a2773a34183
+│                       │       │                  │       b7d94a243bb98fd658926cc5348ce 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/a7bb524fef6
+│                       │       │                  │       1f77ede01f660ffbd591e1d5837ce 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/dac88d86150
+│                       │       │                  │       78c55f1304ea4c7a2d822700d4e5a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/155694 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/155696 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/3OKPE5S75KDNA7FY7AI3PL2MXM2X5R
+│                       │       │                  │       B3/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-15806 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-15806 
+│                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
+│                       ├ [248] ╭ VulnerabilityID : CVE-2026-16052 
+│                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
+│                       │       ├ PkgName         : python-unversioned-command 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
+│                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14674,12 +15038,92 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [247] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [249] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
+│                       │       ├ Fingerprint     : sha256:254f01a7cc8d6bac16e93ac2624e1cbc22973e9e9a2750068389
+│                       │       │                   b40f64011380 
+│                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
+│                       │       │                   processing breaks IDNA interoperability 
+│                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
+│                       │       │                   3454 tables 
+│                       │       │                   B.2 or B.3 correctly: the latest Unicode codepoint
+│                       │       │                   attributes were used 
+│                       │       │                   instead of the specified Unicode 3.2.0. This behavior would
+│                       │       │                    cause 
+│                       │       │                   mismatches when processing domain names using IDNA 2003
+│                       │       │                   (the "idna" 
+│                       │       │                   codec) and the in_table_b2() function of the "stringprep"
+│                       │       │                   module. This 
+│                       │       │                   only affects domain names containing characters that were
+│                       │       │                   not previously
+│                       │       │                    registered or had their Unicode attributes such as
+│                       │       │                   case-folding 
+│                       │       │                   behavior updated since Unicode 3.2.0. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-436 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/2 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-17084 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1e54caa0966
+│                       │       │                  │       78a38afcabecabb1ff72400dd6bae 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5181304bcec
+│                       │       │                  │       9cfc3c15311741c9154cdff2e3fd7 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/69f92ebaec6
+│                       │       │                  │       81e9149dfd70fd02d4ed52d2a6296 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/7e109d084d5
+│                       │       │                  │       5e7eb25837a5f3b47ef9beee547bc 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c016c2535b7
+│                       │       │                  │       4227fddf2cf7334dbfead6c930214 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/c28b121a4f0
+│                       │       │                  │       b975937c8b5a1b4934bb361d84296 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/c42790b34f6
+│                       │       │                  │       34051750e5da340d17c7da19e4784 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/d397a4979cf
+│                       │       │                  │       c80a8cd6c73838aa10e9c8cf5ef72 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/issues/155292 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/pull/155293 
+│                       │       │                  ├ [17]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/EUHHTC6EV7HCLSUHP25C5VHSV4V2MU
+│                       │       │                  │       ZN/ 
+│                       │       │                  ├ [18]: https://nvd.nist.gov/vuln/detail/CVE-2026-17084 
+│                       │       │                  ╰ [19]: https://www.cve.org/CVERecord?id=CVE-2026-17084 
+│                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
+│                       ├ [250] ╭ VulnerabilityID : CVE-2026-19672 
+│                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
+│                       │       ├ PkgName         : python-unversioned-command 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
+│                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14716,7 +15160,8 @@
 │                       │       │                   never created. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-22 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
 │                       │       │                  ├ photon : 2 
@@ -14729,21 +15174,25 @@
 │                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/08/25
 │                       │       │                  │      /10 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-19672 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/156000 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2]: https://access.redhat.com/security/cve/CVE-2026-19672 
+│                       │       │                  ├ [3]: https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5]: https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6]: https://github.com/python/cpython/pull/156000 
+│                       │       │                  ├ [7]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/J2WT2ALRWEXQJOB3C7Q2HYWUXP3CINWO
 │                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
-│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
+│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [248] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [251] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14809,12 +15258,12 @@
 │                       │       │                          03/15 
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [249] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [252] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14839,13 +15288,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 7.5 
+│                       │       │                  │        ╰ V40Score : 6 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 7.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:
@@ -14929,12 +15385,12 @@
 │                       │       │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-3644 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [250] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [253] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -14958,6 +15414,7 @@
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ bitnami    : 3 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
@@ -14967,6 +15424,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -15053,12 +15516,12 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-4224 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [251] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [254] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : end_of_life 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15117,12 +15580,12 @@
 │                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-42308 
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [252] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [255] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15184,12 +15647,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2026-4360 
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [253] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [256] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15287,12 +15750,12 @@
 │                       │       │                  ╰ [42]: https://www.cve.org/CVERecord?id=CVE-2026-5713 
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [254] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [257] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15317,6 +15780,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -15326,6 +15790,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/
+│                       │       │                  │         │            I:L/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:
+│                       │       │                  │         │            L/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 6.1 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
@@ -15366,12 +15836,12 @@
 │                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-6019 
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [255] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [258] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15394,6 +15864,7 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-331 
 │                       │       ├ VendorSeverity   ╭ amazon : 2 
 │                       │       │                  ├ bitnami: 3 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 3 
 │                       │       │                  ├ photon : 3 
 │                       │       │                  ├ redhat : 2 
@@ -15401,6 +15872,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6.3 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -15435,12 +15912,12 @@
 │                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-7210 
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [256] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [259] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15503,12 +15980,83 @@
 │                       │       │                          04/9 
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [257] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [260] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
+│                       │       ├ Fingerprint     : sha256:fd1b31859655ddd8f67c5a1bf883e9e59eb30c24507672dd2d4b
+│                       │       │                   a75af5431c52 
+│                       │       ├ Title           : python: Python tarfile module: Security filter bypass
+│                       │       │                   allows arbitrary file write 
+│                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
+│                       │       │                   support links, it falls back to extracting a member from
+│                       │       │                   the archive. In this case, the filter function is run
+│                       │       │                   twice: once for the extracted member, and once with name
+│                       │       │                   set to the location of the link. For one of the calls, the
+│                       │       │                   return value was ignored. Instead, the member should be
+│                       │       │                   skipped if either call returns None. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-22 
+│                       │       │                  ╰ [1]: CWE-59 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 2 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 5.7 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 5.7 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
+│                       │       │                  │       1/8 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-87910 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/2eb0c2f1dc7
+│                       │       │                  │       1847731b6ab30aebefd058d482a7f 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/3105a3498aa
+│                       │       │                  │       f681ce128cf5baf83c2e5574267c5 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/764fd0af8d9
+│                       │       │                  │       e19d3684a58d2e58bf770f0605036 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/9c17bace90f
+│                       │       │                  │       88dfba6d0e2fe23c8e7ae35f83955 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a4919937a4e
+│                       │       │                  │       1e69a0d178909c6f20557eca5d1d0 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c1f106d240c
+│                       │       │                  │       4ffcb3608ed0a20e8aba6c865f6d3 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/d9565e54b1f
+│                       │       │                  │       c6d63c5be9afd58114499128fa57b 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/fb2f0bbc3b3
+│                       │       │                  │       5264f09cc2cb2934b7987527a6bc2 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157265 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157266 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/57TBTLL2W6APMZR3A25B2YV7GL3EPT
+│                       │       │                  │       DJ/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-87910 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-87910 
+│                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
+│                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
+│                       ├ [261] ╭ VulnerabilityID : CVE-2025-13462 
+│                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
+│                       │       ├ PkgName         : python-unversioned-command 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
+│                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15533,11 +16081,18 @@
 │                       │       │                  ╰ [2]: CWE-434 
 │                       │       ├ VendorSeverity   ╭ amazon: 3 
 │                       │       │                  ├ azure : 1 
+│                       │       │                  ├ julia : 1 
 │                       │       │                  ├ nvd   : 1 
 │                       │       │                  ├ photon: 1 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 3.3 
+│                       │       │                  │        ╰ V40Score : 2 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 3.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:
@@ -15566,12 +16121,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2025-13462 
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [258] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [262] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15628,12 +16183,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2025-1795 
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [259] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [263] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15679,12 +16234,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [260] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [264] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15739,12 +16294,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-18503 
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [261] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [265] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15766,13 +16321,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.5 
+│                       │       │                  │        ╰ V40Score : 5.7 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 5.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
@@ -15854,12 +16416,12 @@
 │                       │       │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-2297 
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [262] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [266] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python-unversioned-command@3.9.25-16.el9_9.noarch 
 │                       │       ├ PkgName         : python-unversioned-command 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python-unversioned-command@3.9.25-16.
 │                       │       │                  │       el9_9?arch=noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : dc4786c86d2be3 
+│                       │       │                  ╰ UID : 41f5332e2394e97e 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15906,12 +16468,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-3479 
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [263] ╭ VulnerabilityID : CVE-2026-82049 
+│                       ├ [267] ╭ VulnerabilityID : CVE-2026-82049 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -15933,7 +16495,8 @@
 │                       │       │                   extracted tree. 
 │                       │       ├ Severity        : HIGH 
 │                       │       ├ CweIDs           ─ [0]: CWE-59 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ╰ redhat : 3 
@@ -15945,38 +16508,42 @@
 │                       │       │                            ╰ V3Score : 7.1 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
 │                       │       │                  │       4/27 
-│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-82049 
-│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/197663d63af
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-82049 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/197663d63af
 │                       │       │                  │       ed27f66e10e23c194e8a634e60913 
-│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/28f315486b3
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/28f315486b3
 │                       │       │                  │       da0352b9a1de1c3c97f4127ba4771 
-│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/5a57248b22a
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5a57248b22a
 │                       │       │                  │       d3b9aafcaaadae2c304a1923daeca 
-│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/b38be2e6cf9
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/b38be2e6cf9
 │                       │       │                  │       d989075ab73412c63e003ebad4ff3 
-│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/b8f23e30709
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/b8f23e30709
 │                       │       │                  │       7552eaea2604383a12ab280520d0d 
-│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/c66df4e7043
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c66df4e7043
 │                       │       │                  │       5d257fd488b35ea129c6f317433a8 
-│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/cc1689830c6
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/cc1689830c6
 │                       │       │                  │       b9aaddded2fb9f2fe8116867e2c0e 
-│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/cccc7ec3021
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/cccc7ec3021
 │                       │       │                  │       2dba2abef53ce4a2bed112ddb690c 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/157190 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/157191 
-│                       │       │                  ├ [12]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157190 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157191 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/EFJWGAZJA56AKSBR2WHMHQZO7RRLZP
 │                       │       │                  │       RH/ 
-│                       │       │                  ├ [13]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
-│                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
 │                       │       ├ PublishedDate   : 2026-09-14T19:17:50.927Z 
 │                       │       ╰ LastModifiedDate: 2026-10-11T01:16:25.82Z 
-│                       ├ [264] ╭ VulnerabilityID : CVE-2025-11468 
+│                       ├ [268] ╭ VulnerabilityID : CVE-2025-11468 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16030,12 +16597,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2025-11468 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.69Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:30:31.043Z 
-│                       ├ [265] ╭ VulnerabilityID : CVE-2025-12781 
+│                       ├ [269] ╭ VulnerabilityID : CVE-2025-12781 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16077,9 +16644,16 @@
 │                       │       │                   outside of altchars. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-704 
-│                       │       ├ VendorSeverity   ╭ nvd   : 2 
+│                       │       ├ VendorSeverity   ╭ julia : 2 
+│                       │       │                  ├ nvd   : 2 
 │                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.3 
+│                       │       │                  │        ╰ V40Score : 6.3 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 5.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -16105,12 +16679,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2025-12781 
 │                       │       ├ PublishedDate   : 2026-01-21T20:16:04.423Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:32:56.797Z 
-│                       ├ [266] ╭ VulnerabilityID : CVE-2025-13837 
+│                       ├ [270] ╭ VulnerabilityID : CVE-2025-13837 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16131,6 +16705,7 @@
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 1 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -16140,6 +16715,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:L/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
@@ -16223,12 +16804,12 @@
 │                       │       │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2025-13837 
 │                       │       ├ PublishedDate   : 2025-12-01T18:16:04.38Z 
 │                       │       ╰ LastModifiedDate: 2026-09-03T03:15:21.037Z 
-│                       ├ [267] ╭ VulnerabilityID : CVE-2025-15282 
+│                       ├ [271] ╭ VulnerabilityID : CVE-2025-15282 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16338,12 +16919,12 @@
 │                       │       │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2025-15282 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.883Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:37:31.58Z 
-│                       ├ [268] ╭ VulnerabilityID : CVE-2025-4516 
+│                       ├ [272] ╭ VulnerabilityID : CVE-2025-4516 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16466,12 +17047,12 @@
 │                       │       │                  ╰ [59]: https://www.cve.org/CVERecord?id=CVE-2025-4516 
 │                       │       ├ PublishedDate   : 2025-05-15T14:15:31.753Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44.797Z 
-│                       ├ [269] ╭ VulnerabilityID : CVE-2026-0672 
+│                       ├ [273] ╭ VulnerabilityID : CVE-2026-0672 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16584,12 +17165,12 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-0672 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:52.68Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:11:11.133Z 
-│                       ├ [270] ╭ VulnerabilityID : CVE-2026-0864 
+│                       ├ [274] ╭ VulnerabilityID : CVE-2026-0864 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16614,12 +17195,19 @@
 │                       │       ├ VendorSeverity   ╭ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 2 
 │                       │       │                  ├ photon : 2 
 │                       │       │                  ├ redhat : 2 
 │                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
 │                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 4.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:H/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
 │                       │       │                  │         ╰ V40Score : 4.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :H/A:N 
@@ -16651,14 +17239,16 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-0864 
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [271] ╭ VulnerabilityID : CVE-2026-116566 
+│                       ├ [275] ╭ VulnerabilityID : CVE-2026-116566 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104736 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.9.25-17.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -16717,12 +17307,12 @@
 │                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
-│                       ├ [272] ╭ VulnerabilityID : CVE-2026-119170 
+│                       ├ [276] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16762,12 +17352,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
 │                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
-│                       ├ [273] ╭ VulnerabilityID : CVE-2026-11972 
+│                       ├ [277] ╭ VulnerabilityID : CVE-2026-11972 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16792,7 +17382,8 @@
 │                       │       │                  ├ azure  : 3 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ├ photon : 3 
-│                       │       │                  ╰ redhat : 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
 │                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                  │         ╰ V40Score : 8.2 
@@ -16823,12 +17414,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-11972 
 │                       │       ├ PublishedDate   : 2026-06-23T23:16:49.033Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [274] ╭ VulnerabilityID : CVE-2026-124249 
+│                       ├ [278] ╭ VulnerabilityID : CVE-2026-124249 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16882,12 +17473,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-124249 
 │                       │       ├ PublishedDate   : 2026-11-09T15:17:14.963Z 
 │                       │       ╰ LastModifiedDate: 2026-11-12T17:17:30.29Z 
-│                       ├ [275] ╭ VulnerabilityID : CVE-2026-1502 
+│                       ├ [279] ╭ VulnerabilityID : CVE-2026-1502 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -16999,12 +17590,174 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-1502 
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [276] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [280] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
+│                       │       ├ Fingerprint     : sha256:2967c8a821c5c3feb32765ea953db8755bc67993a5da924f5b30
+│                       │       │                   a5dbd772f60b 
+│                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
+│                       │       │                   memory pre-allocation 
+│                       │       ├ Description     : When decompressing crafted zip files using the
+│                       │       │                   bzip/LZMA/Zstandard 
+│                       │       │                   
+│                       │       │                   compressions, Python could use an attacker-controlled size
+│                       │       │                   to 
+│                       │       │                   pre-allocate memory, possibly resulting in memory
+│                       │       │                   exhaustion. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-400 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 1 
+│                       │       │                  ├ bitnami: 1 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 2.1 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :N/A:H 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-15310 
+│                       │       │                  ├ [2] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [4] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/09a2e7e6678
+│                       │       │                  │       b4f65449e7ad8f112c48f944591e2 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1b424c0178a
+│                       │       │                  │       01e155fd0267dc28a8fc1159b33a8 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/31980e84b9a
+│                       │       │                  │       708424a0a1dfecde3fc991e313f89 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/6257029de42
+│                       │       │                  │       ef89b67f3d20137de87d43e197530 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/9d167992b59
+│                       │       │                  │       cf5e23c66b9ed742b13f5925f7d70 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c2bfbcdd1a1
+│                       │       │                  │       1690507a10bc0998f95b8dc6b6fac 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/dcdd406ddbf
+│                       │       │                  │       c4cb29b24c3df17cbabe21d316ce1 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e2311cfb3dd
+│                       │       │                  │       518f008f312fe0631f4f7490d237a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/f507e6946a3
+│                       │       │                  │       194e83e1d7b8ee6e14567175e46de 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/commit/f897dbf2f36
+│                       │       │                  │       a5935700b7c2d94d4681d2136b7d4 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/issues/156002 
+│                       │       │                  ├ [17]: https://github.com/python/cpython/pull/156003 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/YUHXURX2WZGKGNA4ANYBQS2VZRYQ5J
+│                       │       │                  │       NK/ 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-15310 
+│                       │       │                  ╰ [20]: https://www.cve.org/CVERecord?id=CVE-2026-15310 
+│                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
+│                       ├ [281] ╭ VulnerabilityID : CVE-2026-15806 
+│                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
+│                       │       ├ Fingerprint     : sha256:9baec9892add0f9493b0d386e572769a189c3280677a0a9d948c
+│                       │       │                   7234cffeff35 
+│                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
+│                       │       │                    scheme matching 
+│                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
+│                       │       │                   along with its subclasses HTTPPasswordMgrWithDefaultRealm
+│                       │       │                   and HTTPPasswordMgrWithPriorAuth, did not take the URL
+│                       │       │                   scheme into account when matching stored credentials
+│                       │       │                   against a requested URL. Credentials added for an https://
+│                       │       │                   URL were also used for requests to the same host over
+│                       │       │                   http://, so an attacker able to redirect or downgrade a
+│                       │       │                   client to plain HTTP (for example, via an HTTPS-to-HTTP
+│                       │       │                   redirect or an on-path position) could capture credentials
+│                       │       │                   in cleartext. Credentials added for http:// URLs could
+│                       │       │                   likewise be sent over https://.
+│                       │       │                   
+│                       │       │                   Credential matching is now scoped by URL scheme.
+│                       │       │                   Credentials registered with a URL that includes a scheme
+│                       │       │                   are only used for requests with the same scheme.
+│                       │       │                   Credentials registered with a bare authority (such as
+│                       │       │                   example.com or example.com:8080) continue to match any
+│                       │       │                   scheme, preserving compatibility with existing code,
+│                       │       │                   including proxy authentication.
+│                       │       │                   Users who cannot upgrade immediately can mitigate by
+│                       │       │                   ensuring that applications never make plain http://
+│                       │       │                   requests to hosts for which credentials are registered, for
+│                       │       │                    example by not following redirects to http:// URLs. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-319 
+│                       │       │                  ╰ [1]: CWE-522 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ photon : 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            H/VI:N/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I
+│                       │       │                            │           :N/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/3 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-15806 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/641be42bb07
+│                       │       │                  │       921ba0f8bffe228b1dc706b092ef6 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/851cf9a7142
+│                       │       │                  │       ecbdd39f831055533f58284ad2bcc 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/95355ee3a8e
+│                       │       │                  │       1d3c3d4858d1973aa42a9b91a2801 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a0d023fbd23
+│                       │       │                  │       773e24b35d8368789470e22cda5d8 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/a2773a34183
+│                       │       │                  │       b7d94a243bb98fd658926cc5348ce 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/a7bb524fef6
+│                       │       │                  │       1f77ede01f660ffbd591e1d5837ce 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/dac88d86150
+│                       │       │                  │       78c55f1304ea4c7a2d822700d4e5a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/155694 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/155696 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/3OKPE5S75KDNA7FY7AI3PL2MXM2X5R
+│                       │       │                  │       B3/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-15806 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-15806 
+│                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
+│                       ├ [282] ╭ VulnerabilityID : CVE-2026-16052 
+│                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17046,12 +17799,92 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [277] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [283] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
+│                       │       ├ Fingerprint     : sha256:1ec8f6b85fc40de85b57164a924c333d9ab746c28cfeb06b4ecd
+│                       │       │                   711124fc88ca 
+│                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
+│                       │       │                   processing breaks IDNA interoperability 
+│                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
+│                       │       │                   3454 tables 
+│                       │       │                   B.2 or B.3 correctly: the latest Unicode codepoint
+│                       │       │                   attributes were used 
+│                       │       │                   instead of the specified Unicode 3.2.0. This behavior would
+│                       │       │                    cause 
+│                       │       │                   mismatches when processing domain names using IDNA 2003
+│                       │       │                   (the "idna" 
+│                       │       │                   codec) and the in_table_b2() function of the "stringprep"
+│                       │       │                   module. This 
+│                       │       │                   only affects domain names containing characters that were
+│                       │       │                   not previously
+│                       │       │                    registered or had their Unicode attributes such as
+│                       │       │                   case-folding 
+│                       │       │                   behavior updated since Unicode 3.2.0. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-436 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/2 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-17084 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1e54caa0966
+│                       │       │                  │       78a38afcabecabb1ff72400dd6bae 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5181304bcec
+│                       │       │                  │       9cfc3c15311741c9154cdff2e3fd7 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/69f92ebaec6
+│                       │       │                  │       81e9149dfd70fd02d4ed52d2a6296 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/7e109d084d5
+│                       │       │                  │       5e7eb25837a5f3b47ef9beee547bc 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c016c2535b7
+│                       │       │                  │       4227fddf2cf7334dbfead6c930214 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/c28b121a4f0
+│                       │       │                  │       b975937c8b5a1b4934bb361d84296 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/c42790b34f6
+│                       │       │                  │       34051750e5da340d17c7da19e4784 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/d397a4979cf
+│                       │       │                  │       c80a8cd6c73838aa10e9c8cf5ef72 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/issues/155292 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/pull/155293 
+│                       │       │                  ├ [17]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/EUHHTC6EV7HCLSUHP25C5VHSV4V2MU
+│                       │       │                  │       ZN/ 
+│                       │       │                  ├ [18]: https://nvd.nist.gov/vuln/detail/CVE-2026-17084 
+│                       │       │                  ╰ [19]: https://www.cve.org/CVERecord?id=CVE-2026-17084 
+│                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
+│                       ├ [284] ╭ VulnerabilityID : CVE-2026-19672 
+│                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17088,7 +17921,8 @@
 │                       │       │                   never created. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-22 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
 │                       │       │                  ├ photon : 2 
@@ -17101,21 +17935,25 @@
 │                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/08/25
 │                       │       │                  │      /10 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-19672 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/156000 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2]: https://access.redhat.com/security/cve/CVE-2026-19672 
+│                       │       │                  ├ [3]: https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5]: https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6]: https://github.com/python/cpython/pull/156000 
+│                       │       │                  ├ [7]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/J2WT2ALRWEXQJOB3C7Q2HYWUXP3CINWO
 │                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
-│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
+│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [278] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [285] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17181,12 +18019,12 @@
 │                       │       │                          03/15 
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [279] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [286] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17211,13 +18049,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 7.5 
+│                       │       │                  │        ╰ V40Score : 6 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 7.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:
@@ -17301,12 +18146,12 @@
 │                       │       │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-3644 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [280] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [287] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17330,6 +18175,7 @@
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ bitnami    : 3 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
@@ -17339,6 +18185,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -17425,12 +18277,12 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-4224 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [281] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [288] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : end_of_life 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17489,12 +18341,12 @@
 │                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-42308 
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [282] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [289] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17556,12 +18408,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2026-4360 
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [283] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [290] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17659,12 +18511,12 @@
 │                       │       │                  ╰ [42]: https://www.cve.org/CVERecord?id=CVE-2026-5713 
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [284] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [291] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17689,6 +18541,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -17698,6 +18551,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/
+│                       │       │                  │         │            I:L/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:
+│                       │       │                  │         │            L/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 6.1 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
@@ -17738,12 +18597,12 @@
 │                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-6019 
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [285] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [292] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17766,6 +18625,7 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-331 
 │                       │       ├ VendorSeverity   ╭ amazon : 2 
 │                       │       │                  ├ bitnami: 3 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 3 
 │                       │       │                  ├ photon : 3 
 │                       │       │                  ├ redhat : 2 
@@ -17773,6 +18633,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6.3 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -17807,12 +18673,12 @@
 │                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-7210 
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [286] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [293] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17875,12 +18741,83 @@
 │                       │       │                          04/9 
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [287] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [294] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
+│                       │       ├ Fingerprint     : sha256:78e900c03e8c4e231ce7e2da4fbe16bbdc3f5ce36df687411622
+│                       │       │                   d8ba5bcdf88d 
+│                       │       ├ Title           : python: Python tarfile module: Security filter bypass
+│                       │       │                   allows arbitrary file write 
+│                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
+│                       │       │                   support links, it falls back to extracting a member from
+│                       │       │                   the archive. In this case, the filter function is run
+│                       │       │                   twice: once for the extracted member, and once with name
+│                       │       │                   set to the location of the link. For one of the calls, the
+│                       │       │                   return value was ignored. Instead, the member should be
+│                       │       │                   skipped if either call returns None. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-22 
+│                       │       │                  ╰ [1]: CWE-59 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 2 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 5.7 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 5.7 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
+│                       │       │                  │       1/8 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-87910 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/2eb0c2f1dc7
+│                       │       │                  │       1847731b6ab30aebefd058d482a7f 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/3105a3498aa
+│                       │       │                  │       f681ce128cf5baf83c2e5574267c5 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/764fd0af8d9
+│                       │       │                  │       e19d3684a58d2e58bf770f0605036 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/9c17bace90f
+│                       │       │                  │       88dfba6d0e2fe23c8e7ae35f83955 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a4919937a4e
+│                       │       │                  │       1e69a0d178909c6f20557eca5d1d0 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c1f106d240c
+│                       │       │                  │       4ffcb3608ed0a20e8aba6c865f6d3 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/d9565e54b1f
+│                       │       │                  │       c6d63c5be9afd58114499128fa57b 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/fb2f0bbc3b3
+│                       │       │                  │       5264f09cc2cb2934b7987527a6bc2 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157265 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157266 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/57TBTLL2W6APMZR3A25B2YV7GL3EPT
+│                       │       │                  │       DJ/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-87910 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-87910 
+│                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
+│                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
+│                       ├ [295] ╭ VulnerabilityID : CVE-2025-13462 
+│                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
+│                       │       │                  │       istro=redhat-9.9 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -17905,11 +18842,18 @@
 │                       │       │                  ╰ [2]: CWE-434 
 │                       │       ├ VendorSeverity   ╭ amazon: 3 
 │                       │       │                  ├ azure : 1 
+│                       │       │                  ├ julia : 1 
 │                       │       │                  ├ nvd   : 1 
 │                       │       │                  ├ photon: 1 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 3.3 
+│                       │       │                  │        ╰ V40Score : 2 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 3.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:
@@ -17938,12 +18882,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2025-13462 
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [288] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [296] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18000,12 +18944,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2025-1795 
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [289] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [297] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18051,12 +18995,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [290] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [298] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18111,12 +19055,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-18503 
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [291] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [299] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18138,13 +19082,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.5 
+│                       │       │                  │        ╰ V40Score : 5.7 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 5.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
@@ -18226,12 +19177,12 @@
 │                       │       │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-2297 
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [292] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [300] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python3@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3@3.9.25-16.el9_9?arch=x86_64&d
 │                       │       │                  │       istro=redhat-9.9 
-│                       │       │                  ╰ UID : 4db1cf22ae265e23 
+│                       │       │                  ╰ UID : 36b59e14dd6a559c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18278,12 +19229,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-3479 
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [293] ╭ VulnerabilityID : CVE-2026-82049 
+│                       ├ [301] ╭ VulnerabilityID : CVE-2026-82049 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18305,7 +19256,8 @@
 │                       │       │                   extracted tree. 
 │                       │       ├ Severity        : HIGH 
 │                       │       ├ CweIDs           ─ [0]: CWE-59 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ╰ redhat : 3 
@@ -18317,38 +19269,42 @@
 │                       │       │                            ╰ V3Score : 7.1 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
 │                       │       │                  │       4/27 
-│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-82049 
-│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/197663d63af
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-82049 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/197663d63af
 │                       │       │                  │       ed27f66e10e23c194e8a634e60913 
-│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/28f315486b3
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/28f315486b3
 │                       │       │                  │       da0352b9a1de1c3c97f4127ba4771 
-│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/5a57248b22a
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5a57248b22a
 │                       │       │                  │       d3b9aafcaaadae2c304a1923daeca 
-│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/b38be2e6cf9
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/b38be2e6cf9
 │                       │       │                  │       d989075ab73412c63e003ebad4ff3 
-│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/b8f23e30709
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/b8f23e30709
 │                       │       │                  │       7552eaea2604383a12ab280520d0d 
-│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/c66df4e7043
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c66df4e7043
 │                       │       │                  │       5d257fd488b35ea129c6f317433a8 
-│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/cc1689830c6
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/cc1689830c6
 │                       │       │                  │       b9aaddded2fb9f2fe8116867e2c0e 
-│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/cccc7ec3021
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/cccc7ec3021
 │                       │       │                  │       2dba2abef53ce4a2bed112ddb690c 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/157190 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/157191 
-│                       │       │                  ├ [12]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157190 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157191 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/EFJWGAZJA56AKSBR2WHMHQZO7RRLZP
 │                       │       │                  │       RH/ 
-│                       │       │                  ├ [13]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
-│                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-82049 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-82049 
 │                       │       ├ PublishedDate   : 2026-09-14T19:17:50.927Z 
 │                       │       ╰ LastModifiedDate: 2026-10-11T01:16:25.82Z 
-│                       ├ [294] ╭ VulnerabilityID : CVE-2025-11468 
+│                       ├ [302] ╭ VulnerabilityID : CVE-2025-11468 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18402,12 +19358,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2025-11468 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.69Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:30:31.043Z 
-│                       ├ [295] ╭ VulnerabilityID : CVE-2025-12781 
+│                       ├ [303] ╭ VulnerabilityID : CVE-2025-12781 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18449,9 +19405,16 @@
 │                       │       │                   outside of altchars. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-704 
-│                       │       ├ VendorSeverity   ╭ nvd   : 2 
+│                       │       ├ VendorSeverity   ╭ julia : 2 
+│                       │       │                  ├ nvd   : 2 
 │                       │       │                  ╰ redhat: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.3 
+│                       │       │                  │        ╰ V40Score : 6.3 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 5.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -18477,12 +19440,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2025-12781 
 │                       │       ├ PublishedDate   : 2026-01-21T20:16:04.423Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:32:56.797Z 
-│                       ├ [296] ╭ VulnerabilityID : CVE-2025-13837 
+│                       ├ [304] ╭ VulnerabilityID : CVE-2025-13837 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18503,6 +19466,7 @@
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 1 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -18512,6 +19476,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:L/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 5.5 
@@ -18595,12 +19565,12 @@
 │                       │       │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2025-13837 
 │                       │       ├ PublishedDate   : 2025-12-01T18:16:04.38Z 
 │                       │       ╰ LastModifiedDate: 2026-09-03T03:15:21.037Z 
-│                       ├ [297] ╭ VulnerabilityID : CVE-2025-15282 
+│                       ├ [305] ╭ VulnerabilityID : CVE-2025-15282 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18710,12 +19680,12 @@
 │                       │       │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2025-15282 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:50.883Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T08:37:31.58Z 
-│                       ├ [298] ╭ VulnerabilityID : CVE-2025-4516 
+│                       ├ [306] ╭ VulnerabilityID : CVE-2025-4516 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18838,12 +19808,12 @@
 │                       │       │                  ╰ [59]: https://www.cve.org/CVERecord?id=CVE-2025-4516 
 │                       │       ├ PublishedDate   : 2025-05-15T14:15:31.753Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44.797Z 
-│                       ├ [299] ╭ VulnerabilityID : CVE-2026-0672 
+│                       ├ [307] ╭ VulnerabilityID : CVE-2026-0672 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18956,12 +19926,12 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-0672 
 │                       │       ├ PublishedDate   : 2026-01-20T22:15:52.68Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:11:11.133Z 
-│                       ├ [300] ╭ VulnerabilityID : CVE-2026-0864 
+│                       ├ [308] ╭ VulnerabilityID : CVE-2026-0864 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -18986,12 +19956,19 @@
 │                       │       ├ VendorSeverity   ╭ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 2 
 │                       │       │                  ├ photon : 2 
 │                       │       │                  ├ redhat : 2 
 │                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
 │                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 4.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:H/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 5.5 
 │                       │       │                  │         ╰ V40Score : 4.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :H/A:N 
@@ -19023,14 +20000,16 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-0864 
 │                       │       ├ PublishedDate   : 2026-06-23T18:17:41.243Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [301] ╭ VulnerabilityID : CVE-2026-116566 
+│                       ├ [309] ╭ VulnerabilityID : CVE-2026-116566 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104736 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.9.25-17.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -19089,12 +20068,12 @@
 │                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
-│                       ├ [302] ╭ VulnerabilityID : CVE-2026-119170 
+│                       ├ [310] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19134,12 +20113,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
 │                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
-│                       ├ [303] ╭ VulnerabilityID : CVE-2026-11972 
+│                       ├ [311] ╭ VulnerabilityID : CVE-2026-11972 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19164,7 +20143,8 @@
 │                       │       │                  ├ azure  : 3 
 │                       │       │                  ├ bitnami: 3 
 │                       │       │                  ├ photon : 3 
-│                       │       │                  ╰ redhat : 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
 │                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                  │         ╰ V40Score : 8.2 
@@ -19195,12 +20175,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-11972 
 │                       │       ├ PublishedDate   : 2026-06-23T23:16:49.033Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [304] ╭ VulnerabilityID : CVE-2026-124249 
+│                       ├ [312] ╭ VulnerabilityID : CVE-2026-124249 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19254,12 +20234,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-124249 
 │                       │       ├ PublishedDate   : 2026-11-09T15:17:14.963Z 
 │                       │       ╰ LastModifiedDate: 2026-11-12T17:17:30.29Z 
-│                       ├ [305] ╭ VulnerabilityID : CVE-2026-1502 
+│                       ├ [313] ╭ VulnerabilityID : CVE-2026-1502 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19371,12 +20351,174 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-1502 
 │                       │       ├ PublishedDate   : 2026-04-10T18:16:40.97Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:30.89Z 
-│                       ├ [306] ╭ VulnerabilityID : CVE-2026-16052 
+│                       ├ [314] ╭ VulnerabilityID : CVE-2026-15310 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15310 
+│                       │       ├ Fingerprint     : sha256:179553af236aaa03e1957065fa54f62a783f2e5428e30af22868
+│                       │       │                   36ec959e4aa9 
+│                       │       ├ Title           : python: Python: Denial of Service via crafted zip file
+│                       │       │                   memory pre-allocation 
+│                       │       ├ Description     : When decompressing crafted zip files using the
+│                       │       │                   bzip/LZMA/Zstandard 
+│                       │       │                   
+│                       │       │                   compressions, Python could use an attacker-controlled size
+│                       │       │                   to 
+│                       │       │                   pre-allocate memory, possibly resulting in memory
+│                       │       │                   exhaustion. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-400 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 1 
+│                       │       │                  ├ bitnami: 1 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 2.1 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :N/A:H 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-15310 
+│                       │       │                  ├ [2] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [4] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/09a2e7e6678
+│                       │       │                  │       b4f65449e7ad8f112c48f944591e2 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1b424c0178a
+│                       │       │                  │       01e155fd0267dc28a8fc1159b33a8 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/31980e84b9a
+│                       │       │                  │       708424a0a1dfecde3fc991e313f89 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/6257029de42
+│                       │       │                  │       ef89b67f3d20137de87d43e197530 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/9d167992b59
+│                       │       │                  │       cf5e23c66b9ed742b13f5925f7d70 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c2bfbcdd1a1
+│                       │       │                  │       1690507a10bc0998f95b8dc6b6fac 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/dcdd406ddbf
+│                       │       │                  │       c4cb29b24c3df17cbabe21d316ce1 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e2311cfb3dd
+│                       │       │                  │       518f008f312fe0631f4f7490d237a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/f507e6946a3
+│                       │       │                  │       194e83e1d7b8ee6e14567175e46de 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/commit/f897dbf2f36
+│                       │       │                  │       a5935700b7c2d94d4681d2136b7d4 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/issues/156002 
+│                       │       │                  ├ [17]: https://github.com/python/cpython/pull/156003 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/YUHXURX2WZGKGNA4ANYBQS2VZRYQ5J
+│                       │       │                  │       NK/ 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-15310 
+│                       │       │                  ╰ [20]: https://www.cve.org/CVERecord?id=CVE-2026-15310 
+│                       │       ├ PublishedDate   : 2026-08-25T15:16:30.027Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:27.24Z 
+│                       ├ [315] ╭ VulnerabilityID : CVE-2026-15806 
+│                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-15806 
+│                       │       ├ Fingerprint     : sha256:d20542972e550e387640d2da16f20b6baff8230ba6ef99941b55
+│                       │       │                   647e54f991e2 
+│                       │       ├ Title           : python: Python: Information disclosure due to incorrect URL
+│                       │       │                    scheme matching 
+│                       │       ├ Description     : The HTTPPasswordMgr class in the urllib.request module,
+│                       │       │                   along with its subclasses HTTPPasswordMgrWithDefaultRealm
+│                       │       │                   and HTTPPasswordMgrWithPriorAuth, did not take the URL
+│                       │       │                   scheme into account when matching stored credentials
+│                       │       │                   against a requested URL. Credentials added for an https://
+│                       │       │                   URL were also used for requests to the same host over
+│                       │       │                   http://, so an attacker able to redirect or downgrade a
+│                       │       │                   client to plain HTTP (for example, via an HTTPS-to-HTTP
+│                       │       │                   redirect or an on-path position) could capture credentials
+│                       │       │                   in cleartext. Credentials added for http:// URLs could
+│                       │       │                   likewise be sent over https://.
+│                       │       │                   
+│                       │       │                   Credential matching is now scoped by URL scheme.
+│                       │       │                   Credentials registered with a URL that includes a scheme
+│                       │       │                   are only used for requests with the same scheme.
+│                       │       │                   Credentials registered with a bare authority (such as
+│                       │       │                   example.com or example.com:8080) continue to match any
+│                       │       │                   scheme, preserving compatibility with existing code,
+│                       │       │                   including proxy authentication.
+│                       │       │                   Users who cannot upgrade immediately can mitigate by
+│                       │       │                   ensuring that applications never make plain http://
+│                       │       │                   requests to hosts for which credentials are registered, for
+│                       │       │                    example by not following redirects to http:// URLs. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-319 
+│                       │       │                  ╰ [1]: CWE-522 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ photon : 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            H/VI:N/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I
+│                       │       │                            │           :N/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/3 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-15806 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/641be42bb07
+│                       │       │                  │       921ba0f8bffe228b1dc706b092ef6 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/851cf9a7142
+│                       │       │                  │       ecbdd39f831055533f58284ad2bcc 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/95355ee3a8e
+│                       │       │                  │       1d3c3d4858d1973aa42a9b91a2801 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a0d023fbd23
+│                       │       │                  │       773e24b35d8368789470e22cda5d8 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/a2773a34183
+│                       │       │                  │       b7d94a243bb98fd658926cc5348ce 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/a7bb524fef6
+│                       │       │                  │       1f77ede01f660ffbd591e1d5837ce 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/dac88d86150
+│                       │       │                  │       78c55f1304ea4c7a2d822700d4e5a 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/155694 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/155696 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/3OKPE5S75KDNA7FY7AI3PL2MXM2X5R
+│                       │       │                  │       B3/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-15806 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-15806 
+│                       │       ├ PublishedDate   : 2026-08-18T16:17:02.22Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:28.26Z 
+│                       ├ [316] ╭ VulnerabilityID : CVE-2026-16052 
+│                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19418,12 +20560,92 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
 │                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
-│                       ├ [307] ╭ VulnerabilityID : CVE-2026-19672 
+│                       ├ [317] ╭ VulnerabilityID : CVE-2026-17084 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-17084 
+│                       │       ├ Fingerprint     : sha256:86528fba44de31c86cfacb6e9844abbcf9bbdd40e812fe38b9e0
+│                       │       │                   f0fcfe10d0e5 
+│                       │       ├ Title           : python: Python stringprep module: Incorrect domain name
+│                       │       │                   processing breaks IDNA interoperability 
+│                       │       ├ Description     : The "stringprep" module didn't process characters from RFC
+│                       │       │                   3454 tables 
+│                       │       │                   B.2 or B.3 correctly: the latest Unicode codepoint
+│                       │       │                   attributes were used 
+│                       │       │                   instead of the specified Unicode 3.2.0. This behavior would
+│                       │       │                    cause 
+│                       │       │                   mismatches when processing domain names using IDNA 2003
+│                       │       │                   (the "idna" 
+│                       │       │                   codec) and the in_table_b2() function of the "stringprep"
+│                       │       │                   module. This 
+│                       │       │                   only affects domain names containing characters that were
+│                       │       │                   not previously
+│                       │       │                    registered or had their Unicode attributes such as
+│                       │       │                   case-folding 
+│                       │       │                   behavior updated since Unicode 3.2.0. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-436 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 6.5 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/08/1
+│                       │       │                  │       8/2 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-17084 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://cert-portal.siemens.com/productcert/html/ssa
+│                       │       │                  │       -457936.html 
+│                       │       │                  ├ [6] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/1e54caa0966
+│                       │       │                  │       78a38afcabecabb1ff72400dd6bae 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/5181304bcec
+│                       │       │                  │       9cfc3c15311741c9154cdff2e3fd7 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/69f92ebaec6
+│                       │       │                  │       81e9149dfd70fd02d4ed52d2a6296 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/7e109d084d5
+│                       │       │                  │       5e7eb25837a5f3b47ef9beee547bc 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c016c2535b7
+│                       │       │                  │       4227fddf2cf7334dbfead6c930214 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/c28b121a4f0
+│                       │       │                  │       b975937c8b5a1b4934bb361d84296 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/c42790b34f6
+│                       │       │                  │       34051750e5da340d17c7da19e4784 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/commit/d397a4979cf
+│                       │       │                  │       c80a8cd6c73838aa10e9c8cf5ef72 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/issues/155292 
+│                       │       │                  ├ [16]: https://github.com/python/cpython/pull/155293 
+│                       │       │                  ├ [17]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/EUHHTC6EV7HCLSUHP25C5VHSV4V2MU
+│                       │       │                  │       ZN/ 
+│                       │       │                  ├ [18]: https://nvd.nist.gov/vuln/detail/CVE-2026-17084 
+│                       │       │                  ╰ [19]: https://www.cve.org/CVERecord?id=CVE-2026-17084 
+│                       │       ├ PublishedDate   : 2026-08-18T14:16:56.29Z 
+│                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.323Z 
+│                       ├ [318] ╭ VulnerabilityID : CVE-2026-19672 
+│                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19460,7 +20682,8 @@
 │                       │       │                   never created. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-22 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 3 
 │                       │       │                  ├ azure  : 2 
 │                       │       │                  ├ bitnami: 2 
 │                       │       │                  ├ photon : 2 
@@ -19473,21 +20696,25 @@
 │                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/08/25
 │                       │       │                  │      /10 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-19672 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/156000 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [1]: https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2]: https://access.redhat.com/security/cve/CVE-2026-19672 
+│                       │       │                  ├ [3]: https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4]: https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5]: https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6]: https://github.com/python/cpython/pull/156000 
+│                       │       │                  ├ [7]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/J2WT2ALRWEXQJOB3C7Q2HYWUXP3CINWO
 │                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
-│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
+│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-19672 
+│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-19672 
 │                       │       ├ PublishedDate   : 2026-08-19T16:17:06.593Z 
 │                       │       ╰ LastModifiedDate: 2026-08-28T21:16:15.74Z 
-│                       ├ [308] ╭ VulnerabilityID : CVE-2026-3276 
+│                       ├ [319] ╭ VulnerabilityID : CVE-2026-3276 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19553,12 +20780,12 @@
 │                       │       │                          03/15 
 │                       │       ├ PublishedDate   : 2026-06-03T16:16:29.253Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:05.943Z 
-│                       ├ [309] ╭ VulnerabilityID : CVE-2026-3644 
+│                       ├ [320] ╭ VulnerabilityID : CVE-2026-3644 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19583,13 +20810,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
 │                       │       │                  ├ redhat     : 2 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 7.5 
+│                       │       │                  │        ╰ V40Score : 6 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 7.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:
@@ -19673,12 +20907,12 @@
 │                       │       │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-3644 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:09.907Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.12Z 
-│                       ├ [310] ╭ VulnerabilityID : CVE-2026-4224 
+│                       ├ [321] ╭ VulnerabilityID : CVE-2026-4224 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19702,6 +20936,7 @@
 │                       │       │                  ├ amazon     : 3 
 │                       │       │                  ├ azure      : 2 
 │                       │       │                  ├ bitnami    : 3 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 3 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 3 
@@ -19711,6 +20946,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -19797,12 +21038,12 @@
 │                       │       │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-4224 
 │                       │       ├ PublishedDate   : 2026-03-16T18:16:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:53.273Z 
-│                       ├ [311] ╭ VulnerabilityID : CVE-2026-42308 
+│                       ├ [322] ╭ VulnerabilityID : CVE-2026-42308 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : end_of_life 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19861,12 +21102,12 @@
 │                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-42308 
 │                       │       ├ PublishedDate   : 2026-05-09T06:16:09.793Z 
 │                       │       ╰ LastModifiedDate: 2026-07-24T21:10:00.143Z 
-│                       ├ [312] ╭ VulnerabilityID : CVE-2026-4360 
+│                       ├ [323] ╭ VulnerabilityID : CVE-2026-4360 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -19928,12 +21169,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2026-4360 
 │                       │       ├ PublishedDate   : 2026-06-30T15:16:57.193Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [313] ╭ VulnerabilityID : CVE-2026-5713 
+│                       ├ [324] ╭ VulnerabilityID : CVE-2026-5713 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20031,12 +21272,12 @@
 │                       │       │                  ╰ [42]: https://www.cve.org/CVERecord?id=CVE-2026-5713 
 │                       │       ├ PublishedDate   : 2026-04-14T16:16:48.717Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [314] ╭ VulnerabilityID : CVE-2026-6019 
+│                       ├ [325] ╭ VulnerabilityID : CVE-2026-6019 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20061,6 +21302,7 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ julia      : 1 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
@@ -20070,6 +21312,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/
+│                       │       │                  │         │            I:L/A:N 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:
+│                       │       │                  │         │            L/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 6.1 
+│                       │       │                  │         ╰ V40Score : 2.1 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I
 │                       │       │                  │         │           :L/A:N 
 │                       │       │                  │         ╰ V3Score : 6.1 
@@ -20110,12 +21358,12 @@
 │                       │       │                  ╰ [23]: https://www.cve.org/CVERecord?id=CVE-2026-6019 
 │                       │       ├ PublishedDate   : 2026-04-22T20:16:42.617Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:38.513Z 
-│                       ├ [315] ╭ VulnerabilityID : CVE-2026-7210 
+│                       ├ [326] ╭ VulnerabilityID : CVE-2026-7210 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20138,6 +21386,7 @@
 │                       │       ├ CweIDs           ─ [0]: CWE-331 
 │                       │       ├ VendorSeverity   ╭ amazon : 2 
 │                       │       │                  ├ bitnami: 3 
+│                       │       │                  ├ julia  : 2 
 │                       │       │                  ├ nvd    : 3 
 │                       │       │                  ├ photon : 3 
 │                       │       │                  ├ redhat : 2 
@@ -20145,6 +21394,12 @@
 │                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
+│                       │       │                  ├ julia   ╭ V3Vector : CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/
+│                       │       │                  │         │            I:N/A:H 
+│                       │       │                  │         ├ V40Vector: CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:N/VA:L/SC:N/SI:N/SA:N 
+│                       │       │                  │         ├ V3Score  : 7.5 
+│                       │       │                  │         ╰ V40Score : 6.3 
 │                       │       │                  ├ nvd     ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                  │         │           :N/A:H 
 │                       │       │                  │         ╰ V3Score : 7.5 
@@ -20179,12 +21434,12 @@
 │                       │       │                  ╰ [14]: https://www.cve.org/CVERecord?id=CVE-2026-7210 
 │                       │       ├ PublishedDate   : 2026-05-11T18:16:42.413Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T18:10:00.173Z 
-│                       ├ [316] ╭ VulnerabilityID : CVE-2026-7774 
+│                       ├ [327] ╭ VulnerabilityID : CVE-2026-7774 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20247,12 +21502,83 @@
 │                       │       │                          04/9 
 │                       │       ├ PublishedDate   : 2026-06-04T16:16:42.103Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:55.783Z 
-│                       ├ [317] ╭ VulnerabilityID : CVE-2025-13462 
+│                       ├ [328] ╭ VulnerabilityID : CVE-2026-87910 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
+│                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
+│                       │       │                  │         5df64eb3894eaa651b9c1 
+│                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
+│                       │       │                            798cb462a806f2c221fe7 
+│                       │       ├ SeveritySource  : redhat 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-87910 
+│                       │       ├ Fingerprint     : sha256:e178df5b48b4e2af760016c1783b4d444d350384fdbf6f72e3c0
+│                       │       │                   bc98ab008666 
+│                       │       ├ Title           : python: Python tarfile module: Security filter bypass
+│                       │       │                   allows arbitrary file write 
+│                       │       ├ Description     : When tarfile extracts a link on a system that doesn't
+│                       │       │                   support links, it falls back to extracting a member from
+│                       │       │                   the archive. In this case, the filter function is run
+│                       │       │                   twice: once for the extracted member, and once with name
+│                       │       │                   set to the location of the link. For one of the calls, the
+│                       │       │                   return value was ignored. Instead, the member should be
+│                       │       │                   skipped if either call returns None. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-22 
+│                       │       │                  ╰ [1]: CWE-59 
+│                       │       ├ VendorSeverity   ╭ alma   : 3 
+│                       │       │                  ├ amazon : 2 
+│                       │       │                  ├ azure  : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ╰ redhat : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:
+│                       │       │                  │         │            N/VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 5.7 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 5.7 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/09/1
+│                       │       │                  │       1/8 
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:77020 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-87910 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2544127 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2544138 
+│                       │       │                  ├ [5] : https://errata.almalinux.org/10/ALSA-2026-77020.html 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/2eb0c2f1dc7
+│                       │       │                  │       1847731b6ab30aebefd058d482a7f 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/commit/3105a3498aa
+│                       │       │                  │       f681ce128cf5baf83c2e5574267c5 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/commit/764fd0af8d9
+│                       │       │                  │       e19d3684a58d2e58bf770f0605036 
+│                       │       │                  ├ [9] : https://github.com/python/cpython/commit/9c17bace90f
+│                       │       │                  │       88dfba6d0e2fe23c8e7ae35f83955 
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/a4919937a4e
+│                       │       │                  │       1e69a0d178909c6f20557eca5d1d0 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/c1f106d240c
+│                       │       │                  │       4ffcb3608ed0a20e8aba6c865f6d3 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/d9565e54b1f
+│                       │       │                  │       c6d63c5be9afd58114499128fa57b 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/fb2f0bbc3b3
+│                       │       │                  │       5264f09cc2cb2934b7987527a6bc2 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/157265 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/157266 
+│                       │       │                  ├ [16]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/57TBTLL2W6APMZR3A25B2YV7GL3EPT
+│                       │       │                  │       DJ/ 
+│                       │       │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-87910 
+│                       │       │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-87910 
+│                       │       ├ PublishedDate   : 2026-09-11T18:16:59.8Z 
+│                       │       ╰ LastModifiedDate: 2026-10-22T01:16:59.773Z 
+│                       ├ [329] ╭ VulnerabilityID : CVE-2025-13462 
+│                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
+│                       │       ├ PkgName         : python3-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
+│                       │       │                  │       _64&distro=redhat-9.9 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20277,11 +21603,18 @@
 │                       │       │                  ╰ [2]: CWE-434 
 │                       │       ├ VendorSeverity   ╭ amazon: 3 
 │                       │       │                  ├ azure : 1 
+│                       │       │                  ├ julia : 1 
 │                       │       │                  ├ nvd   : 1 
 │                       │       │                  ├ photon: 1 
 │                       │       │                  ├ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :L/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 3.3 
+│                       │       │                  │        ╰ V40Score : 2 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           L/A:N 
 │                       │       │                  │        ╰ V3Score : 3.3 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:
@@ -20310,12 +21643,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2025-13462 
 │                       │       ├ PublishedDate   : 2026-03-12T18:16:21.397Z 
 │                       │       ╰ LastModifiedDate: 2026-08-13T01:16:50.98Z 
-│                       ├ [318] ╭ VulnerabilityID : CVE-2025-1795 
+│                       ├ [330] ╭ VulnerabilityID : CVE-2025-1795 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20372,12 +21705,12 @@
 │                       │       │                  ╰ [13]: https://www.cve.org/CVERecord?id=CVE-2025-1795 
 │                       │       ├ PublishedDate   : 2025-02-28T19:15:36.55Z 
 │                       │       ╰ LastModifiedDate: 2026-07-31T14:16:44Z 
-│                       ├ [319] ╭ VulnerabilityID : CVE-2026-115559 
+│                       ├ [331] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20423,12 +21756,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
 │                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
-│                       ├ [320] ╭ VulnerabilityID : CVE-2026-18503 
+│                       ├ [332] ╭ VulnerabilityID : CVE-2026-18503 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20483,12 +21816,12 @@
 │                       │       │                  ╰ [12]: https://www.cve.org/CVERecord?id=CVE-2026-18503 
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:21.56Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:18:29.89Z 
-│                       ├ [321] ╭ VulnerabilityID : CVE-2026-2297 
+│                       ├ [333] ╭ VulnerabilityID : CVE-2026-2297 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20510,13 +21843,20 @@
 │                       │       ├ VendorSeverity   ╭ alma       : 3 
 │                       │       │                  ├ amazon     : 2 
 │                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ julia      : 2 
 │                       │       │                  ├ nvd        : 2 
 │                       │       │                  ├ oracle-oval: 3 
 │                       │       │                  ├ photon     : 2 
 │                       │       │                  ├ redhat     : 1 
 │                       │       │                  ├ rocky      : 3 
 │                       │       │                  ╰ ubuntu     : 2 
-│                       │       ├ CVSS             ╭ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
+│                       │       ├ CVSS             ╭ julia  ╭ V3Vector : CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I
+│                       │       │                  │        │            :H/A:N 
+│                       │       │                  │        ├ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N
+│                       │       │                  │        │            /VI:H/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │        ├ V3Score  : 5.5 
+│                       │       │                  │        ╰ V40Score : 5.7 
+│                       │       │                  ├ nvd    ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
 │                       │       │                  │        │           H/A:N 
 │                       │       │                  │        ╰ V3Score : 5.5 
 │                       │       │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:
@@ -20598,12 +21938,12 @@
 │                       │       │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-2297 
 │                       │       ├ PublishedDate   : 2026-03-04T23:16:10.757Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T18:18:21.813Z 
-│                       ├ [322] ╭ VulnerabilityID : CVE-2026-3479 
+│                       ├ [334] ╭ VulnerabilityID : CVE-2026-3479 
 │                       │       ├ PkgID           : python3-libs@3.9.25-16.el9_9.x86_64 
 │                       │       ├ PkgName         : python3-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-libs@3.9.25-16.el9_9?arch=x86
 │                       │       │                  │       _64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 42940edd077fe4c3 
+│                       │       │                  ╰ UID : 437d8576e40cda6c 
 │                       │       ├ InstalledVersion: 3.9.25-16.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20650,12 +21990,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-3479 
 │                       │       ├ PublishedDate   : 2026-03-18T19:16:06.81Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:43:39.067Z 
-│                       ├ [323] ╭ VulnerabilityID : CVE-2026-57585 
+│                       ├ [335] ╭ VulnerabilityID : CVE-2026-57585 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20692,12 +22032,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-57585 
 │                       │       ├ PublishedDate   : 2026-06-30T22:16:57.837Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T21:10:00.77Z 
-│                       ├ [324] ╭ VulnerabilityID : CVE-2023-45803 
+│                       ├ [336] ╭ VulnerabilityID : CVE-2023-45803 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20821,12 +22161,12 @@
 │                       │       │                  ╰ [33]: https://www.rfc-editor.org/rfc/rfc9110.html#name-get 
 │                       │       ├ PublishedDate   : 2023-10-17T20:15:10.07Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:29:33.207Z 
-│                       ├ [325] ╭ VulnerabilityID : CVE-2024-47081 
+│                       ├ [337] ╭ VulnerabilityID : CVE-2024-47081 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20906,12 +22246,12 @@
 │                       │       │                          03/9 
 │                       │       ├ PublishedDate   : 2025-06-09T18:15:24.983Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T07:56:30.697Z 
-│                       ├ [326] ╭ VulnerabilityID : CVE-2025-50181 
+│                       ├ [338] ╭ VulnerabilityID : CVE-2025-50181 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -20965,12 +22305,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-50181 
 │                       │       ├ PublishedDate   : 2025-06-19T01:15:24.453Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T09:34:48.843Z 
-│                       ├ [327] ╭ VulnerabilityID : CVE-2025-50182 
+│                       ├ [339] ╭ VulnerabilityID : CVE-2025-50182 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21022,12 +22362,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2025-50182 
 │                       │       ├ PublishedDate   : 2025-06-19T02:15:17.967Z 
 │                       │       ╰ LastModifiedDate: 2026-11-19T17:47:30.56Z 
-│                       ├ [328] ╭ VulnerabilityID : CVE-2026-13346 
+│                       ├ [340] ╭ VulnerabilityID : CVE-2026-13346 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21089,12 +22429,12 @@
 │                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-13346 
 │                       │       ├ PublishedDate   : 2026-07-29T19:16:44.267Z 
 │                       │       ╰ LastModifiedDate: 2026-10-24T13:10:00.147Z 
-│                       ├ [329] ╭ VulnerabilityID : CVE-2026-25645 
+│                       ├ [341] ╭ VulnerabilityID : CVE-2026-25645 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21151,12 +22491,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-25645 
 │                       │       ├ PublishedDate   : 2026-03-25T17:16:52.97Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:25:00.443Z 
-│                       ├ [330] ╭ VulnerabilityID : CVE-2026-32284 
+│                       ├ [342] ╭ VulnerabilityID : CVE-2026-32284 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21195,12 +22535,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-32284 
 │                       │       ├ PublishedDate   : 2026-03-26T20:16:12.087Z 
 │                       │       ╰ LastModifiedDate: 2026-10-07T18:17:20.127Z 
-│                       ├ [331] ╭ VulnerabilityID : CVE-2026-45409 
+│                       ├ [343] ╭ VulnerabilityID : CVE-2026-45409 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21280,12 +22620,12 @@
 │                       │       │                  ╰ [15]: https://www.cve.org/CVERecord?id=CVE-2026-45409 
 │                       │       ├ PublishedDate   : 2026-06-05T23:16:43.343Z 
 │                       │       ╰ LastModifiedDate: 2026-07-23T07:10:00.113Z 
-│                       ├ [332] ╭ VulnerabilityID : CVE-2021-3572 
+│                       ├ [344] ╭ VulnerabilityID : CVE-2021-3572 
 │                       │       ├ PkgID           : python3-pip-wheel@21.3.1-2.el9_8.noarch 
 │                       │       ├ PkgName         : python3-pip-wheel 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch
 │                       │       │                  │       =noarch&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 7d3caef898885323 
+│                       │       │                  ╰ UID : 3284e4353268e24 
 │                       │       ├ InstalledVersion: 21.3.1-2.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21390,12 +22730,12 @@
 │                       │       │                  ╰ [40]: https://www.oracle.com/security-alerts/cpujul2022.html 
 │                       │       ├ PublishedDate   : 2021-11-10T18:15:09.51Z 
 │                       │       ╰ LastModifiedDate: 2026-10-08T21:17:40.637Z 
-│                       ├ [333] ╭ VulnerabilityID : CVE-2026-103242 
+│                       ├ [345] ╭ VulnerabilityID : CVE-2026-103242 
 │                       │       ├ PkgID           : rpm@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-43.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : b220daf57971a5a2 
+│                       │       │                  ╰ UID : c74a2a87a235b7b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21430,12 +22770,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-103242 
 │                       │       ├ PublishedDate   : 2026-09-30T12:17:12.653Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:36.903Z 
-│                       ├ [334] ╭ VulnerabilityID : CVE-2026-95519 
+│                       ├ [346] ╭ VulnerabilityID : CVE-2026-95519 
 │                       │       ├ PkgID           : rpm@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-43.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : b220daf57971a5a2 
+│                       │       │                  ╰ UID : c74a2a87a235b7b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21471,12 +22811,12 @@
 │                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-95519 
 │                       │       ├ PublishedDate   : 2026-09-24T14:18:20.153Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.313Z 
-│                       ├ [335] ╭ VulnerabilityID : CVE-2026-95520 
+│                       ├ [347] ╭ VulnerabilityID : CVE-2026-95520 
 │                       │       ├ PkgID           : rpm@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-43.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : b220daf57971a5a2 
+│                       │       │                  ╰ UID : c74a2a87a235b7b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21514,12 +22854,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-95520 
 │                       │       ├ PublishedDate   : 2026-09-29T12:17:12.65Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.653Z 
-│                       ├ [336] ╭ VulnerabilityID : CVE-2026-95521 
+│                       ├ [348] ╭ VulnerabilityID : CVE-2026-95521 
 │                       │       ├ PkgID           : rpm@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-43.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : b220daf57971a5a2 
+│                       │       │                  ╰ UID : c74a2a87a235b7b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21553,12 +22893,12 @@
 │                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-95521 
 │                       │       ├ PublishedDate   : 2026-09-24T14:18:20.29Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.85Z 
-│                       ├ [337] ╭ VulnerabilityID : CVE-2026-44605 
+│                       ├ [349] ╭ VulnerabilityID : CVE-2026-44605 
 │                       │       ├ PkgID           : rpm@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm@4.16.1.3-43.el9_9?arch=x86_64&dis
 │                       │       │                  │       tro=redhat-9.9 
-│                       │       │                  ╰ UID : b220daf57971a5a2 
+│                       │       │                  ╰ UID : c74a2a87a235b7b1 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21593,12 +22933,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-44605 
 │                       │       ├ PublishedDate   : 2026-08-05T18:17:11.173Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:55.203Z 
-│                       ├ [338] ╭ VulnerabilityID : CVE-2026-103242 
+│                       ├ [350] ╭ VulnerabilityID : CVE-2026-103242 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-43.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 257e8d6d43fff668 
+│                       │       │                  ╰ UID : 12ab3c54129c8311 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21633,12 +22973,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-103242 
 │                       │       ├ PublishedDate   : 2026-09-30T12:17:12.653Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T10:17:36.903Z 
-│                       ├ [339] ╭ VulnerabilityID : CVE-2026-95519 
+│                       ├ [351] ╭ VulnerabilityID : CVE-2026-95519 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-43.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 257e8d6d43fff668 
+│                       │       │                  ╰ UID : 12ab3c54129c8311 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21674,12 +23014,12 @@
 │                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-95519 
 │                       │       ├ PublishedDate   : 2026-09-24T14:18:20.153Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.313Z 
-│                       ├ [340] ╭ VulnerabilityID : CVE-2026-95520 
+│                       ├ [352] ╭ VulnerabilityID : CVE-2026-95520 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-43.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 257e8d6d43fff668 
+│                       │       │                  ╰ UID : 12ab3c54129c8311 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21717,12 +23057,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-95520 
 │                       │       ├ PublishedDate   : 2026-09-29T12:17:12.65Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.653Z 
-│                       ├ [341] ╭ VulnerabilityID : CVE-2026-95521 
+│                       ├ [353] ╭ VulnerabilityID : CVE-2026-95521 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-43.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 257e8d6d43fff668 
+│                       │       │                  ╰ UID : 12ab3c54129c8311 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21756,12 +23096,12 @@
 │                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-95521 
 │                       │       ├ PublishedDate   : 2026-09-24T14:18:20.29Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T23:17:33.85Z 
-│                       ├ [342] ╭ VulnerabilityID : CVE-2026-44605 
+│                       ├ [354] ╭ VulnerabilityID : CVE-2026-44605 
 │                       │       ├ PkgID           : rpm-libs@4.16.1.3-43.el9_9.x86_64 
 │                       │       ├ PkgName         : rpm-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/rpm-libs@4.16.1.3-43.el9_9?arch=x86_6
 │                       │       │                  │       4&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 257e8d6d43fff668 
+│                       │       │                  ╰ UID : 12ab3c54129c8311 
 │                       │       ├ InstalledVersion: 4.16.1.3-43.el9_9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21796,12 +23136,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-44605 
 │                       │       ├ PublishedDate   : 2026-08-05T18:17:11.173Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T17:17:55.203Z 
-│                       ├ [343] ╭ VulnerabilityID : CVE-2026-5958 
+│                       ├ [355] ╭ VulnerabilityID : CVE-2026-5958 
 │                       │       ├ PkgID           : sed@4.8-10.el9.x86_64 
 │                       │       ├ PkgName         : sed 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sed@4.8-10.el9?arch=x86_64&distro=red
 │                       │       │                  │       hat-9.9 
-│                       │       │                  ╰ UID : d3f0368eff34b618 
+│                       │       │                  ╰ UID : d35f4f5755c85dbb 
 │                       │       ├ InstalledVersion: 4.8-10.el9 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -21854,14 +23194,16 @@
 │                       │       │                  ╰ [9]: https://www.gnu.org/software/sed/ 
 │                       │       ├ PublishedDate   : 2026-04-20T12:16:08.433Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
-│                       ├ [344] ╭ VulnerabilityID : CVE-2026-119373 
+│                       ├ [356] ╭ VulnerabilityID : CVE-2026-119373 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -21951,20 +23293,23 @@
 │                       │       │                  ├ [40]: https://sqlite.org/bugs/info/2026-08-04T08:49:27Z 
 │                       │       │                  ├ [41]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [42]: https://sqlite.org/src/info/a7f8c92f62 
-│                       │       │                  ├ [43]: https://www.cve.org/CVERecord?id=CVE-2026-119373 
-│                       │       │                  ╰ [44]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [43]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [44]: https://www.cve.org/CVERecord?id=CVE-2026-119373 
+│                       │       │                  ╰ [45]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-fts5-heap-buffer-overflow-via-fts5mergerowidli
 │                       │       │                          sts 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.027Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T21:18:41.047Z 
-│                       ├ [345] ╭ VulnerabilityID : CVE-2026-119379 
+│                       ├ [357] ╭ VulnerabilityID : CVE-2026-119379 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22052,20 +23397,23 @@
 │                       │       │                  ├ [40]: https://sqlite.org/bugs/info/2026-08-16T10:15:25Z 
 │                       │       │                  ├ [41]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [42]: https://sqlite.org/src/info/3f57024aecea0f3b 
-│                       │       │                  ├ [43]: https://www.cve.org/CVERecord?id=CVE-2026-119379 
-│                       │       │                  ╰ [44]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [43]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [44]: https://www.cve.org/CVERecord?id=CVE-2026-119379 
+│                       │       │                  ╰ [45]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-heap-buffer-overflow-via-session-extension-ses
 │                       │       │                          sionupdatefind 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.967Z 
 │                       │       ╰ LastModifiedDate: 2026-11-03T15:38:24.827Z 
-│                       ├ [346] ╭ VulnerabilityID : CVE-2026-119586 
+│                       ├ [358] ╭ VulnerabilityID : CVE-2026-119586 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22137,21 +23485,23 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/blob/version-3.54.1
 │                       │       │                  │       /src/shell.c.in#L7877-L7891 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119586.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119586 
 │                       │       │                  ├ [33]: https://www.cve.org/CVERecord?id=CVE-2026-119586 
 │                       │       │                  ╰ [34]: https://www.vulncheck.com/advisories/sqlite-cli-thro
 │                       │       │                          ugh-3.54.1-command-injection-via-recover-output 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:44.73Z 
 │                       │       ╰ LastModifiedDate: 2026-11-03T15:29:16.87Z 
-│                       ├ [347] ╭ VulnerabilityID : CVE-2026-119371 
+│                       ├ [359] ╭ VulnerabilityID : CVE-2026-119371 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22226,25 +23576,28 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/commit/e6ff280c839f
 │                       │       │                  │       dfc7418fd5add12e8f32702a17fb 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119371.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119371 
 │                       │       │                  ├ [33]: https://sqlite.org/bugs/info/2026-10-04T04:58:58Z 
 │                       │       │                  ├ [34]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [35]: https://sqlite.org/src/info/f54730871303e655 
-│                       │       │                  ├ [36]: https://www.cve.org/CVERecord?id=CVE-2026-119371 
-│                       │       │                  ╰ [37]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [36]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [37]: https://www.cve.org/CVERecord?id=CVE-2026-119371 
+│                       │       │                  ╰ [38]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-stack-exhaustion-via-cte-chain-in-selectexpand
 │                       │       │                          er 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:35.69Z 
 │                       │       ╰ LastModifiedDate: 2026-11-03T16:10:07.23Z 
-│                       ├ [348] ╭ VulnerabilityID : CVE-2026-119372 
+│                       ├ [360] ╭ VulnerabilityID : CVE-2026-119372 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22318,25 +23671,28 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/commit/a87bd2471a9c
 │                       │       │                  │       0606e78d3c3678bcd9cecaa0e731 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119372.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119372 
 │                       │       │                  ├ [33]: https://sqlite.org/bugs/info/2026-08-17T09:18:24Z 
 │                       │       │                  ├ [34]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [35]: https://sqlite.org/src/info/e4635c4153 
-│                       │       │                  ├ [36]: https://www.cve.org/CVERecord?id=CVE-2026-119372 
-│                       │       │                  ╰ [37]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [36]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [37]: https://www.cve.org/CVERecord?id=CVE-2026-119372 
+│                       │       │                  ╰ [38]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-use-after-free-in-fts3-fts3bestsnippet-via-sni
 │                       │       │                          ppet 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:35.873Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T02:17:19.233Z 
-│                       ├ [349] ╭ VulnerabilityID : CVE-2026-119375 
+│                       ├ [361] ╭ VulnerabilityID : CVE-2026-119375 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22410,25 +23766,28 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/commit/e5bf119821f2
 │                       │       │                  │       5be1d7f10ef0a2edbe175289166e 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119375.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119375 
 │                       │       │                  ├ [33]: https://sqlite.org/bugs/info/2026-08-17T15:54:41Z 
 │                       │       │                  ├ [34]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [35]: https://sqlite.org/src/info/f9b4ee369557c36c 
-│                       │       │                  ├ [36]: https://www.cve.org/CVERecord?id=CVE-2026-119375 
-│                       │       │                  ╰ [37]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [36]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [37]: https://www.cve.org/CVERecord?id=CVE-2026-119375 
+│                       │       │                  ╰ [38]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-information-disclosure-via-wal-page-size-misma
 │                       │       │                          tch 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.34Z 
 │                       │       ╰ LastModifiedDate: 2026-11-03T16:08:59.173Z 
-│                       ├ [350] ╭ VulnerabilityID : CVE-2026-119376 
+│                       ├ [362] ╭ VulnerabilityID : CVE-2026-119376 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22502,24 +23861,27 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/commit/d54522a5b832
 │                       │       │                  │       422ab893a1e9fa7a99ab314ea4e2 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119376.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119376 
 │                       │       │                  ├ [33]: https://sqlite.org/bugs/info/2026-10-04T04:50:56Z 
 │                       │       │                  ├ [34]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [35]: https://sqlite.org/src/info/252c0b7bf5a727d2 
-│                       │       │                  ├ [36]: https://www.cve.org/CVERecord?id=CVE-2026-119376 
-│                       │       │                  ╰ [37]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [36]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [37]: https://www.cve.org/CVERecord?id=CVE-2026-119376 
+│                       │       │                  ╰ [38]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-stack-exhaustion-via-collate-operator-chain 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.49Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T02:17:19.41Z 
-│                       ├ [351] ╭ VulnerabilityID : CVE-2026-119378 
+│                       ├ [363] ╭ VulnerabilityID : CVE-2026-119378 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22593,23 +23955,26 @@
 │                       │       │                  ├ [29]: https://github.com/sqlite/sqlite/commit/d21bd37c7cfc
 │                       │       │                  │       1b85b17a6703555f0926b6236e04 
 │                       │       │                  ├ [30]: https://linux.oracle.com/cve/CVE-2026-119378.html 
-│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-102648.html 
+│                       │       │                  ├ [31]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
 │                       │       │                  ├ [32]: https://nvd.nist.gov/vuln/detail/CVE-2026-119378 
 │                       │       │                  ├ [33]: https://sqlite.org/releaselog/3_54_0.html 
 │                       │       │                  ├ [34]: https://sqlite.org/src/info/6a9e1415659f9e75 
-│                       │       │                  ├ [35]: https://www.cve.org/CVERecord?id=CVE-2026-119378 
-│                       │       │                  ╰ [36]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [35]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [36]: https://www.cve.org/CVERecord?id=CVE-2026-119378 
+│                       │       │                  ╰ [37]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-use-after-free-in-r-tree-nodewrite 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.807Z 
 │                       │       ╰ LastModifiedDate: 2026-11-03T15:39:25.017Z 
-│                       ├ [352] ╭ VulnerabilityID : CVE-2026-119591 
+│                       ├ [364] ╭ VulnerabilityID : CVE-2026-119591 
+│                       │       ├ VendorIDs        ─ [0]: RHSA-2026:104830 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 3.34.1-12.el9_9 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
 │                       │       │                  │         5df64eb3894eaa651b9c1 
 │                       │       │                  ╰ DiffID: sha256:7ab4e27246b62b500772b2d77ff4fc8b4b9e9f4e95c
@@ -22630,11 +23995,13 @@
 │                       │       │                   of service. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-674 
-│                       │       ├ VendorSeverity   ╭ amazon : 3 
-│                       │       │                  ├ azure  : 2 
-│                       │       │                  ├ bitnami: 2 
-│                       │       │                  ├ redhat : 2 
-│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 3 
+│                       │       │                  ├ azure      : 2 
+│                       │       │                  ├ bitnami    : 2 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 2 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:
 │                       │       │                  │         │            N/VI:N/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                  │         ╰ V40Score : 6.8 
@@ -22642,31 +24009,47 @@
 │                       │       │                            │           :N/A:H 
 │                       │       │                            ╰ V3Score : 5.5 
 │                       │       ├ References       ╭ [0] : https://abraxaslabs.tech/research/sqlite-values-union 
-│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-119591 
-│                       │       │                  ├ [2] : https://github.com/sqlite/sqlite 
-│                       │       │                  ├ [3] : https://github.com/sqlite/sqlite/blob/version-3.53.4
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104829 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-119591 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2563931 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2563943 
+│                       │       │                  ├ [5] : https://bugzilla.redhat.com/2563947 
+│                       │       │                  ├ [6] : https://bugzilla.redhat.com/2563953 
+│                       │       │                  ├ [7] : https://bugzilla.redhat.com/2563955 
+│                       │       │                  ├ [8] : https://bugzilla.redhat.com/2563978 
+│                       │       │                  ├ [9] : https://bugzilla.redhat.com/2563979 
+│                       │       │                  ├ [10]: https://bugzilla.redhat.com/2563985 
+│                       │       │                  ├ [11]: https://bugzilla.redhat.com/2564005 
+│                       │       │                  ├ [12]: https://bugzilla.redhat.com/2564011 
+│                       │       │                  ├ [13]: https://bugzilla.redhat.com/2564015 
+│                       │       │                  ├ [14]: https://errata.almalinux.org/10/ALSA-2026-104829.html 
+│                       │       │                  ├ [15]: https://github.com/sqlite/sqlite 
+│                       │       │                  ├ [16]: https://github.com/sqlite/sqlite/blob/version-3.53.4
 │                       │       │                  │       /src/select.c#L7199 
-│                       │       │                  ├ [4] : https://github.com/sqlite/sqlite/commit/eff50a067c55
+│                       │       │                  ├ [17]: https://github.com/sqlite/sqlite/commit/eff50a067c55
 │                       │       │                  │       f972909e7780e506e91382d08de2 
-│                       │       │                  ├ [5] : https://github.com/sqlite/sqlite/commit/eff50a067c55
+│                       │       │                  ├ [18]: https://github.com/sqlite/sqlite/commit/eff50a067c55
 │                       │       │                  │       f972909e7780e506e91382d08de2%20%28version-3.54.0%29
 │                       │       │                  │       [m 
-│                       │       │                  ├ [6] : https://nvd.nist.gov/vuln/detail/CVE-2026-119591 
-│                       │       │                  ├ [7] : https://sqlite.org/bugs/info/2026-10-04T05:34:47Z 
-│                       │       │                  ├ [8] : https://sqlite.org/releaselog/3_54_0.html 
-│                       │       │                  ├ [9] : https://sqlite.org/src/info/ab621a3e11ee4acc 
-│                       │       │                  ├ [10]: https://www.cve.org/CVERecord?id=CVE-2026-119591 
-│                       │       │                  ╰ [11]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-119591.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-104830.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-119591 
+│                       │       │                  ├ [22]: https://sqlite.org/bugs/info/2026-10-04T05:34:47Z 
+│                       │       │                  ├ [23]: https://sqlite.org/releaselog/3_54_0.html 
+│                       │       │                  ├ [24]: https://sqlite.org/src/info/ab621a3e11ee4acc 
+│                       │       │                  ├ [25]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [26]: https://www.cve.org/CVERecord?id=CVE-2026-119591 
+│                       │       │                  ╰ [27]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-stack-exhaustion-via-countofviewoptimization-i
 │                       │       │                          n-values-clause 
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:44.873Z 
 │                       │       ╰ LastModifiedDate: 2026-11-04T23:17:20.72Z 
-│                       ├ [353] ╭ VulnerabilityID : CVE-2026-50812 
+│                       ├ [365] ╭ VulnerabilityID : CVE-2026-50812 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22705,12 +24088,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-50812 
 │                       │       ├ PublishedDate   : 2026-07-08T18:16:32.4Z 
 │                       │       ╰ LastModifiedDate: 2026-07-09T19:48:15.277Z 
-│                       ├ [354] ╭ VulnerabilityID : CVE-2024-0232 
+│                       ├ [366] ╭ VulnerabilityID : CVE-2024-0232 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22761,12 +24144,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2024-0232 
 │                       │       ├ PublishedDate   : 2024-01-16T14:15:48.327Z 
 │                       │       ╰ LastModifiedDate: 2026-11-25T14:17:04.963Z 
-│                       ├ [355] ╭ VulnerabilityID : CVE-2025-70873 
+│                       ├ [367] ╭ VulnerabilityID : CVE-2025-70873 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22805,12 +24188,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2025-70873 
 │                       │       ├ PublishedDate   : 2026-03-12T19:16:15.933Z 
 │                       │       ╰ LastModifiedDate: 2026-10-15T02:18:16.173Z 
-│                       ├ [356] ╭ VulnerabilityID : CVE-2026-119377 
+│                       ├ [368] ╭ VulnerabilityID : CVE-2026-119377 
 │                       │       ├ PkgID           : sqlite-libs@3.34.1-11.el9_8.x86_64 
 │                       │       ├ PkgName         : sqlite-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/sqlite-libs@3.34.1-11.el9_8?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : 25ae5b0daad94aae 
+│                       │       │                  ╰ UID : 627ef84a78d12420 
 │                       │       ├ InstalledVersion: 3.34.1-11.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22831,12 +24214,14 @@
 │                       │       │                   sqlite3_set_authorizer() SQLITE_READ restrictions. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ─ [0]: CWE-863 
-│                       │       ├ VendorSeverity   ╭ amazon : 2 
-│                       │       │                  ├ azure  : 1 
-│                       │       │                  ├ bitnami: 1 
-│                       │       │                  ├ nvd    : 1 
-│                       │       │                  ├ redhat : 1 
-│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ VendorSeverity   ╭ alma       : 3 
+│                       │       │                  ├ amazon     : 2 
+│                       │       │                  ├ azure      : 1 
+│                       │       │                  ├ bitnami    : 1 
+│                       │       │                  ├ nvd        : 1 
+│                       │       │                  ├ oracle-oval: 3 
+│                       │       │                  ├ redhat     : 1 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:
 │                       │       │                  │         │            L/VI:N/VA:N/SC:N/SI:N/SA:N 
 │                       │       │                  │         ╰ V40Score : 2 
@@ -22847,31 +24232,47 @@
 │                       │       │                            │           :N/A:N 
 │                       │       │                            ╰ V3Score : 2.5 
 │                       │       ├ References       ╭ [0] : https://abraxaslabs.tech/research/sqlite-fj-using-auth 
-│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-119377 
-│                       │       │                  ├ [2] : https://github.com/sqlite/sqlite 
-│                       │       │                  ├ [3] : https://github.com/sqlite/sqlite/blob/version-3.53.4
+│                       │       │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104829 
+│                       │       │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-119377 
+│                       │       │                  ├ [3] : https://bugzilla.redhat.com/2563931 
+│                       │       │                  ├ [4] : https://bugzilla.redhat.com/2563943 
+│                       │       │                  ├ [5] : https://bugzilla.redhat.com/2563947 
+│                       │       │                  ├ [6] : https://bugzilla.redhat.com/2563953 
+│                       │       │                  ├ [7] : https://bugzilla.redhat.com/2563955 
+│                       │       │                  ├ [8] : https://bugzilla.redhat.com/2563978 
+│                       │       │                  ├ [9] : https://bugzilla.redhat.com/2563979 
+│                       │       │                  ├ [10]: https://bugzilla.redhat.com/2563985 
+│                       │       │                  ├ [11]: https://bugzilla.redhat.com/2564005 
+│                       │       │                  ├ [12]: https://bugzilla.redhat.com/2564011 
+│                       │       │                  ├ [13]: https://bugzilla.redhat.com/2564015 
+│                       │       │                  ├ [14]: https://errata.almalinux.org/10/ALSA-2026-104829.html 
+│                       │       │                  ├ [15]: https://github.com/sqlite/sqlite 
+│                       │       │                  ├ [16]: https://github.com/sqlite/sqlite/blob/version-3.53.4
 │                       │       │                  │       /src/resolve.c#L775 
-│                       │       │                  ├ [4] : https://github.com/sqlite/sqlite/commit/5694c3bb2a6a
+│                       │       │                  ├ [17]: https://github.com/sqlite/sqlite/commit/5694c3bb2a6a
 │                       │       │                  │       40770ecd2f65910eea756734dfd8 
-│                       │       │                  ├ [5] : https://github.com/sqlite/sqlite/commit/7ff247c5b9ea
+│                       │       │                  ├ [18]: https://github.com/sqlite/sqlite/commit/7ff247c5b9ea
 │                       │       │                  │       d3ad8a69c26d3fd264878e127237 
-│                       │       │                  ├ [6] : https://nvd.nist.gov/vuln/detail/CVE-2026-119377 
-│                       │       │                  ├ [7] : https://sqlite.org/bugs/info/2026-07-05T08:15:45Z 
-│                       │       │                  ├ [8] : https://sqlite.org/releaselog/3_54_0.html 
-│                       │       │                  ├ [9] : https://sqlite.org/src/info/2cb22877683680c1 
-│                       │       │                  ├ [10]: https://sqlite.org/src/info/bbd69ce274620008 
-│                       │       │                  ├ [11]: https://www.cve.org/CVERecord?id=CVE-2026-119377 
-│                       │       │                  ╰ [12]: https://www.vulncheck.com/advisories/sqlite-before-3
+│                       │       │                  ├ [19]: https://linux.oracle.com/cve/CVE-2026-119377.html 
+│                       │       │                  ├ [20]: https://linux.oracle.com/errata/ELSA-2026-104829.html 
+│                       │       │                  ├ [21]: https://nvd.nist.gov/vuln/detail/CVE-2026-119377 
+│                       │       │                  ├ [22]: https://sqlite.org/bugs/info/2026-07-05T08:15:45Z 
+│                       │       │                  ├ [23]: https://sqlite.org/releaselog/3_54_0.html 
+│                       │       │                  ├ [24]: https://sqlite.org/src/info/2cb22877683680c1 
+│                       │       │                  ├ [25]: https://sqlite.org/src/info/bbd69ce274620008 
+│                       │       │                  ├ [26]: https://ubuntu.com/security/notices/USN-9259-1 
+│                       │       │                  ├ [27]: https://www.cve.org/CVERecord?id=CVE-2026-119377 
+│                       │       │                  ╰ [28]: https://www.vulncheck.com/advisories/sqlite-before-3
 │                       │       │                          .54.0-authorizer-bypass-via-right-or-full-join-using
 │                       │       │                           
 │                       │       ├ PublishedDate   : 2026-10-30T12:16:36.65Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T22:17:49.053Z 
-│                       ├ [357] ╭ VulnerabilityID : CVE-2026-15059 
+│                       ├ [369] ╭ VulnerabilityID : CVE-2026-15059 
 │                       │       ├ PkgID           : systemd-libs@252-79.el9_9.1.x86_64 
 │                       │       ├ PkgName         : systemd-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/systemd-libs@252-79.el9_9.1?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : e934bea30204d0b5 
+│                       │       │                  ╰ UID : f7d3f110f0f96153 
 │                       │       ├ InstalledVersion: 252-79.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22905,12 +24306,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-15059 
 │                       │       ├ PublishedDate   : 2026-08-10T14:17:20.76Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [358] ╭ VulnerabilityID : CVE-2026-4105 
+│                       ├ [370] ╭ VulnerabilityID : CVE-2026-4105 
 │                       │       ├ PkgID           : systemd-libs@252-79.el9_9.1.x86_64 
 │                       │       ├ PkgName         : systemd-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/systemd-libs@252-79.el9_9.1?arch=x86_
 │                       │       │                  │       64&distro=redhat-9.9 
-│                       │       │                  ╰ UID : e934bea30204d0b5 
+│                       │       │                  ╰ UID : f7d3f110f0f96153 
 │                       │       ├ InstalledVersion: 252-79.el9_9.1 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22948,12 +24349,12 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-4105 
 │                       │       ├ PublishedDate   : 2026-03-13T19:55:13.673Z 
 │                       │       ╰ LastModifiedDate: 2026-11-24T21:18:22.31Z 
-│                       ├ [359] ╭ VulnerabilityID : CVE-2005-2541 
+│                       ├ [371] ╭ VulnerabilityID : CVE-2005-2541 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : will_not_fix 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -22986,12 +24387,12 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2005-2541 
 │                       │       ├ PublishedDate   : 2005-08-10T04:00:00Z 
 │                       │       ╰ LastModifiedDate: 2026-04-16T00:27:16.627Z 
-│                       ├ [360] ╭ VulnerabilityID : CVE-2025-64118 
+│                       ├ [372] ╭ VulnerabilityID : CVE-2025-64118 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23034,12 +24435,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-64118 
 │                       │       ├ PublishedDate   : 2025-10-30T18:15:33.673Z 
 │                       │       ╰ LastModifiedDate: 2026-10-07T22:10:00.217Z 
-│                       ├ [361] ╭ VulnerabilityID : CVE-2026-33056 
+│                       ├ [373] ╭ VulnerabilityID : CVE-2026-33056 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23098,12 +24499,12 @@
 │                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-33056 
 │                       │       ├ PublishedDate   : 2026-03-20T08:16:11.603Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:36:52.55Z 
-│                       ├ [362] ╭ VulnerabilityID : CVE-2026-53655 
+│                       ├ [374] ╭ VulnerabilityID : CVE-2026-53655 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23164,12 +24565,12 @@
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-53655 
 │                       │       ├ PublishedDate   : 2026-06-22T16:16:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T23:10:00.167Z 
-│                       ├ [363] ╭ VulnerabilityID : CVE-2026-59871 
+│                       ├ [375] ╭ VulnerabilityID : CVE-2026-59871 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23218,12 +24619,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-59871 
 │                       │       ├ PublishedDate   : 2026-07-08T16:16:33.723Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T20:10:00.147Z 
-│                       ├ [364] ╭ VulnerabilityID : CVE-2026-59875 
+│                       ├ [376] ╭ VulnerabilityID : CVE-2026-59875 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23266,12 +24667,12 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-59875 
 │                       │       ├ PublishedDate   : 2026-07-08T16:16:34.107Z 
 │                       │       ╰ LastModifiedDate: 2026-10-25T17:10:00.197Z 
-│                       ├ [365] ╭ VulnerabilityID : CVE-2023-39804 
+│                       ├ [377] ╭ VulnerabilityID : CVE-2023-39804 
 │                       │       ├ PkgID           : tar@1.34-13.el9_8.x86_64 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/tar@1.34-13.el9_8?arch=x86_64&distro=
 │                       │       │                  │       redhat-9.9&epoch=2 
-│                       │       │                  ╰ UID : 1d7dd41f868d8b73 
+│                       │       │                  ╰ UID : 9c1deb8cfc42b8fb 
 │                       │       ├ InstalledVersion: 2:1.34-13.el9_8 
 │                       │       ├ Status          : affected 
 │                       │       ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
@@ -23314,12 +24715,12 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2023-39804 
 │                       │       ├ PublishedDate   : 2024-03-27T04:15:08.897Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T06:12:52.757Z 
-│                       ╰ [366] ╭ VulnerabilityID : CVE-2026-27171 
+│                       ╰ [378] ╭ VulnerabilityID : CVE-2026-27171 
 │                               ├ PkgID           : zlib@1.2.11-40.el9.x86_64 
 │                               ├ PkgName         : zlib 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:rpm/redhat/zlib@1.2.11-40.el9?arch=x86_64&distro
 │                               │                  │       =redhat-9.9 
-│                               │                  ╰ UID : 693bf895e46659d8 
+│                               │                  ╰ UID : fb738010227d4372 
 │                               ├ InstalledVersion: 1.2.11-40.el9 
 │                               ├ Status          : affected 
 │                               ├ Layer            ╭ Digest: sha256:cbe0dbe592bb34652db068d241251d28b351009ec66
