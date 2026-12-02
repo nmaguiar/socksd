@@ -3,12 +3,140 @@
 │     ├ Class          : os-pkgs 
 │     ├ Type           : alpine 
 │     ├ Packages        
-│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-107496 
+│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-140044 
+│                       │      ├ PkgID           : busybox@1.37.0-r31 
+│                       │      ├ PkgName         : busybox 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
+│                       │      │                  │       3.24.4 
+│                       │      │                  ╰ UID : 63ae16521d12b65a 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r32 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:4f24cacba5f9a3d926e9e58f2ec2cd7cd4fb50244daa357da8001
+│                       │      │                   22b10110d23 
+│                       │      ╰ Severity        : UNKNOWN 
+│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-140044 
+│                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
+│                       │      ├ PkgName         : busybox-binsh 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
+│                       │      │                  │       istro=3.24.4 
+│                       │      │                  ╰ UID : 42f1f2dd65d3cfe7 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r32 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:aecec2486648c6514d90bce27b811d7dbf517f4f2323d60e4b57d
+│                       │      │                   c9452cc42bc 
+│                       │      ╰ Severity        : UNKNOWN 
+│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
 │                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 3de134b31d66634f 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:ce75f4e206bbe999d2da095b28151d6095694ae9fbf0fdadcd11a
+│                       │      │                   3c61d73f4be 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
+│                       │      │                   stream handling 
+│                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
+│                       │      │                    the peer may
+│                       │      │                   retain that stream's state for the lifetime of the
+│                       │      │                   connection if the peer
+│                       │      │                   resets the stream before the rejection is signalled, even
+│                       │      │                   though the peer's
+│                       │      │                   stream credit is returned.
+│                       │      │                   
+│                       │      │                   Impact summary: A remote client that completes a QUIC
+│                       │      │                   handshake can repeatedly
+│                       │      │                   open and reset streams, causing server memory to grow
+│                       │      │                   without bound until the
+│                       │      │                   process runs out of memory and every connection on it is
+│                       │      │                   lost. This is a
+│                       │      │                   Denial of Service.
+│                       │      │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                       │      │                   Lifetime
+│                       │      │                   Description: QUIC servers track each stream the peer opens.
+│                       │      │                   When the incoming
+│                       │      │                   stream policy rejects a stream, OpenSSL schedules a
+│                       │      │                   STOP_SENDING frame, marks
+│                       │      │                   the stream deleted and returns the peer's stream credit. A
+│                       │      │                   deleted stream is
+│                       │      │                   collected only once its receive part is fully drained, which
+│                       │      │                    for a rejected
+│                       │      │                   stream means the STOP_SENDING has been acknowledged. If the
+│                       │      │                   peer sends
+│                       │      │                   RESET_STREAM first, the reset cancels the pending
+│                       │      │                   STOP_SENDING, so it is never
+│                       │      │                   sent or acknowledged and the stream is never collected.
+│                       │      │                   The default configuration reaches this path. Once a
+│                       │      │                   connection has a default
+│                       │      │                   stream, meaning the application has read from or written to
+│                       │      │                   the connection as
+│                       │      │                   the tutorial server does, the effective incoming stream
+│                       │      │                   policy rejects streams
+│                       │      │                   the application does not accept. Applications that set the
+│                       │      │                   REJECT policy
+│                       │      │                   explicitly are affected too.
+│                       │      │                   Each retained stream costs about 300 bytes, and the peer's
+│                       │      │                   stream credit
+│                       │      │                   window paces how quickly they accumulate. A client that
+│                       │      │                   keeps the connection
+│                       │      │                   open and keeps opening and resetting streams grows server
+│                       │      │                   memory without
+│                       │      │                   bound. The severity is Low because growth is slow, needs a
+│                       │      │                   long-lived
+│                       │      │                   connection, and causes no memory corruption or disclosure.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-401 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124709 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/22291a6af12f
+│                       │      │                  │      158fbb13bfbd572a33dbdbf290d2 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/ead311df1037
+│                       │      │                  │      e7994a6d86c7e862d71ad59c52c7 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/f3acb0a33280
+│                       │      │                  │      46741479482c51cec815839e1b05 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-107496 
+│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
+│                       │      ├ PkgName         : libcrypto3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
+│                       │      │                  │       =3.24.4 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -97,12 +225,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
 │                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 3de134b31d66634f 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -171,12 +299,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
 │                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 3de134b31d66634f 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -265,12 +393,118 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
 │                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 3de134b31d66634f 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:dfc5d2408d881b609d28e911d6aa93e631a208f6212f51d9462b9
+│                       │      │                   4959c01131d 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
+│                       │      │                   in PEM_X509_INFO_read_bio_ex 
+│                       │      ├ Description     : Issue summary: When an application passes a stack to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() to add entries to, and reading
+│                       │      │                   fails,
+│                       │      │                   OpenSSL frees every entry in the stack, both the old ones
+│                       │      │                   and any new
+│                       │      │                   ones, but leaves them in the stack.
+│                       │      │                   
+│                       │      │                   Impact summary: An application that passes an existing stack
+│                       │      │                    to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() and keeps using it after a
+│                       │      │                   failed read may
+│                       │      │                   use memory that was already freed. This can cause a crash
+│                       │      │                   or, in
+│                       │      │                   principle, memory corruption. Malformed PEM data can make
+│                       │      │                   the read fail,
+│                       │      │                   but only applications that pass an existing stack are
+│                       │      │                   affected, and
+│                       │      │                   OpenSSL itself does not do this.
+│                       │      │                   CWE: CWE-416: Use After Free
+│                       │      │                   Description: PEM_X509_INFO_read_bio_ex() reads certificates,
+│                       │      │                    CRLs and
+│                       │      │                   private keys from PEM data and adds them to a stack of
+│                       │      │                   X509_INFO
+│                       │      │                   structures. If the application passes a stack that is not
+│                       │      │                   NULL, the
+│                       │      │                   function adds the new entries to it and must leave the
+│                       │      │                   entries that are
+│                       │      │                   already there unchanged.
+│                       │      │                   If reading fails, the function frees every entry in the
+│                       │      │                   stack. This
+│                       │      │                   includes the entries that were there before the call, and
+│                       │      │                   the entries
+│                       │      │                   added by the call. It does not remove these entries from the
+│                       │      │                    stack, so
+│                       │      │                   the stack keeps pointers to freed memory. The failure can
+│                       │      │                   happen at any
+│                       │      │                   point, even before any entry was added. A PEM item with
+│                       │      │                   invalid content
+│                       │      │                   is enough.  This also happens if the stack was empty:
+│                       │      │                   entries added
+│                       │      │                   before the failure are freed but stay in the stack.
+│                       │      │                   An application that then reads or frees the stack will use
+│                       │      │                   memory that
+│                       │      │                   was already freed. This can crash the application or, in
+│                       │      │                   principle,
+│                       │      │                   corrupt memory.
+│                       │      │                   Only applications that pass a stack that is not NULL are
+│                       │      │                   affected.
+│                       │      │                   OpenSSL itself never does this. Its own callers, including
+│                       │      │                   the code that
+│                       │      │                   TLS uses to load CA certificates, always pass NULL. When the
+│                       │      │                    stack is
+│                       │      │                   NULL, the function frees only the entries that it created
+│                       │      │                   itself, which
+│                       │      │                   is safe. We expect that very few applications pass an
+│                       │      │                   existing stack. An
+│                       │      │                   attacker can make the read fail with malformed PEM data, but
+│                       │      │                    cannot make
+│                       │      │                   an application pass an existing stack.
+│                       │      │                   The same problem affects PEM_X509_INFO_read_bio(),
+│                       │      │                   PEM_X509_INFO_read()
+│                       │      │                   and PEM_X509_INFO_read_ex(), which use the same code.
+│                       │      │                   OpenSSL 1.1.1 and
+│                       │      │                   1.0.2 have only the first two of these functions.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-416 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:L 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-107493 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/0486dfadfec5
+│                       │      │                  │      58e1808f59d35a8d79e541c4e7d7 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/c57a5ccf0c06
+│                       │      │                  │      0755b5494a6870922b7c6cdd7dd8 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/c8f6d04f8e6d
+│                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-88822 
+│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
+│                       │      ├ PkgName         : libcrypto3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
+│                       │      │                  │       =3.24.4 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -344,12 +578,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
 │                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 3de134b31d66634f 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -423,12 +657,102 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : c5a60e84169f3215 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:2b5487a44a1f90d23610204dffda2ba5ac9b2c3321b7d2c412c2e
+│                       │      │                   9db17088dce 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
+│                       │      │                   stream handling 
+│                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
+│                       │      │                    the peer may
+│                       │      │                   retain that stream's state for the lifetime of the
+│                       │      │                   connection if the peer
+│                       │      │                   resets the stream before the rejection is signalled, even
+│                       │      │                   though the peer's
+│                       │      │                   stream credit is returned.
+│                       │      │                   
+│                       │      │                   Impact summary: A remote client that completes a QUIC
+│                       │      │                   handshake can repeatedly
+│                       │      │                   open and reset streams, causing server memory to grow
+│                       │      │                   without bound until the
+│                       │      │                   process runs out of memory and every connection on it is
+│                       │      │                   lost. This is a
+│                       │      │                   Denial of Service.
+│                       │      │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                       │      │                   Lifetime
+│                       │      │                   Description: QUIC servers track each stream the peer opens.
+│                       │      │                   When the incoming
+│                       │      │                   stream policy rejects a stream, OpenSSL schedules a
+│                       │      │                   STOP_SENDING frame, marks
+│                       │      │                   the stream deleted and returns the peer's stream credit. A
+│                       │      │                   deleted stream is
+│                       │      │                   collected only once its receive part is fully drained, which
+│                       │      │                    for a rejected
+│                       │      │                   stream means the STOP_SENDING has been acknowledged. If the
+│                       │      │                   peer sends
+│                       │      │                   RESET_STREAM first, the reset cancels the pending
+│                       │      │                   STOP_SENDING, so it is never
+│                       │      │                   sent or acknowledged and the stream is never collected.
+│                       │      │                   The default configuration reaches this path. Once a
+│                       │      │                   connection has a default
+│                       │      │                   stream, meaning the application has read from or written to
+│                       │      │                   the connection as
+│                       │      │                   the tutorial server does, the effective incoming stream
+│                       │      │                   policy rejects streams
+│                       │      │                   the application does not accept. Applications that set the
+│                       │      │                   REJECT policy
+│                       │      │                   explicitly are affected too.
+│                       │      │                   Each retained stream costs about 300 bytes, and the peer's
+│                       │      │                   stream credit
+│                       │      │                   window paces how quickly they accumulate. A client that
+│                       │      │                   keeps the connection
+│                       │      │                   open and keeps opening and resetting streams grows server
+│                       │      │                   memory without
+│                       │      │                   bound. The severity is Low because growth is slow, needs a
+│                       │      │                   long-lived
+│                       │      │                   connection, and causes no memory corruption or disclosure.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-401 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124709 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/22291a6af12f
+│                       │      │                  │      158fbb13bfbd572a33dbdbf290d2 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/ead311df1037
+│                       │      │                  │      e7994a6d86c7e862d71ad59c52c7 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/f3acb0a33280
+│                       │      │                  │      46741479482c51cec815839e1b05 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-107496 
+│                       │      ├ PkgID           : libssl3@3.5.9-r0 
+│                       │      ├ PkgName         : libssl3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -517,12 +841,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [11] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : c5a60e84169f3215 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -591,12 +915,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [12] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : c5a60e84169f3215 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -685,12 +1009,118 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [13] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : c5a60e84169f3215 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:dd2a57237c27bb1e42bdfe22993a0282197530a5a40385c33bdf4
+│                       │      │                   d78085ed41f 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
+│                       │      │                   in PEM_X509_INFO_read_bio_ex 
+│                       │      ├ Description     : Issue summary: When an application passes a stack to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() to add entries to, and reading
+│                       │      │                   fails,
+│                       │      │                   OpenSSL frees every entry in the stack, both the old ones
+│                       │      │                   and any new
+│                       │      │                   ones, but leaves them in the stack.
+│                       │      │                   
+│                       │      │                   Impact summary: An application that passes an existing stack
+│                       │      │                    to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() and keeps using it after a
+│                       │      │                   failed read may
+│                       │      │                   use memory that was already freed. This can cause a crash
+│                       │      │                   or, in
+│                       │      │                   principle, memory corruption. Malformed PEM data can make
+│                       │      │                   the read fail,
+│                       │      │                   but only applications that pass an existing stack are
+│                       │      │                   affected, and
+│                       │      │                   OpenSSL itself does not do this.
+│                       │      │                   CWE: CWE-416: Use After Free
+│                       │      │                   Description: PEM_X509_INFO_read_bio_ex() reads certificates,
+│                       │      │                    CRLs and
+│                       │      │                   private keys from PEM data and adds them to a stack of
+│                       │      │                   X509_INFO
+│                       │      │                   structures. If the application passes a stack that is not
+│                       │      │                   NULL, the
+│                       │      │                   function adds the new entries to it and must leave the
+│                       │      │                   entries that are
+│                       │      │                   already there unchanged.
+│                       │      │                   If reading fails, the function frees every entry in the
+│                       │      │                   stack. This
+│                       │      │                   includes the entries that were there before the call, and
+│                       │      │                   the entries
+│                       │      │                   added by the call. It does not remove these entries from the
+│                       │      │                    stack, so
+│                       │      │                   the stack keeps pointers to freed memory. The failure can
+│                       │      │                   happen at any
+│                       │      │                   point, even before any entry was added. A PEM item with
+│                       │      │                   invalid content
+│                       │      │                   is enough.  This also happens if the stack was empty:
+│                       │      │                   entries added
+│                       │      │                   before the failure are freed but stay in the stack.
+│                       │      │                   An application that then reads or frees the stack will use
+│                       │      │                   memory that
+│                       │      │                   was already freed. This can crash the application or, in
+│                       │      │                   principle,
+│                       │      │                   corrupt memory.
+│                       │      │                   Only applications that pass a stack that is not NULL are
+│                       │      │                   affected.
+│                       │      │                   OpenSSL itself never does this. Its own callers, including
+│                       │      │                   the code that
+│                       │      │                   TLS uses to load CA certificates, always pass NULL. When the
+│                       │      │                    stack is
+│                       │      │                   NULL, the function frees only the entries that it created
+│                       │      │                   itself, which
+│                       │      │                   is safe. We expect that very few applications pass an
+│                       │      │                   existing stack. An
+│                       │      │                   attacker can make the read fail with malformed PEM data, but
+│                       │      │                    cannot make
+│                       │      │                   an application pass an existing stack.
+│                       │      │                   The same problem affects PEM_X509_INFO_read_bio(),
+│                       │      │                   PEM_X509_INFO_read()
+│                       │      │                   and PEM_X509_INFO_read_ex(), which use the same code.
+│                       │      │                   OpenSSL 1.1.1 and
+│                       │      │                   1.0.2 have only the first two of these functions.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-416 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:L 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-107493 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/0486dfadfec5
+│                       │      │                  │      58e1808f59d35a8d79e541c4e7d7 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/c57a5ccf0c06
+│                       │      │                  │      0755b5494a6870922b7c6cdd7dd8 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/c8f6d04f8e6d
+│                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [14] ╭ VulnerabilityID : CVE-2026-88822 
+│                       │      ├ PkgID           : libssl3@3.5.9-r0 
+│                       │      ├ PkgName         : libssl3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -764,12 +1194,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [15] ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : c5a60e84169f3215 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -843,12 +1273,102 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [16] ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : 5da5422ed30cee1 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:cc4262a9930e59f04802e4e43f32c4602d4f53e41d1593785597b
+│                       │      │                   41135d15ec5 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
+│                       │      │                   stream handling 
+│                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
+│                       │      │                    the peer may
+│                       │      │                   retain that stream's state for the lifetime of the
+│                       │      │                   connection if the peer
+│                       │      │                   resets the stream before the rejection is signalled, even
+│                       │      │                   though the peer's
+│                       │      │                   stream credit is returned.
+│                       │      │                   
+│                       │      │                   Impact summary: A remote client that completes a QUIC
+│                       │      │                   handshake can repeatedly
+│                       │      │                   open and reset streams, causing server memory to grow
+│                       │      │                   without bound until the
+│                       │      │                   process runs out of memory and every connection on it is
+│                       │      │                   lost. This is a
+│                       │      │                   Denial of Service.
+│                       │      │                   CWE: CWE-401: Missing Release of Memory after Effective
+│                       │      │                   Lifetime
+│                       │      │                   Description: QUIC servers track each stream the peer opens.
+│                       │      │                   When the incoming
+│                       │      │                   stream policy rejects a stream, OpenSSL schedules a
+│                       │      │                   STOP_SENDING frame, marks
+│                       │      │                   the stream deleted and returns the peer's stream credit. A
+│                       │      │                   deleted stream is
+│                       │      │                   collected only once its receive part is fully drained, which
+│                       │      │                    for a rejected
+│                       │      │                   stream means the STOP_SENDING has been acknowledged. If the
+│                       │      │                   peer sends
+│                       │      │                   RESET_STREAM first, the reset cancels the pending
+│                       │      │                   STOP_SENDING, so it is never
+│                       │      │                   sent or acknowledged and the stream is never collected.
+│                       │      │                   The default configuration reaches this path. Once a
+│                       │      │                   connection has a default
+│                       │      │                   stream, meaning the application has read from or written to
+│                       │      │                   the connection as
+│                       │      │                   the tutorial server does, the effective incoming stream
+│                       │      │                   policy rejects streams
+│                       │      │                   the application does not accept. Applications that set the
+│                       │      │                   REJECT policy
+│                       │      │                   explicitly are affected too.
+│                       │      │                   Each retained stream costs about 300 bytes, and the peer's
+│                       │      │                   stream credit
+│                       │      │                   window paces how quickly they accumulate. A client that
+│                       │      │                   keeps the connection
+│                       │      │                   open and keeps opening and resetting streams grows server
+│                       │      │                   memory without
+│                       │      │                   bound. The severity is Low because growth is slow, needs a
+│                       │      │                   long-lived
+│                       │      │                   connection, and causes no memory corruption or disclosure.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-401 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124709 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/22291a6af12f
+│                       │      │                  │      158fbb13bfbd572a33dbdbf290d2 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/ead311df1037
+│                       │      │                  │      e7994a6d86c7e862d71ad59c52c7 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/f3acb0a33280
+│                       │      │                  │      46741479482c51cec815839e1b05 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-107496 
+│                       │      ├ PkgID           : openssl@3.5.9-r0 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -937,12 +1457,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [11] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : 5da5422ed30cee1 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -1011,12 +1531,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [12] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : 5da5422ed30cee1 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -1105,12 +1625,118 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [13] ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : 5da5422ed30cee1 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.9-r2 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:291e3d725529c1d4a02553699cec9105e958f746c29db97fff245
+│                       │      │                   364c48cb6db 
+│                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
+│                       │      │                   in PEM_X509_INFO_read_bio_ex 
+│                       │      ├ Description     : Issue summary: When an application passes a stack to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() to add entries to, and reading
+│                       │      │                   fails,
+│                       │      │                   OpenSSL frees every entry in the stack, both the old ones
+│                       │      │                   and any new
+│                       │      │                   ones, but leaves them in the stack.
+│                       │      │                   
+│                       │      │                   Impact summary: An application that passes an existing stack
+│                       │      │                    to
+│                       │      │                   PEM_X509_INFO_read_bio_ex() and keeps using it after a
+│                       │      │                   failed read may
+│                       │      │                   use memory that was already freed. This can cause a crash
+│                       │      │                   or, in
+│                       │      │                   principle, memory corruption. Malformed PEM data can make
+│                       │      │                   the read fail,
+│                       │      │                   but only applications that pass an existing stack are
+│                       │      │                   affected, and
+│                       │      │                   OpenSSL itself does not do this.
+│                       │      │                   CWE: CWE-416: Use After Free
+│                       │      │                   Description: PEM_X509_INFO_read_bio_ex() reads certificates,
+│                       │      │                    CRLs and
+│                       │      │                   private keys from PEM data and adds them to a stack of
+│                       │      │                   X509_INFO
+│                       │      │                   structures. If the application passes a stack that is not
+│                       │      │                   NULL, the
+│                       │      │                   function adds the new entries to it and must leave the
+│                       │      │                   entries that are
+│                       │      │                   already there unchanged.
+│                       │      │                   If reading fails, the function frees every entry in the
+│                       │      │                   stack. This
+│                       │      │                   includes the entries that were there before the call, and
+│                       │      │                   the entries
+│                       │      │                   added by the call. It does not remove these entries from the
+│                       │      │                    stack, so
+│                       │      │                   the stack keeps pointers to freed memory. The failure can
+│                       │      │                   happen at any
+│                       │      │                   point, even before any entry was added. A PEM item with
+│                       │      │                   invalid content
+│                       │      │                   is enough.  This also happens if the stack was empty:
+│                       │      │                   entries added
+│                       │      │                   before the failure are freed but stay in the stack.
+│                       │      │                   An application that then reads or frees the stack will use
+│                       │      │                   memory that
+│                       │      │                   was already freed. This can crash the application or, in
+│                       │      │                   principle,
+│                       │      │                   corrupt memory.
+│                       │      │                   Only applications that pass a stack that is not NULL are
+│                       │      │                   affected.
+│                       │      │                   OpenSSL itself never does this. Its own callers, including
+│                       │      │                   the code that
+│                       │      │                   TLS uses to load CA certificates, always pass NULL. When the
+│                       │      │                    stack is
+│                       │      │                   NULL, the function frees only the entries that it created
+│                       │      │                   itself, which
+│                       │      │                   is safe. We expect that very few applications pass an
+│                       │      │                   existing stack. An
+│                       │      │                   attacker can make the read fail with malformed PEM data, but
+│                       │      │                    cannot make
+│                       │      │                   an application pass an existing stack.
+│                       │      │                   The same problem affects PEM_X509_INFO_read_bio(),
+│                       │      │                   PEM_X509_INFO_read()
+│                       │      │                   and PEM_X509_INFO_read_ex(), which use the same code.
+│                       │      │                   OpenSSL 1.1.1 and
+│                       │      │                   1.0.2 have only the first two of these functions.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The affected code is outside the FIPS module boundary. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-416 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:L 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-107493 
+│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/0486dfadfec5
+│                       │      │                  │      58e1808f59d35a8d79e541c4e7d7 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/c57a5ccf0c06
+│                       │      │                  │      0755b5494a6870922b7c6cdd7dd8 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/c8f6d04f8e6d
+│                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
+│                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-88822 
+│                       │      ├ PkgID           : openssl@3.5.9-r0 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -1184,12 +1810,12 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [14] ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
 │                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : 5da5422ed30cee1 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
@@ -1263,11 +1889,30 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ╰ [15] ╭ VulnerabilityID : CVE-2026-4738 
+│                       ├ [23] ╭ VulnerabilityID : CVE-2026-140044 
+│                       │      ├ PkgID           : ssl_client@1.37.0-r31 
+│                       │      ├ PkgName         : ssl_client 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
+│                       │      │                  │       ro=3.24.4 
+│                       │      │                  ╰ UID : e7a04ba8086a4e40 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r32 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:aece91a4f29990884cd51d45cfa51180a9176259d03f65f9bb643
+│                       │      │                   49f7cb2de84 
+│                       │      ╰ Severity        : UNKNOWN 
+│                       ╰ [24] ╭ VulnerabilityID : CVE-2026-4738 
 │                              ├ PkgID           : zlib@1.3.2-r1 
 │                              ├ PkgName         : zlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/zlib@1.3.2-r1?arch=x86_64&distro=3.24.4 
-│                              │                  ╰ UID : 926381dc853769fb 
+│                              │                  ╰ UID : a36f4f741c6a4024 
 │                              ├ InstalledVersion: 1.3.2-r1 
 │                              ├ FixedVersion    : 1.4-r0 
 │                              ├ Status          : fixed 
