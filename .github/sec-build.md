@@ -12,16 +12,16 @@
 │                       │      ├ InstalledVersion: 1.37.0-r31 
 │                       │      ├ FixedVersion    : 1.37.0-r32 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140044 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:4f24cacba5f9a3d926e9e58f2ec2cd7cd4fb50244daa357da8001
-│                       │      │                   22b10110d23 
+│                       │      ├ Fingerprint     : sha256:ac4a7e3fc457f5265dfdffeaae4646229ac812d6fff8de69a5baf
+│                       │      │                   6733859e575 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -61,16 +61,16 @@
 │                       │      ├ InstalledVersion: 1.37.0-r31 
 │                       │      ├ FixedVersion    : 1.37.0-r32 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140044 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:aecec2486648c6514d90bce27b811d7dbf517f4f2323d60e4b57d
-│                       │      │                   c9452cc42bc 
+│                       │      ├ Fingerprint     : sha256:a7888d62d3a44e0e6ec32b9ad126671519da882e2bea259ba2ad1
+│                       │      │                   21e85102830 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -110,16 +110,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:4dd690aedf9efae08ffc12f0ff8abcb10e36a56009c90494da74b
-│                       │      │                   7f84fecab5d 
+│                       │      ├ Fingerprint     : sha256:5d33d41a7b12b93942d0e12d1a3be7feb8597ffd7c6243f67a846
+│                       │      │                   5fddaa57f5e 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -154,6 +154,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -173,7 +174,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [3]  ╭ VulnerabilityID : CVE-2026-124709 
@@ -185,16 +187,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ce75f4e206bbe999d2da095b28151d6095694ae9fbf0fdadcd11a
-│                       │      │                   3c61d73f4be 
+│                       │      ├ Fingerprint     : sha256:9c5808364ee54378a6af5ed45314a7b2be4e59e18d970e3eb906c
+│                       │      │                   7817c471060 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -250,6 +252,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -268,7 +271,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [4]  ╭ VulnerabilityID : CVE-2026-107496 
@@ -280,16 +284,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9a05f1e9739b648e0670e4e84cbf21f7b67f8ab9ac6fc132f94ca
-│                       │      │                   dcf47505068 
+│                       │      ├ Fingerprint     : sha256:f4072f4cd56756fe7990b659cb65fd2af58357f6a6711547d232e
+│                       │      │                   1d55f035c66 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -350,6 +354,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -368,10 +373,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -380,98 +386,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:707dc67617c5729be02dbd88db661c0a292ec1f814e4d9bc0d1d7
-│                       │      │                   1494f675c2e 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-121482 
-│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
-│                       │      ├ PkgName         : libcrypto3 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
-│                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9f38155e84140e232f639e874db8a808986eb2280c5d584e8c851
-│                       │      │                   d3e74b41e77 
+│                       │      ├ Fingerprint     : sha256:51ea60e18fd3bfdb6235a8cf200c1bc87d99ec3930d14b6078dca
+│                       │      │                   ddfbb26d3ea 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -525,6 +449,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -544,10 +469,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -556,16 +482,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:f35219dc1ba6ab7fd9ed9961af338cc97f29a61092c7d6c17bcda
-│                       │      │                   79e3e24adb6 
+│                       │      ├ Fingerprint     : sha256:048481afd76bc4d20fcf1e931b17a266b908ca598144d1a8ccc48
+│                       │      │                   e311fe45e68 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -606,6 +532,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -625,10 +552,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -637,16 +565,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0ee2f8b8894b53a6b7d2c2bfbb65a6072fb1677f5cfd833b82fdd
-│                       │      │                   bf6d0c7ee59 
+│                       │      ├ Fingerprint     : sha256:44a467d0ed29c3b6b4736ecce24c89cd5f05e74cd84dd777f8b99
+│                       │      │                   3bc7523ab14 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -704,10 +632,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -716,16 +645,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95692 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:9deea3a363b6cb3d5b1b3d5b1be75004ef0155e8fe09c79aa9617
-│                       │      │                   5b6f24e0888 
+│                       │      ├ Fingerprint     : sha256:81529760c114323a1cc792f04054cfbcb161df7641a549a57d6c0
+│                       │      │                   d85c00d7053 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -786,6 +715,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -804,10 +734,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -816,16 +747,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:dfc5d2408d881b609d28e911d6aa93e631a208f6212f51d9462b9
-│                       │      │                   4959c01131d 
+│                       │      ├ Fingerprint     : sha256:d56d8b502284ca484229122e64bc87cb2a24874fc80fb63f92ee0
+│                       │      │                   f608d78bfdc 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -898,6 +829,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -916,9 +848,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
+│                       │      ├ PkgName         : libcrypto3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
+│                       │      │                  │       =3.24.4 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:a5596509792786dff30c58711a5d5cf45881401917ed99a37356b
+│                       │      │                   e57d7bc065e 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [11] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
@@ -928,16 +948,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:66512fc5799c619060b8c7af4c785035804bfead825d24613008b
-│                       │      │                   42263dd0cb8 
+│                       │      ├ Fingerprint     : sha256:4aecf750162ca77e347999c8c858f14684172f1bbfaf93d1a2d98
+│                       │      │                   cc04af40a8b 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -1021,16 +1041,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:daa8adbcadfe9dfd6b70cb327bc87a39b77d6b3f006d6cea0fa3d
-│                       │      │                   2a670d96eb6 
+│                       │      ├ Fingerprint     : sha256:1841505539d38102e2b49ad1f82faea40b013ba6d2a81bfc4d06d
+│                       │      │                   fae7666ae23 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -1106,16 +1126,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:eb9d7f50a7a757eb4a3df449a09d6a5ef9c76067d78e57f236ed0
-│                       │      │                   ea66a637378 
+│                       │      ├ Fingerprint     : sha256:387f936cef03427505a1153f7e045baa8f887b02c6ffc8f88951c
+│                       │      │                   69d046871ec 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -1161,6 +1181,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -1179,7 +1200,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [14] ╭ VulnerabilityID : CVE-2026-107494 
@@ -1191,16 +1213,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:72d9ef3a07fc0fd96113d7905d7d65fb25c646c0a30e32a332edf
-│                       │      │                   ba10489d443 
+│                       │      ├ Fingerprint     : sha256:6eed5d801183da102105a8f1a9925cb2ac37a1a2077f949179978
+│                       │      │                   22894269802 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -1235,6 +1257,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1254,7 +1277,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [15] ╭ VulnerabilityID : CVE-2026-124709 
@@ -1266,16 +1290,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:2b5487a44a1f90d23610204dffda2ba5ac9b2c3321b7d2c412c2e
-│                       │      │                   9db17088dce 
+│                       │      ├ Fingerprint     : sha256:85352c5a15762e614a2127f6e28d80abbb32a935ebf91885c10e2
+│                       │      │                   987902bca3f 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -1331,6 +1355,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1349,7 +1374,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [16] ╭ VulnerabilityID : CVE-2026-107496 
@@ -1361,16 +1387,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:250e81bbfc3e4c5fde3a11e3166f1e19ae92990545872001da945
-│                       │      │                   b28a2ded97c 
+│                       │      ├ Fingerprint     : sha256:ab31f948a1e23a2517df56a8a049baf41459ae671a105405b10cd
+│                       │      │                   f2803f2cd36 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -1431,6 +1457,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1449,10 +1476,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [17] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1461,98 +1489,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:6e7b84f5ca37082457b2624775b2ae5f2b4e458749447b09483be
-│                       │      │                   7ff64ef5cbc 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [18] ╭ VulnerabilityID : CVE-2026-121482 
-│                       │      ├ PkgID           : libssl3@3.5.9-r0 
-│                       │      ├ PkgName         : libssl3 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
-│                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : d23444aacbfebc1b 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:7335ef9a77b54dfa2fc833b26994f2333f270aac4daf31643494c
-│                       │      │                   da01f0859a5 
+│                       │      ├ Fingerprint     : sha256:762f4b7bd620fdaefebc50dbbdb6ba80f2db263692444c9492cb2
+│                       │      │                   b8a8eb5344a 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -1606,6 +1552,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1625,10 +1572,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [19] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1637,16 +1585,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:5ef3135515cc2d4502048aaa1d71bfe55729879509441b23f80b2
-│                       │      │                   b0d98e5dbaa 
+│                       │      ├ Fingerprint     : sha256:b570719ffff6c680ad40e8da4d163affdefb6290dffa60ebb52bf
+│                       │      │                   32bb7bdc9db 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -1687,6 +1635,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1706,10 +1655,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [20] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1718,16 +1668,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:a6253e485a87c8e9ad169df991d478c2682cf9b303bc42984a36c
-│                       │      │                   3a90fccca44 
+│                       │      ├ Fingerprint     : sha256:a1da68fb022c6efd80dc094f06b97ad8ef991a6985abc74661582
+│                       │      │                   292eccb9b19 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -1785,10 +1735,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [21] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1797,16 +1748,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95692 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:3478496e1f67c2ba33a2dff52ce74f8dc7888398468e34fa57982
-│                       │      │                   76106d844d3 
+│                       │      ├ Fingerprint     : sha256:dc9f096a7fc2b1abac76456704a9100427827a420d48a68ec1267
+│                       │      │                   c05af7ea219 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -1867,6 +1818,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1885,10 +1837,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [22] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1897,16 +1850,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:dd2a57237c27bb1e42bdfe22993a0282197530a5a40385c33bdf4
-│                       │      │                   d78085ed41f 
+│                       │      ├ Fingerprint     : sha256:37376afbf9c2ed3c934f9dc57064ab04560e6a79783b444036228
+│                       │      │                   213c58f8299 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -1979,6 +1932,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1997,9 +1951,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : libssl3@3.5.9-r0 
+│                       │      ├ PkgName         : libssl3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:6a9502fef7588fa25c520a09066ec65be4b75f1cec02cc694b58e
+│                       │      │                   82f9ced112b 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [23] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
@@ -2009,16 +2051,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0ca04273f90a21225a5ff789e070912249e4e9b8c41fa130e3e19
-│                       │      │                   63abd0c7c9a 
+│                       │      ├ Fingerprint     : sha256:6b8a40c0baa64ccbf0d718b889113f00a37d6fb673863e94e67c3
+│                       │      │                   a3b45a0f3b2 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -2102,16 +2144,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:d7e84f1bf40409a880120108e38b4c690e09081e8635b69a8d83c
-│                       │      │                   7cdd051c0f7 
+│                       │      ├ Fingerprint     : sha256:ee9c989f1be779ae5378583b2666f02bce60934488387fc82ce93
+│                       │      │                   9fd4874d2a8 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -2187,16 +2229,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:99df1557e7c8c1ee5c228b46c4ccf4ff6be7a7f1df5333e96c70e
-│                       │      │                   8005c5dc27d 
+│                       │      ├ Fingerprint     : sha256:2fcef95bb846991b4e6f80ad87c2e60fe53aa87649f68dc6c56b0
+│                       │      │                   a854692df6e 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -2242,6 +2284,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -2260,7 +2303,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [26] ╭ VulnerabilityID : CVE-2026-107494 
@@ -2272,16 +2316,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107494 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:836df620a9be4ffbcf2030bef7a4db0a3d8b92f7acd3fde89b8f5
-│                       │      │                   d4c6c36a1ff 
+│                       │      ├ Fingerprint     : sha256:7b96645f51ab665c5fedf9698d9c872f0dc661739de171fc835c4
+│                       │      │                   76fb20e8784 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded QUIC frame
 │                       │      │                    queueing 
 │                       │      ├ Description     : Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID
@@ -2316,6 +2360,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2335,7 +2380,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [27] ╭ VulnerabilityID : CVE-2026-124709 
@@ -2347,16 +2393,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124709 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:cc4262a9930e59f04802e4e43f32c4602d4f53e41d1593785597b
-│                       │      │                   41135d15ec5 
+│                       │      ├ Fingerprint     : sha256:e1f9c5d736137499aa65e3f74653102eb2aa4589a19d26b1ae829
+│                       │      │                   b7a4c839c12 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via memory leak in QUIC
 │                       │      │                   stream handling 
 │                       │      ├ Description     : Issue summary: A QUIC server that rejects a stream opened by
@@ -2412,6 +2458,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2430,7 +2477,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [28] ╭ VulnerabilityID : CVE-2026-107496 
@@ -2442,16 +2490,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107496 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:e478a490360a598b6c9c7b6e73639415065b8aa744c0721954e85
-│                       │      │                   91d4c8eab7c 
+│                       │      ├ Fingerprint     : sha256:98f5f27a10291c871a90e865a4ef92d8476a7b825fe50c4149913
+│                       │      │                   be7a61df26b 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted EC
 │                       │      │                   certificate in CMS encryption 
 │                       │      ├ Description     : Issue summary: Encrypting a CMS message to an EC certificate
@@ -2512,6 +2560,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2530,10 +2579,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [29] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [29] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2542,98 +2592,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:83fca64d3e93fd3f062f4a66a0321c2d6637076eba051f938a403
-│                       │      │                   d21431f746a 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [30] ╭ VulnerabilityID : CVE-2026-121482 
-│                       │      ├ PkgID           : openssl@3.5.9-r0 
-│                       │      ├ PkgName         : openssl 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
-│                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : fda9ea450195b8e9 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-121482 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:c309aaf0b7c1c4c310efaa2a5378fe87bf7ccb0728d472df84896
-│                       │      │                   4085bb3b142 
+│                       │      ├ Fingerprint     : sha256:0586d485e9bac19aebea3d57fc8b928914686027732c7834bb342
+│                       │      │                   78cc89e437f 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via crafted CMS or
 │                       │      │                   PKCS#7 SignedData message 
 │                       │      ├ Description     : Issue summary: Verifying a maliciously crafted CMS or PKCS#7
@@ -2687,6 +2655,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2706,10 +2675,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [31] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [30] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2718,16 +2688,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84786 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:af94d037e1abc0730a30095b5dea3e370d9dc1c86d9cbedc8fbb9
-│                       │      │                   24e32414e93 
+│                       │      ├ Fingerprint     : sha256:a8ebef83ba63184898013463818def1f498e0aa7b59cc11558c00
+│                       │      │                   2d26cc7ce00 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via NULL pointer
 │                       │      │                   dereference during DANE TLSA record processing 
 │                       │      ├ Description     : Issue summary: A DANE-enabled TLS client may crash by
@@ -2768,6 +2738,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2787,10 +2758,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [32] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [31] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2799,16 +2771,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95691 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:359837dd7a9486a3469490547876e2a1dd3a4bacee2f846186fd1
-│                       │      │                   5f63a8ad1ae 
+│                       │      ├ Fingerprint     : sha256:2c26e0444eb1ff460db62c2be08c6bf766ffc9d5710d83498e530
+│                       │      │                   81424308170 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via overlapping QUIC
 │                       │      │                   CRYPTO frame processing 
 │                       │      ├ Description     : Issue summary: A retransmitted QUIC CRYPTO frame can release
@@ -2866,10 +2838,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [33] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [32] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2878,16 +2851,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-95692 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:946775533f4fe2095627b100c821e7ac592d3268bf59e32afca9c
-│                       │      │                   2d2e04689b1 
+│                       │      ├ Fingerprint     : sha256:853365212f53b99537c59838766654dd3d4a1b2392d8ff641e6b1
+│                       │      │                   27ecd3839c8 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via out-of-bounds read
 │                       │      │                   in AES-GCM-SIV 
 │                       │      ├ Description     : Issue summary: Setting an AES-GCM-SIV IV shorter than the
@@ -2948,6 +2921,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -2966,10 +2940,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [34] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [33] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2978,16 +2953,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r2 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-107493 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:291e3d725529c1d4a02553699cec9105e958f746c29db97fff245
-│                       │      │                   364c48cb6db 
+│                       │      ├ Fingerprint     : sha256:cb8ec289e357a30ba5f818c0e43f2d9083e75766b3e58bc421240
+│                       │      │                   23313e37493 
 │                       │      ├ Title           : openssl: openssl: Denial of Service via malformed PEM data
 │                       │      │                   in PEM_X509_INFO_read_bio_ex 
 │                       │      ├ Description     : Issue summary: When an application passes a stack to
@@ -3060,6 +3035,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -3078,9 +3054,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [34] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : openssl@3.5.9-r0 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:a27a15ab31d0f7c4a926fcd1be5067adfadd9b165b9e9b697ab7f
+│                       │      │                   eb086f89a43 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [35] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
@@ -3090,16 +3154,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.10-r0 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-84785 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:3372c0f70a61338bfff36992eecfc2e41a2ada4521c27bc207127
-│                       │      │                   722c66d6f2b 
+│                       │      ├ Fingerprint     : sha256:2c886973d922d68a2d7425ef7c37d189de19546b8bbada1b44b15
+│                       │      │                   74d8ef92ba0 
 │                       │      ├ Title           : openssl: OpenSSL: Denial of Service via unbounded
 │                       │      │                   out-of-order QUIC stream fragment buffering 
 │                       │      ├ Description     : Issue summary: A QUIC peer that sends many small
@@ -3183,16 +3247,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88822 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:66c6bc2a4899c4244e1070227e2c270a00e6c797fe84432a65f62
-│                       │      │                   8801b9f2538 
+│                       │      ├ Fingerprint     : sha256:4ba04c8dc69c24cfdcb078e42a2e526fca24487bfbe6bdbb07e66
+│                       │      │                   c25523d8e3f 
 │                       │      ├ Title           : openssl: openssl: Information disclosure via uninitialized
 │                       │      │                   memory in QUIC peer detection 
 │                       │      ├ Description     : Issue summary: QUIC, when performing automated peer
@@ -3268,16 +3332,16 @@
 │                       │      ├ InstalledVersion: 3.5.9-r0 
 │                       │      ├ FixedVersion    : 3.5.9-r1 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-88823 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:0deb6c89462bd4f25ec2b25319df69ee09ae5ddad2d8143cae949
-│                       │      │                   29691ffaf5e 
+│                       │      ├ Fingerprint     : sha256:8c6634dbd0fcbc52aa76d0cafee7e590de62a5f70d22b6d44b3c2
+│                       │      │                   94cae53a129 
 │                       │      ├ Title           : openssl: OpenSSL: Message authentication bypass via
 │                       │      │                   zero-length AAD update 
 │                       │      ├ Description     : Issue summary: The AES-GCM-SIV implementation treats a
@@ -3323,6 +3387,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -3341,7 +3406,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [38] ╭ VulnerabilityID : CVE-2026-140044 
@@ -3353,16 +3419,16 @@
 │                       │      ├ InstalledVersion: 1.37.0-r31 
 │                       │      ├ FixedVersion    : 1.37.0-r32 
 │                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                       │      │                  │         8eb15540f09e75ef7be5 
+│                       │      │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                       │      │                            57616245c4de25b5d055 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-140044 
 │                       │      ├ DataSource       ╭ ID  : alpine 
 │                       │      │                  ├ Name: Alpine Secdb 
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:aece91a4f29990884cd51d45cfa51180a9176259d03f65f9bb643
-│                       │      │                   49f7cb2de84 
+│                       │      ├ Fingerprint     : sha256:c395a4b7f2d763709c8a7e12af14de7eef4df6310645b0f627965
+│                       │      │                   6c9dc34e758 
 │                       │      ├ Title           : busybox: BusyBox: Information disclosure via unconfigured
 │                       │      │                   HTTP daemon document root 
 │                       │      ├ Description     : Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox
@@ -3401,16 +3467,16 @@
 │                              ├ InstalledVersion: 1.3.2-r1 
 │                              ├ FixedVersion    : 1.4-r0 
 │                              ├ Status          : fixed 
-│                              ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                              │                  │         b12a38f23cb1c3680a84 
-│                              │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                              │                            e4a8cd078d20e9dc33a4 
+│                              ├ Layer            ╭ Digest: sha256:6bed010d6cbd7f1947d9b763935224a57082f501f404
+│                              │                  │         8eb15540f09e75ef7be5 
+│                              │                  ╰ DiffID: sha256:eca5cd33cb7592a26bdb28d37dc6871b7fa4f0ed18e4
+│                              │                            57616245c4de25b5d055 
 │                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-4738 
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:1e8f6e82dea80b7ee953ef125f558f318adae0dd56cb619fe8fd2
-│                              │                   fd26c992447 
+│                              ├ Fingerprint     : sha256:c95c0150c676ff006d423db7896a56ad647800164091ca5aeb15e
+│                              │                   f0105c2bab4 
 │                              ├ Title           : Improper Restriction of Operations within the Bounds of a
 │                              │                   Memory Buffe ... 
 │                              ├ Description     : Improper Restriction of Operations within the Bounds of a
