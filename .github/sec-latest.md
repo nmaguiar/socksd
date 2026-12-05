@@ -154,6 +154,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -173,7 +174,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [3]  ╭ VulnerabilityID : CVE-2026-124709 
@@ -250,6 +252,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -268,7 +271,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [4]  ╭ VulnerabilityID : CVE-2026-107496 
@@ -350,6 +354,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -368,92 +373,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-120666 
-│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
-│                       │      ├ PkgName         : libcrypto3 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
-│                       │      │                  │       =3.24.4 
-│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:6d9fb13ddfbc61ff8cc215298fa9f9e545ed9cf9d12fc1dd57218
-│                       │      │                   32030189cae 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -525,6 +449,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -544,10 +469,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -606,6 +532,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -625,10 +552,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -704,10 +632,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -786,6 +715,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -804,10 +734,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -898,6 +829,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -916,9 +848,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
+│                       │      ├ PkgName         : libcrypto3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
+│                       │      │                  │       =3.24.4 
+│                       │      │                  ╰ UID : 2ab770cc1bb4c036 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:6d9fb13ddfbc61ff8cc215298fa9f9e545ed9cf9d12fc1dd57218
+│                       │      │                   32030189cae 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [11] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
@@ -1161,6 +1181,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -1179,7 +1200,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [14] ╭ VulnerabilityID : CVE-2026-107494 
@@ -1235,6 +1257,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1254,7 +1277,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [15] ╭ VulnerabilityID : CVE-2026-124709 
@@ -1331,6 +1355,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1349,7 +1374,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [16] ╭ VulnerabilityID : CVE-2026-107496 
@@ -1431,6 +1457,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1449,92 +1476,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [17] ╭ VulnerabilityID : CVE-2026-120666 
-│                       │      ├ PkgID           : libssl3@3.5.9-r0 
-│                       │      ├ PkgName         : libssl3 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
-│                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : d23444aacbfebc1b 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:5c45bceab9e0d31a356c7b80eff96880a1818c8669745f1662b85
-│                       │      │                   fb02d441ee1 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [18] ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1606,6 +1552,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1625,10 +1572,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [19] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1687,6 +1635,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -1706,10 +1655,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [20] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1785,10 +1735,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [21] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1867,6 +1818,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1885,10 +1837,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [22] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -1979,6 +1932,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -1997,9 +1951,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : libssl3@3.5.9-r0 
+│                       │      ├ PkgName         : libssl3 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : d23444aacbfebc1b 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:5c45bceab9e0d31a356c7b80eff96880a1818c8669745f1662b85
+│                       │      │                   fb02d441ee1 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [23] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
@@ -2242,6 +2284,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -2260,7 +2303,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [26] ╭ VulnerabilityID : CVE-2026-107494 
@@ -2316,6 +2360,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2335,7 +2380,8 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [27] ╭ VulnerabilityID : CVE-2026-124709 
@@ -2412,6 +2458,7 @@
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 3 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2430,7 +2477,8 @@
 │                       │      │                  │      46741479482c51cec815839e1b05 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [28] ╭ VulnerabilityID : CVE-2026-107496 
@@ -2512,6 +2560,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2530,92 +2579,11 @@
 │                       │      │                  │      f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [29] ╭ VulnerabilityID : CVE-2026-120666 
-│                       │      ├ PkgID           : openssl@3.5.9-r0 
-│                       │      ├ PkgName         : openssl 
-│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
-│                       │      │                  │       24.4 
-│                       │      │                  ╰ UID : fda9ea450195b8e9 
-│                       │      ├ InstalledVersion: 3.5.9-r0 
-│                       │      ├ FixedVersion    : 3.5.10-r0 
-│                       │      ├ Status          : fixed 
-│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
-│                       │      │                  │         b12a38f23cb1c3680a84 
-│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
-│                       │      │                            e4a8cd078d20e9dc33a4 
-│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │      ├ Fingerprint     : sha256:ff4f7add0d6828bec03f1e433d93a65ed5a883c05e04b9b09b2e4
-│                       │      │                   c51287aeefe 
-│                       │      ├ Title           : Issue summary: An application that passes additional
-│                       │      │                   authenticated dat ... 
-│                       │      ├ Description     : Issue summary: An application that passes additional
-│                       │      │                   authenticated data to
-│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
-│                       │      │                   plaintext when using
-│                       │      │                   AES-SIV may have that data excluded from authentication,
-│                       │      │                   while the call still
-│                       │      │                   reports success.
-│                       │      │                   
-│                       │      │                   Impact summary: Data an application intended to authenticate
-│                       │      │                    within a message
-│                       │      │                   is silently left unauthenticated. An attacker can forge the
-│                       │      │                   AAD in messages
-│                       │      │                   sent or received by such an application.
-│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
-│                       │      │                   Authenticity
-│                       │      │                   Description: AES-SIV in the default provider is an AEAD
-│                       │      │                   mode, and
-│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
-│                       │      │                   fold every piece
-│                       │      │                   of additional authenticated data (AAD) into the S2V state
-│                       │      │                   before the tag is
-│                       │      │                   computed. When an application supplies AAD after the
-│                       │      │                   plaintext,
-│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
-│                       │      │                   the tag has already
-│                       │      │                   been computed and that state is never read again. The call
-│                       │      │                   returns success and
-│                       │      │                   leaves nothing on the error queue.
-│                       │      │                   Only applications that use AES-SIV through the default
-│                       │      │                   provider and pass AAD
-│                       │      │                   in that order are exposed. The usual sequence, setting the
-│                       │      │                   tag and supplying
-│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
-│                       │      │                   TLS, QUIC and CMS
-│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
-│                       │      │                   ciphers either reject
-│                       │      │                   late AAD or authenticate it.
-│                       │      │                   A signer that supplies AAD after the plaintext produces a
-│                       │      │                   tag covering only
-│                       │      │                   the AAD sent before it, so an attacker can drop the later
-│                       │      │                   AAD and the message
-│                       │      │                   still verifies. The severity is Low because the flaw depends
-│                       │      │                    on an unusual
-│                       │      │                   call order chosen by the application.
-│                       │      │                   FIPS impact: no
-│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
-│                       │      ├ Severity        : MEDIUM 
-│                       │      ├ CweIDs           ─ [0]: CWE-345 
-│                       │      ├ VendorSeverity   ─ ubuntu: 2 
-│                       │      ├ References       ╭ [0]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
-│                       │      │                  ├ [1]: https://github.com/openssl/openssl/commit/429ed93eed02
-│                       │      │                  │      e337ac260d45a583353edab40070 
-│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/a35cd3a5625b
-│                       │      │                  │      83643e4896115683cc12f39a8df6 
-│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/d48c5f13ade1
-│                       │      │                  │      2430eb6ada25224ba04261310c41 
-│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
-│                       │      │                  ├ [5]: https://openssl-library.org/news/secadv/20261201.txt 
-│                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
-│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-01T17:17:20.363Z 
-│                       ├ [30] ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [29] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2687,6 +2655,7 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2706,10 +2675,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [31] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [30] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2768,6 +2738,7 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
 │                       │      ├ VendorSeverity   ╭ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -2787,10 +2758,11 @@
 │                       │      │                  ├ [5]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
 │                       │      │                  ├ [7]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [8]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [32] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [31] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2866,10 +2838,11 @@
 │                       │      │                  │      097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [33] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [32] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -2948,6 +2921,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 2 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -2966,10 +2940,11 @@
 │                       │      │                  │      3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [34] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [33] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -3060,6 +3035,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
@@ -3078,9 +3054,97 @@
 │                       │      │                  │      40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
+│                       ├ [34] ╭ VulnerabilityID : CVE-2026-120666 
+│                       │      ├ PkgID           : openssl@3.5.9-r0 
+│                       │      ├ PkgName         : openssl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
+│                       │      │                  │       24.4 
+│                       │      │                  ╰ UID : fda9ea450195b8e9 
+│                       │      ├ InstalledVersion: 3.5.9-r0 
+│                       │      ├ FixedVersion    : 3.5.10-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-120666 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:ff4f7add0d6828bec03f1e433d93a65ed5a883c05e04b9b09b2e4
+│                       │      │                   c51287aeefe 
+│                       │      ├ Title           : openssl: openssl: Message forgery via improper processing of
+│                       │      │                    additional authenticated data in AES-SIV 
+│                       │      ├ Description     : Issue summary: An application that passes additional
+│                       │      │                   authenticated data to
+│                       │      │                   EVP_EncryptUpdate() or EVP_DecryptUpdate() after the
+│                       │      │                   plaintext when using
+│                       │      │                   AES-SIV may have that data excluded from authentication,
+│                       │      │                   while the call still
+│                       │      │                   reports success.
+│                       │      │                   
+│                       │      │                   Impact summary: Data an application intended to authenticate
+│                       │      │                    within a message
+│                       │      │                   is silently left unauthenticated. An attacker can forge the
+│                       │      │                   AAD in messages
+│                       │      │                   sent or received by such an application.
+│                       │      │                   CWE: CWE-345: Insufficient Verification of Data
+│                       │      │                   Authenticity
+│                       │      │                   Description: AES-SIV in the default provider is an AEAD
+│                       │      │                   mode, and
+│                       │      │                   EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to
+│                       │      │                   fold every piece
+│                       │      │                   of additional authenticated data (AAD) into the S2V state
+│                       │      │                   before the tag is
+│                       │      │                   computed. When an application supplies AAD after the
+│                       │      │                   plaintext,
+│                       │      │                   aes_siv_cipher() still hands it to ossl_siv128_aad(), but
+│                       │      │                   the tag has already
+│                       │      │                   been computed and that state is never read again. The call
+│                       │      │                   returns success and
+│                       │      │                   leaves nothing on the error queue.
+│                       │      │                   Only applications that use AES-SIV through the default
+│                       │      │                   provider and pass AAD
+│                       │      │                   in that order are exposed. The usual sequence, setting the
+│                       │      │                   tag and supplying
+│                       │      │                   AAD before the ciphertext, is unaffected, and OpenSSL's own
+│                       │      │                   TLS, QUIC and CMS
+│                       │      │                   implementations do not use AES-SIV this way. Other AEAD
+│                       │      │                   ciphers either reject
+│                       │      │                   late AAD or authenticate it.
+│                       │      │                   A signer that supplies AAD after the plaintext produces a
+│                       │      │                   tag covering only
+│                       │      │                   the AAD sent before it, so an attacker can drop the later
+│                       │      │                   AAD and the message
+│                       │      │                   still verifies. The severity is Low because the flaw depends
+│                       │      │                    on an unusual
+│                       │      │                   call order chosen by the application.
+│                       │      │                   FIPS impact: no
+│                       │      │                   The AES-SIV algorithms are not FIPS validated. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-345 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 3.7 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-120666 
+│                       │      │                  ├ [1]: https://github.com/advisories/GHSA-jmxr-64pp-4vfg 
+│                       │      │                  ├ [2]: https://github.com/openssl/openssl/commit/429ed93eed02
+│                       │      │                  │      e337ac260d45a583353edab40070 
+│                       │      │                  ├ [3]: https://github.com/openssl/openssl/commit/a35cd3a5625b
+│                       │      │                  │      83643e4896115683cc12f39a8df6 
+│                       │      │                  ├ [4]: https://github.com/openssl/openssl/commit/d48c5f13ade1
+│                       │      │                  │      2430eb6ada25224ba04261310c41 
+│                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-120666 
+│                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
+│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
+│                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
+│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
 │                       ├ [35] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
@@ -3323,6 +3387,7 @@
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
 │                       │      │                  ├ julia : 3 
+│                       │      │                  ├ photon: 3 
 │                       │      │                  ├ redhat: 1 
 │                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
@@ -3341,7 +3406,8 @@
 │                       │      │                  │      6dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [7]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [38] ╭ VulnerabilityID : CVE-2026-140044 
