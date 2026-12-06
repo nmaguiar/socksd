@@ -2790,6 +2790,7 @@
     CweIDs:
     - CWE-617
     VendorSeverity:
+      amazon: 2
       photon: 2
       redhat: 2
       ubuntu: 2
@@ -2828,6 +2829,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -2893,6 +2895,45 @@
     - https://www.vulncheck.com/advisories/expat-out-of-bounds-read-via-dtdcopy
     PublishedDate: '2026-08-20T18:16:51.887Z'
     LastModifiedDate: '2026-10-26T10:10:00.14Z'
+  - VulnerabilityID: CVE-2026-128241
+    PkgID: expat@2.5.0-9.el9_9.8.x86_64
+    PkgName: expat
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/expat@2.5.0-9.el9_9.8?arch=x86_64&distro=redhat-9.9
+      UID: 2d82f87a22c1f8d0
+    InstalledVersion: 2.5.0-9.el9_9.8
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-128241
+    Fingerprint: sha256:7c82bb17ecd9117570de8e80bdb69997feb777a51f3188af2042949d04ee662f
+    Title: 'expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory'
+    Description: The xmlwf tool in libexpat through 2.10.0 contains a symlink following vulnerability because -d output mode opens files with fopen("wb"), which follows symbolic links. Local attackers with write access to the output directory can plant a symlink at the expected output name to truncate or overwrite files writable by the xmlwf user.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-59
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N
+        V3Score: 4.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-128241
+    - https://github.com/libexpat/libexpat
+    - https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275
+    - https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347
+    - https://github.com/libexpat/libexpat/pull/1502
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-128241
+    - https://ubuntu.com/security/notices/USN-9196-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-128241
+    - https://www.vulncheck.com/advisories/libexpat-xmlwf-through-2.10.0-symlink-following-via-d-output-directory
+    PublishedDate: '2026-11-13T10:18:12.01Z'
+    LastModifiedDate: '2026-11-17T14:17:38.427Z'
   - VulnerabilityID: CVE-2026-32776
     PkgID: expat@2.5.0-9.el9_9.8.x86_64
     PkgName: expat
@@ -4160,6 +4201,8 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      amazon: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -4435,6 +4478,8 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      amazon: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -4710,6 +4755,8 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      amazon: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -5312,7 +5359,7 @@
     CweIDs:
     - CWE-125
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       cbl-mariner: 2
       julia: 2
@@ -5534,6 +5581,7 @@
     Description: A flaw was found in libpng. A remote attacker could exploit this vulnerability to cause a Denial of Service (DoS) by supplying a specially crafted PNG image. Incomplete decompression of certain metadata chunks can leave a dangling pointer in the library's internal decompression state. When an application finishes processing without reading the image rows, libpng attempts to read from this invalid memory location, resulting in an application crash.
     Severity: MEDIUM
     VendorSeverity:
+      amazon: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -7807,6 +7855,7 @@
     - CWE-787
     VendorSeverity:
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L
@@ -8364,6 +8413,7 @@
     - CWE-787
     VendorSeverity:
       redhat: 2
+      ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L
@@ -8851,6 +8901,8 @@
     CweIDs:
     - CWE-226
     VendorSeverity:
+      amazon: 2
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -9474,6 +9526,149 @@
     - https://www.vulncheck.com/advisories/openldap-lmdb-mdb-load-heap-buffer-underflow-in-readline
     PublishedDate: '2026-01-07T21:16:01.733Z'
     LastModifiedDate: '2026-10-29T21:17:22.293Z'
+  - VulnerabilityID: CVE-2026-107494
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107494
+    Fingerprint: sha256:aafec6e011ea3d79c416f11d13bf43cff0603b4d4e6076c7ff00f5418c748ef6
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing'
+    Description: |-
+      Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for
+      retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious
+      QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
+
+      Impact summary: A malicious remote QUIC peer can trigger an out-of-memory
+      condition causing a Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: The earlier fix for CVE-2026-84784 was not complete. It
+      failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC
+      implementation created and inserted a RETIRE_CONNECTION_ID frame for every
+      retransmitted NEW_CONNECTION_ID frame it received and there was no limit
+      on how many RETIRE_CONNECTION_ID frames were queued.
+
+      This issue allows a malicious remote QUIC stack to trigger an unbounded
+      allocation of memory and eventually an out-of-memory (OOM) condition.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside the
+      OpenSSL FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107494
+    - https://github.com/advisories/GHSA-9x26-7724-x23j
+    - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
+    - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
+    - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
+    - https://github.com/openssl/openssl/pull/33544
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107494
+    PublishedDate: '2026-11-18T12:17:01.347Z'
+    LastModifiedDate: '2026-11-24T12:17:15.133Z'
+  - VulnerabilityID: CVE-2026-124709
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124709
+    Fingerprint: sha256:7aec00a808d7a1c636677c503467decc0570e6d24f9158d53375e195f5ba30bc
+    Title: 'openssl: openssl: Denial of Service via memory leak in QUIC stream handling'
+    Description: |-
+      Issue summary: A QUIC server that rejects a stream opened by the peer may
+      retain that stream's state for the lifetime of the connection if the peer
+      resets the stream before the rejection is signalled, even though the peer's
+      stream credit is returned.
+
+      Impact summary: A remote client that completes a QUIC handshake can repeatedly
+      open and reset streams, causing server memory to grow without bound until the
+      process runs out of memory and every connection on it is lost. This is a
+      Denial of Service.
+
+      CWE: CWE-401: Missing Release of Memory after Effective Lifetime
+
+      Description: QUIC servers track each stream the peer opens. When the incoming
+      stream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks
+      the stream deleted and returns the peer's stream credit. A deleted stream is
+      collected only once its receive part is fully drained, which for a rejected
+      stream means the STOP_SENDING has been acknowledged. If the peer sends
+      RESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never
+      sent or acknowledged and the stream is never collected.
+
+      The default configuration reaches this path. Once a connection has a default
+      stream, meaning the application has read from or written to the connection as
+      the tutorial server does, the effective incoming stream policy rejects streams
+      the application does not accept. Applications that set the REJECT policy
+      explicitly are affected too.
+
+      Each retained stream costs about 300 bytes, and the peer's stream credit
+      window paces how quickly they accumulate. A client that keeps the connection
+      open and keeps opening and resetting streams grows server memory without
+      bound. The severity is Low because growth is slow, needs a long-lived
+      connection, and causes no memory corruption or disclosure.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-401
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124709
+    - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
+    - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
+    - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
+    - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124709
+    PublishedDate: '2026-11-17T09:17:27.227Z'
+    LastModifiedDate: '2026-11-17T22:17:22.377Z'
   - VulnerabilityID: CVE-2026-107496
     PkgID: openssl@3.5.9-1.el9_9.x86_64
     PkgName: openssl
@@ -9532,6 +9727,7 @@
     CweIDs:
     - CWE-835
     VendorSeverity:
+      amazon: 2
       azure: 2
       julia: 3
       photon: 3
@@ -9556,6 +9752,163 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-121482
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121482
+    Fingerprint: sha256:8b5b289a1fd017a561496a022413736e30fa7e12c024f2d2aa692f1886bb61e5
+    Title: 'openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message'
+    Description: |-
+      Issue summary: Verifying a maliciously crafted CMS or PKCS#7 SignedData
+      message with CRL checking enabled may consume excessive CPU time, growing with
+      the square of the message size.
+
+      Impact summary: An attacker who can submit a CMS or PKCS#7 SignedData message
+      to an application that verifies it with CRL checking enabled can occupy a CPU
+      core for seconds to minutes, causing Denial of Service. Applications that
+      leave CRL checking disabled are not affected.
+
+      CWE: CWE-407: Inefficient Algorithmic Complexity
+
+      Description: With CRL checking enabled, OpenSSL compares each CRL distribution
+      point of a certificate against the issuing distribution point of every
+      candidate CRL. For a nameRelativeToCRLIssuer distribution point, the full name
+      is the CRL issuer name with the relative name appended. Since the change that
+      deferred this computation, crl_crldp_check() rebuilds that full name for each
+      candidate CRL and frees it again.
+
+      CMS_verify() and PKCS7_verify() take both the distribution points and the
+      candidate CRLs from the message, and this scoring runs before any signature is
+      checked. An application is exposed only if it sets X509_V_FLAG_CRL_CHECK on
+      the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL checking is off by
+      default. In TLS the CRLs come from the local store, so a peer controls only
+      the distribution point count.
+
+      The cost grows with the product of the distribution point count, the CRL count
+      and the issuer name length, all chosen by the message author; a few hundred
+      kilobytes can occupy a CPU core for tens of seconds. Verification still fails
+      as it should, with no crash, no incorrect result and no memory growth.
+      Requiring CRL checking is what limits the severity.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    - CWE-400
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121482
+    - https://github.com/advisories/GHSA-frqh-hqg8-j36v
+    - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
+    - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
+    - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
+    - https://github.com/openssl/openssl/pull/33546
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121482
+    PublishedDate: '2026-11-18T12:17:04.423Z'
+    LastModifiedDate: '2026-11-24T12:17:17.953Z'
+  - VulnerabilityID: CVE-2026-35190
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-35190
+    Fingerprint: sha256:5197370f1c83f4914736abd56a066bfc58650e18febce664b22f97f9f11d20cd
+    Title: 'openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing'
+    Description: |-
+      Issue summary: A server configured with the Suite B certificate flag through
+      SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read past the end of a
+      fixed group list when it processes a ClientHello whose supported_groups and
+      key_share contain no Suite B group.
+
+      Impact summary: A remote client can send a ClientHello that makes the server
+      read past the end of a static array. The values read are never returned to the
+      client, so no memory is disclosed; on builds with sanitizers or hardened
+      allocators the read may crash the process, causing Denial of Service.
+
+      CWE: CWE-125: Out-of-bounds Read
+
+      Description: When the Suite B certificate flag is set, OpenSSL restricts the
+      accepted groups to P-256 and P-384 by substituting a fixed two-element list
+      for the configured group list. The tuple machinery used for key-share
+      selection was not updated for this substitution: tls1_get_group_tuples() still
+      returns the configured tuples, which by default describe eight groups. The
+      server-side walk in tls_parse_ctos_key_share() then advances through the
+      two-element list using those tuple counts without checking the cumulative
+      offset against the number of groups present.
+
+      Only applications that call SSL_CTX_set_cert_flags() with
+      SSL_CERT_FLAG_SUITEB_128_LOS and leave TLS 1.3 enabled are affected. The
+      openssl s_server -suiteB_128 option sets an X.509 verification parameter
+      instead, so the stock command line server is not vulnerable. Default
+      configurations do not reach this code.
+
+      A client that offers only groups outside the Suite B set, such as X25519,
+      forces every tuple to be walked and the read to run past the array. The bytes
+      read are compared against client group IDs and never sent back, so no memory
+      is disclosed. On builds with address sanitizers or hardened allocators the
+      read can abort the process; in ordinary release builds it reads a few bytes of
+      adjacent constant data.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 2
+      julia: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 5.3
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-35190
+    - https://github.com/advisories/GHSA-r3mj-hq6x-h82q
+    - https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43
+    - https://github.com/openssl/openssl/commit/9a812981b927c5714b7c2e5d138618105cea2152
+    - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-35190
+    PublishedDate: '2026-11-17T09:17:27.56Z'
+    LastModifiedDate: '2026-11-17T22:17:21.473Z'
   - VulnerabilityID: CVE-2026-84786
     PkgID: openssl@3.5.9-1.el9_9.x86_64
     PkgName: openssl
@@ -9605,6 +9958,7 @@
     CweIDs:
     - CWE-476
     VendorSeverity:
+      amazon: 2
       julia: 3
       photon: 3
       redhat: 2
@@ -9704,6 +10058,155 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
     PublishedDate: '2026-11-18T12:17:24.037Z'
     LastModifiedDate: '2026-11-20T12:18:25.127Z'
+  - VulnerabilityID: CVE-2026-95691
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-95691
+    Fingerprint: sha256:c3d3f7a4684caea2d17ca1cbf2f4f61fccecce872d646de0a3ff5d4731d23e2e
+    Title: 'openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing'
+    Description: |-
+      Issue summary: A retransmitted QUIC CRYPTO frame can release packet storage
+      while the TLS record layer retains a direct pointer into that storage causing
+      use after free.
+
+      Impact summary: A malicious QUIC server can cause a heap-use-after-free read
+      in the OpenSSL QUIC client. The server can also identify one allocator-adjacent
+      byte through the client's protected Handshake response.
+
+      CWE: CWE-416: Use After Free
+
+      Description: During CRYPTO stream processing, a pointer into the first frame's
+      memory on the stream is lent to the TLS handshake processing. The memory
+      must remain stable until it is processed and released. However the processing
+      of retransmitted CRYPTO frames could release the memory if the retransmitted
+      frame fully overlapped the existing frame. This then causes use-after-free read
+      when the TLS handshake processing continues.
+
+      The use-after-free read can lead to a Denial-of-Service of the client
+      application or a minor leak of information about the heap memory contents
+      that might be overwritten with other data, subsequently allocated by
+      the application, to the peer.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside of
+      the OpenSSL FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 8.1
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
+        V3Score: 5.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-95691
+    - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
+    - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
+    - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
+    - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-95691
+    PublishedDate: '2026-11-10T19:21:39.377Z'
+    LastModifiedDate: '2026-11-16T20:19:19.43Z'
+  - VulnerabilityID: CVE-2026-95692
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-95692
+    Fingerprint: sha256:1f10ecda4781fba4809d9f604c60f01642e756883884915b9866b19258818c4b
+    Title: 'openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV'
+    Description: |-
+      Issue summary: Setting an AES-GCM-SIV IV shorter than the expected nonce
+      length via EVP_CipherInit_ex() may trigger a heap out-of-bounds read.
+      Supplying a longer IV is silently truncated instead of rejected.
+
+      Impact summary: An application passing a caller-supplied IV of the wrong
+      length may crash or read beyond its buffer. Because trailing IV bytes are
+      ignored, an attacker who knows one message and tag may forge messages under a
+      different IV.
+
+      CWE: CWE-125: Out-of-bounds Read
+
+      Description: AES-GCM-SIV copies the caller-supplied IV or nonce into its
+      internal state using a copy whose length is taken from the expected nonce size
+      rather than from the length the caller actually provided. When the caller
+      passes a shorter IV, the copy reads past the end of the caller's buffer;
+      AddressSanitizer confirms a heap out-of-bounds read reached through
+      EVP_CipherInit_ex() into ossl_aes_gcm_siv_init(). When the caller passes a
+      longer IV, the implementation silently discards the trailing bytes instead of
+      rejecting the length.
+
+      The truncation breaks the binding between the IV and the computed
+      authentication tag. An attacker who has observed a message and its tag under
+      one IV can produce a message and tag that verify under a different IV whose
+      first bytes match, since the surplus bytes never influence the computation.
+      The message itself is unchanged, so this is a failure of IV commitment rather
+      than a classic existential forgery.
+
+      Only applications that call EVP_CipherInit_ex() (or the equivalent provider
+      cipher initialization) with an IV length other than the standard 12 bytes for
+      AES-GCM-SIV are affected. The severity is limited because the out-of-bounds
+      read is small and attacker-controlled only in length, and the forgery requires
+      an unusual IV length choice by the application.
+
+      FIPS impact: no
+      The FIPS modules are not affected by this issue, as AES-GCM-SIV is not an
+      approved algorithm.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
+        V3Score: 4.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-95692
+    - https://github.com/advisories/GHSA-529p-7xq5-2rq6
+    - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
+    - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
+    - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-95692
+    PublishedDate: '2026-11-10T19:21:39.53Z'
+    LastModifiedDate: '2026-11-16T19:17:54.88Z'
   - VulnerabilityID: CVE-2024-41996
     PkgID: openssl@3.5.9-1.el9_9.x86_64
     PkgName: openssl
@@ -9888,6 +10391,7 @@
     CweIDs:
     - CWE-416
     VendorSeverity:
+      amazon: 2
       azure: 3
       julia: 3
       photon: 3
@@ -10391,6 +10895,7 @@
     CweIDs:
     - CWE-770
     VendorSeverity:
+      amazon: 2
       julia: 2
       redhat: 1
       ubuntu: 2
@@ -10412,6 +10917,289 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
     PublishedDate: '2026-11-24T12:17:25.983Z'
     LastModifiedDate: '2026-11-30T17:18:57.517Z'
+  - VulnerabilityID: CVE-2026-88822
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-88822
+    Fingerprint: sha256:8cb0b82a403d0b2abd616fb83860f4f4cf9f3e7952ba408e0b030cde95d85e78
+    Title: 'openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection'
+    Description: |-
+      Issue summary: QUIC, when performing automated peer detection, may allow
+      uninitialized stack data to leak into the received address which is then used
+      as the destination for outgoing packets.
+
+      Impact summary: Applications using QUIC's automated peer detection mechanism
+      may receive an invalid address, leading to connection loss and disclosure of
+      uninitialized stack data to an attacker observing the outgoing network traffic.
+
+      CWE: CWE-457 (Use of Uninitialized Variable)
+
+      Description: The OpenSSL QUIC stack contains a feature in which, when using an
+      already connected socket, it will auto-detect the peer address during the SSL
+      handshake.  This feature uses the getpeername() function, passing a buffer of
+      sufficient length to hold any supported address family, but passes a buffer
+      length that is only sized such that larger addresses, such as IPv6, cannot be
+      retrieved. The getpeername() function however, still returns the full address
+      length, which is accepted as the valid input buffer length, leading to the
+      address buffer containing uninitialized stack data instead of the actual peer
+      address. The invalid peer address is then used as destination for the outgoing
+      packets which leads to a connectivity breakage and a leakage of the
+      uninitialized stack data to passive network observers.
+
+      FIPS impact: no
+      The FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as
+      the affected protocol is not implemented in the FIPS module.
+    Severity: LOW
+    CweIDs:
+    - CWE-457
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 2
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-88822
+    - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
+    - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
+    - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
+    - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-88822
+    PublishedDate: '2026-11-10T19:21:34.623Z'
+    LastModifiedDate: '2026-11-16T20:19:17.693Z'
+  - VulnerabilityID: CVE-2026-88823
+    PkgID: openssl@3.5.9-1.el9_9.x86_64
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: f2ec3eb73d195929
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-88823
+    Fingerprint: sha256:abd2a8efc9b55a26527bb36d95ba32845ae7cab28279430e9fe5011f7e0c3151
+    Title: 'openssl: OpenSSL: Message authentication bypass via zero-length AAD update'
+    Description: |-
+      Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional
+      Authenticated Data (AAD) update as a reset of all the AAD supplied so far,
+      instead of leaving the AAD unchanged. An application that supplies its AAD in
+      several fragments, one of which is empty, therefore produces or verifies
+      messages whose authentication tag does not cover the AAD supplied before
+      the empty fragment.
+
+      Impact summary: Data an application intended to authenticate alongside a
+      message is silently left unauthenticated. An attacker can forge the AAD of such
+      a message.
+
+      CWE: CWE-325: Missing Cryptographic Step
+
+      Description: An application passing AAD in multiple chunks of which some have
+      zero length will have the previous AAD chunks effectively unauthenticated. Also,
+      on context re-initialisation, the AAD was not reset, which meant that any AAD
+      accumulated from the previous context usage were also included in the AAD of the
+      new message.
+
+      The fix makes a zero-length AAD update a no-op and clears any accumulated AAD
+      whenever the context is re-initialised with a key or a nonce.
+      A re-initialisation that only changes parameters keeps the AAD.
+
+      FIPS impact: no
+      The FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved
+      algorithm and is implemented only in the default provider, outside the
+      OpenSSL FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-325
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 3
+      photon: 3
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-88823
+    - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
+    - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
+    - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
+    - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-88823
+    PublishedDate: '2026-11-10T19:21:34.847Z'
+    LastModifiedDate: '2026-11-16T20:19:17.89Z'
+  - VulnerabilityID: CVE-2026-107494
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107494
+    Fingerprint: sha256:a45c6527dc9f8444006d89121d6159e7e2c5c96ad9c8d5664c239ba65c2876e1
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing'
+    Description: |-
+      Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for
+      retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious
+      QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
+
+      Impact summary: A malicious remote QUIC peer can trigger an out-of-memory
+      condition causing a Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: The earlier fix for CVE-2026-84784 was not complete. It
+      failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC
+      implementation created and inserted a RETIRE_CONNECTION_ID frame for every
+      retransmitted NEW_CONNECTION_ID frame it received and there was no limit
+      on how many RETIRE_CONNECTION_ID frames were queued.
+
+      This issue allows a malicious remote QUIC stack to trigger an unbounded
+      allocation of memory and eventually an out-of-memory (OOM) condition.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside the
+      OpenSSL FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107494
+    - https://github.com/advisories/GHSA-9x26-7724-x23j
+    - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
+    - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
+    - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
+    - https://github.com/openssl/openssl/pull/33544
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107494
+    PublishedDate: '2026-11-18T12:17:01.347Z'
+    LastModifiedDate: '2026-11-24T12:17:15.133Z'
+  - VulnerabilityID: CVE-2026-124709
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124709
+    Fingerprint: sha256:62f18298b38cd191c4b0cd436e079dd7114dc5d474f56b62398fee7b78e4e19f
+    Title: 'openssl: openssl: Denial of Service via memory leak in QUIC stream handling'
+    Description: |-
+      Issue summary: A QUIC server that rejects a stream opened by the peer may
+      retain that stream's state for the lifetime of the connection if the peer
+      resets the stream before the rejection is signalled, even though the peer's
+      stream credit is returned.
+
+      Impact summary: A remote client that completes a QUIC handshake can repeatedly
+      open and reset streams, causing server memory to grow without bound until the
+      process runs out of memory and every connection on it is lost. This is a
+      Denial of Service.
+
+      CWE: CWE-401: Missing Release of Memory after Effective Lifetime
+
+      Description: QUIC servers track each stream the peer opens. When the incoming
+      stream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks
+      the stream deleted and returns the peer's stream credit. A deleted stream is
+      collected only once its receive part is fully drained, which for a rejected
+      stream means the STOP_SENDING has been acknowledged. If the peer sends
+      RESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never
+      sent or acknowledged and the stream is never collected.
+
+      The default configuration reaches this path. Once a connection has a default
+      stream, meaning the application has read from or written to the connection as
+      the tutorial server does, the effective incoming stream policy rejects streams
+      the application does not accept. Applications that set the REJECT policy
+      explicitly are affected too.
+
+      Each retained stream costs about 300 bytes, and the peer's stream credit
+      window paces how quickly they accumulate. A client that keeps the connection
+      open and keeps opening and resetting streams grows server memory without
+      bound. The severity is Low because growth is slow, needs a long-lived
+      connection, and causes no memory corruption or disclosure.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-401
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124709
+    - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
+    - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
+    - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
+    - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124709
+    PublishedDate: '2026-11-17T09:17:27.227Z'
+    LastModifiedDate: '2026-11-17T22:17:22.377Z'
   - VulnerabilityID: CVE-2026-107496
     PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
     PkgName: openssl-libs
@@ -10470,6 +11258,7 @@
     CweIDs:
     - CWE-835
     VendorSeverity:
+      amazon: 2
       azure: 2
       julia: 3
       photon: 3
@@ -10494,6 +11283,163 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-121482
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121482
+    Fingerprint: sha256:6fdc922066457c8d6cb23c98f65da90491b86f3db6a540667afad64c7322f9b5
+    Title: 'openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message'
+    Description: |-
+      Issue summary: Verifying a maliciously crafted CMS or PKCS#7 SignedData
+      message with CRL checking enabled may consume excessive CPU time, growing with
+      the square of the message size.
+
+      Impact summary: An attacker who can submit a CMS or PKCS#7 SignedData message
+      to an application that verifies it with CRL checking enabled can occupy a CPU
+      core for seconds to minutes, causing Denial of Service. Applications that
+      leave CRL checking disabled are not affected.
+
+      CWE: CWE-407: Inefficient Algorithmic Complexity
+
+      Description: With CRL checking enabled, OpenSSL compares each CRL distribution
+      point of a certificate against the issuing distribution point of every
+      candidate CRL. For a nameRelativeToCRLIssuer distribution point, the full name
+      is the CRL issuer name with the relative name appended. Since the change that
+      deferred this computation, crl_crldp_check() rebuilds that full name for each
+      candidate CRL and frees it again.
+
+      CMS_verify() and PKCS7_verify() take both the distribution points and the
+      candidate CRLs from the message, and this scoring runs before any signature is
+      checked. An application is exposed only if it sets X509_V_FLAG_CRL_CHECK on
+      the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL checking is off by
+      default. In TLS the CRLs come from the local store, so a peer controls only
+      the distribution point count.
+
+      The cost grows with the product of the distribution point count, the CRL count
+      and the issuer name length, all chosen by the message author; a few hundred
+      kilobytes can occupy a CPU core for tens of seconds. Verification still fails
+      as it should, with no crash, no incorrect result and no memory growth.
+      Requiring CRL checking is what limits the severity.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    - CWE-400
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121482
+    - https://github.com/advisories/GHSA-frqh-hqg8-j36v
+    - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
+    - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
+    - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
+    - https://github.com/openssl/openssl/pull/33546
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121482
+    PublishedDate: '2026-11-18T12:17:04.423Z'
+    LastModifiedDate: '2026-11-24T12:17:17.953Z'
+  - VulnerabilityID: CVE-2026-35190
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-35190
+    Fingerprint: sha256:921ebd68ca8b620b6a8e78c7fa50f3a6f7f6a257d7d6f6e12cb4b4bffebace79
+    Title: 'openssl: openssl: Denial of Service via out-of-bounds read during TLS key-share processing'
+    Description: |-
+      Issue summary: A server configured with the Suite B certificate flag through
+      SSL_CTX_set_cert_flags() and with TLS 1.3 enabled may read past the end of a
+      fixed group list when it processes a ClientHello whose supported_groups and
+      key_share contain no Suite B group.
+
+      Impact summary: A remote client can send a ClientHello that makes the server
+      read past the end of a static array. The values read are never returned to the
+      client, so no memory is disclosed; on builds with sanitizers or hardened
+      allocators the read may crash the process, causing Denial of Service.
+
+      CWE: CWE-125: Out-of-bounds Read
+
+      Description: When the Suite B certificate flag is set, OpenSSL restricts the
+      accepted groups to P-256 and P-384 by substituting a fixed two-element list
+      for the configured group list. The tuple machinery used for key-share
+      selection was not updated for this substitution: tls1_get_group_tuples() still
+      returns the configured tuples, which by default describe eight groups. The
+      server-side walk in tls_parse_ctos_key_share() then advances through the
+      two-element list using those tuple counts without checking the cumulative
+      offset against the number of groups present.
+
+      Only applications that call SSL_CTX_set_cert_flags() with
+      SSL_CERT_FLAG_SUITEB_128_LOS and leave TLS 1.3 enabled are affected. The
+      openssl s_server -suiteB_128 option sets an X.509 verification parameter
+      instead, so the stock command line server is not vulnerable. Default
+      configurations do not reach this code.
+
+      A client that offers only groups outside the Suite B set, such as X25519,
+      forces every tuple to be walked and the read to run past the array. The bytes
+      read are compared against client group IDs and never sent back, so no memory
+      is disclosed. On builds with address sanitizers or hardened allocators the
+      read can abort the process; in ordinary release builds it reads a few bytes of
+      adjacent constant data.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 2
+      julia: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 5.3
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-35190
+    - https://github.com/advisories/GHSA-r3mj-hq6x-h82q
+    - https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43
+    - https://github.com/openssl/openssl/commit/9a812981b927c5714b7c2e5d138618105cea2152
+    - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-35190
+    PublishedDate: '2026-11-17T09:17:27.56Z'
+    LastModifiedDate: '2026-11-17T22:17:21.473Z'
   - VulnerabilityID: CVE-2026-84786
     PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
     PkgName: openssl-libs
@@ -10543,6 +11489,7 @@
     CweIDs:
     - CWE-476
     VendorSeverity:
+      amazon: 2
       julia: 3
       photon: 3
       redhat: 2
@@ -10642,6 +11589,155 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
     PublishedDate: '2026-11-18T12:17:24.037Z'
     LastModifiedDate: '2026-11-20T12:18:25.127Z'
+  - VulnerabilityID: CVE-2026-95691
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-95691
+    Fingerprint: sha256:450a53e25fb0c07055031b57e9d6f74df796ad18e7ed3adbd798275973ef830d
+    Title: 'openssl: openssl: Denial of Service via overlapping QUIC CRYPTO frame processing'
+    Description: |-
+      Issue summary: A retransmitted QUIC CRYPTO frame can release packet storage
+      while the TLS record layer retains a direct pointer into that storage causing
+      use after free.
+
+      Impact summary: A malicious QUIC server can cause a heap-use-after-free read
+      in the OpenSSL QUIC client. The server can also identify one allocator-adjacent
+      byte through the client's protected Handshake response.
+
+      CWE: CWE-416: Use After Free
+
+      Description: During CRYPTO stream processing, a pointer into the first frame's
+      memory on the stream is lent to the TLS handshake processing. The memory
+      must remain stable until it is processed and released. However the processing
+      of retransmitted CRYPTO frames could release the memory if the retransmitted
+      frame fully overlapped the existing frame. This then causes use-after-free read
+      when the TLS handshake processing continues.
+
+      The use-after-free read can lead to a Denial-of-Service of the client
+      application or a minor leak of information about the heap memory contents
+      that might be overwritten with other data, subsequently allocated by
+      the application, to the peer.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside of
+      the OpenSSL FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      amazon: 2
+      julia: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 8.1
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
+        V3Score: 5.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-95691
+    - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
+    - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
+    - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
+    - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-95691
+    PublishedDate: '2026-11-10T19:21:39.377Z'
+    LastModifiedDate: '2026-11-16T20:19:19.43Z'
+  - VulnerabilityID: CVE-2026-95692
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-95692
+    Fingerprint: sha256:077d6ff4a4364ec50ecfb1d700dba31f077215e6d9b2a62b4a9c108434698f33
+    Title: 'openssl: OpenSSL: Denial of Service via out-of-bounds read in AES-GCM-SIV'
+    Description: |-
+      Issue summary: Setting an AES-GCM-SIV IV shorter than the expected nonce
+      length via EVP_CipherInit_ex() may trigger a heap out-of-bounds read.
+      Supplying a longer IV is silently truncated instead of rejected.
+
+      Impact summary: An application passing a caller-supplied IV of the wrong
+      length may crash or read beyond its buffer. Because trailing IV bytes are
+      ignored, an attacker who knows one message and tag may forge messages under a
+      different IV.
+
+      CWE: CWE-125: Out-of-bounds Read
+
+      Description: AES-GCM-SIV copies the caller-supplied IV or nonce into its
+      internal state using a copy whose length is taken from the expected nonce size
+      rather than from the length the caller actually provided. When the caller
+      passes a shorter IV, the copy reads past the end of the caller's buffer;
+      AddressSanitizer confirms a heap out-of-bounds read reached through
+      EVP_CipherInit_ex() into ossl_aes_gcm_siv_init(). When the caller passes a
+      longer IV, the implementation silently discards the trailing bytes instead of
+      rejecting the length.
+
+      The truncation breaks the binding between the IV and the computed
+      authentication tag. An attacker who has observed a message and its tag under
+      one IV can produce a message and tag that verify under a different IV whose
+      first bytes match, since the surplus bytes never influence the computation.
+      The message itself is unchanged, so this is a failure of IV commitment rather
+      than a classic existential forgery.
+
+      Only applications that call EVP_CipherInit_ex() (or the equivalent provider
+      cipher initialization) with an IV length other than the standard 12 bytes for
+      AES-GCM-SIV are affected. The severity is limited because the out-of-bounds
+      read is small and attacker-controlled only in length, and the forgery requires
+      an unusual IV length choice by the application.
+
+      FIPS impact: no
+      The FIPS modules are not affected by this issue, as AES-GCM-SIV is not an
+      approved algorithm.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
+        V3Score: 4.8
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-95692
+    - https://github.com/advisories/GHSA-529p-7xq5-2rq6
+    - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
+    - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
+    - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-95692
+    PublishedDate: '2026-11-10T19:21:39.53Z'
+    LastModifiedDate: '2026-11-16T19:17:54.88Z'
   - VulnerabilityID: CVE-2024-41996
     PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
     PkgName: openssl-libs
@@ -10826,6 +11922,7 @@
     CweIDs:
     - CWE-416
     VendorSeverity:
+      amazon: 2
       azure: 3
       julia: 3
       photon: 3
@@ -11329,6 +12426,7 @@
     CweIDs:
     - CWE-770
     VendorSeverity:
+      amazon: 2
       julia: 2
       redhat: 1
       ubuntu: 2
@@ -11350,6 +12448,146 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
     PublishedDate: '2026-11-24T12:17:25.983Z'
     LastModifiedDate: '2026-11-30T17:18:57.517Z'
+  - VulnerabilityID: CVE-2026-88822
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-88822
+    Fingerprint: sha256:34f3302e620a5b70b3ff54a3de4c2c16c8667bb4d944e1b76cee2852617054f0
+    Title: 'openssl: openssl: Information disclosure via uninitialized memory in QUIC peer detection'
+    Description: |-
+      Issue summary: QUIC, when performing automated peer detection, may allow
+      uninitialized stack data to leak into the received address which is then used
+      as the destination for outgoing packets.
+
+      Impact summary: Applications using QUIC's automated peer detection mechanism
+      may receive an invalid address, leading to connection loss and disclosure of
+      uninitialized stack data to an attacker observing the outgoing network traffic.
+
+      CWE: CWE-457 (Use of Uninitialized Variable)
+
+      Description: The OpenSSL QUIC stack contains a feature in which, when using an
+      already connected socket, it will auto-detect the peer address during the SSL
+      handshake.  This feature uses the getpeername() function, passing a buffer of
+      sufficient length to hold any supported address family, but passes a buffer
+      length that is only sized such that larger addresses, such as IPv6, cannot be
+      retrieved. The getpeername() function however, still returns the full address
+      length, which is accepted as the valid input buffer length, leading to the
+      address buffer containing uninitialized stack data instead of the actual peer
+      address. The invalid peer address is then used as destination for the outgoing
+      packets which leads to a connectivity breakage and a leakage of the
+      uninitialized stack data to passive network observers.
+
+      FIPS impact: no
+      The FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as
+      the affected protocol is not implemented in the FIPS module.
+    Severity: LOW
+    CweIDs:
+    - CWE-457
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 2
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-88822
+    - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
+    - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
+    - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
+    - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-88822
+    PublishedDate: '2026-11-10T19:21:34.623Z'
+    LastModifiedDate: '2026-11-16T20:19:17.693Z'
+  - VulnerabilityID: CVE-2026-88823
+    PkgID: openssl-libs@3.5.9-1.el9_9.x86_64
+    PkgName: openssl-libs
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/openssl-libs@3.5.9-1.el9_9?arch=x86_64&distro=redhat-9.9&epoch=1
+      UID: a998fa0204c18440
+    InstalledVersion: 1:3.5.9-1.el9_9
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-88823
+    Fingerprint: sha256:e30bcb5651fb8b100d0b13185a67d779b9a779f9239a4f892c546588bf3af09b
+    Title: 'openssl: OpenSSL: Message authentication bypass via zero-length AAD update'
+    Description: |-
+      Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional
+      Authenticated Data (AAD) update as a reset of all the AAD supplied so far,
+      instead of leaving the AAD unchanged. An application that supplies its AAD in
+      several fragments, one of which is empty, therefore produces or verifies
+      messages whose authentication tag does not cover the AAD supplied before
+      the empty fragment.
+
+      Impact summary: Data an application intended to authenticate alongside a
+      message is silently left unauthenticated. An attacker can forge the AAD of such
+      a message.
+
+      CWE: CWE-325: Missing Cryptographic Step
+
+      Description: An application passing AAD in multiple chunks of which some have
+      zero length will have the previous AAD chunks effectively unauthenticated. Also,
+      on context re-initialisation, the AAD was not reset, which meant that any AAD
+      accumulated from the previous context usage were also included in the AAD of the
+      new message.
+
+      The fix makes a zero-length AAD update a no-op and clears any accumulated AAD
+      whenever the context is re-initialised with a key or a nonce.
+      A re-initialisation that only changes parameters keeps the AAD.
+
+      FIPS impact: no
+      The FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved
+      algorithm and is implemented only in the default provider, outside the
+      OpenSSL FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-325
+    VendorSeverity:
+      amazon: 2
+      azure: 2
+      julia: 3
+      photon: 3
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-88823
+    - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
+    - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
+    - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
+    - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
+    - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-88823
+    PublishedDate: '2026-11-10T19:21:34.847Z'
+    LastModifiedDate: '2026-11-16T20:19:17.89Z'
   - VulnerabilityID: CVE-2026-12610
     PkgID: pam@1.5.1-29.el9.x86_64
     PkgName: pam
@@ -11810,7 +13048,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -12013,7 +13251,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -12107,7 +13345,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -12206,7 +13444,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -12947,7 +14185,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       julia: 2
       nvd: 3
@@ -13051,7 +14289,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       julia: 2
@@ -13349,7 +14587,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       julia: 1
       nvd: 2
@@ -13888,7 +15126,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -14000,7 +15238,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -14203,7 +15441,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -14297,7 +15535,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -14396,7 +15634,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -15137,7 +16375,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       julia: 2
       nvd: 3
@@ -15241,7 +16479,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       julia: 2
@@ -15539,7 +16777,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       julia: 1
       nvd: 2
@@ -16078,7 +17316,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -16190,7 +17428,7 @@
     CweIDs:
     - CWE-93
     VendorSeverity:
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       photon: 2
@@ -16393,7 +17631,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 3
       photon: 2
@@ -16487,7 +17725,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -16586,7 +17824,7 @@
     - CWE-93
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 2
       cbl-mariner: 2
@@ -17327,7 +18565,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       julia: 2
       nvd: 3
@@ -17431,7 +18669,7 @@
     - CWE-674
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 2
       bitnami: 3
       julia: 2
@@ -17729,7 +18967,7 @@
     - CWE-116
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       bitnami: 2
       julia: 1
       nvd: 2
@@ -18268,7 +19506,7 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       photon: 3
       redhat: 1
     CVSS:
@@ -18288,6 +19526,48 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-3479
     PublishedDate: '2026-03-18T19:16:06.81Z'
     LastModifiedDate: '2026-06-17T10:43:39.067Z'
+  - VulnerabilityID: CVE-2026-144304
+    PkgID: python3-pip-wheel@21.3.1-2.el9_8.noarch
+    PkgName: python3-pip-wheel
+    PkgIdentifier:
+      PURL: pkg:rpm/redhat/python3-pip-wheel@21.3.1-2.el9_8?arch=noarch&distro=redhat-9.9
+      UID: 3284e4353268e24
+    InstalledVersion: 21.3.1-2.el9_8
+    Status: affected
+    Layer:
+      Digest: sha256:a1c410e6aa9e054e02aeb70e9915cb34dc79fa07ef938ca85b3d3bbe9b3e1887
+      DiffID: sha256:40906610eed91537429c49461f24d4784c8680996ccc5c963c0668efcd25c71e
+    SeveritySource: redhat
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-144304
+    Fingerprint: sha256:bcd016118aeedaa52bed1e0d4890ecc04a3e13358648ceda2ca56976c1adc773
+    Title: 'certifi: Certifi: Removal of emSign root cerificate'
+    Description: Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18.
+    Severity: HIGH
+    CweIDs:
+    - CWE-295
+    VendorSeverity:
+      ghsa: 4
+      redhat: 3
+    CVSS:
+      ghsa:
+        V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+        V40Score: 9.1
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+        V3Score: 7.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-144304
+    - https://discuss.python.org/t/information-for-python-users-regarding-emudhra-emsign-ca-certificate-security-incident/109576
+    - https://emudhra.we-have-a-problem.com
+    - https://github.com/certifi/python-certifi
+    - https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8
+    - https://github.com/certifi/python-certifi/pull/437
+    - https://github.com/certifi/python-certifi/releases/tag/2026.10.18
+    - https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-144304
+    - https://www.cve.org/CVERecord?id=CVE-2026-144304
+    PublishedDate: '2026-12-03T18:17:27.08Z'
+    LastModifiedDate: '2026-12-03T18:17:27.08Z'
   - VulnerabilityID: CVE-2026-57585
     PkgID: python3-pip-wheel@21.3.1-2.el9_8.noarch
     PkgName: python3-pip-wheel
