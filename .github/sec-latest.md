@@ -945,7 +945,7 @@
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
 │                       ├ [11] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
@@ -2058,7 +2058,7 @@
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
 │                       ├ [23] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
@@ -3171,7 +3171,7 @@
 │                       │      │                  ├ [6]: https://openssl-library.org/news/secadv/20261201.txt 
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
-│                       │      ╰ LastModifiedDate: 2026-12-02T19:30:17.79Z 
+│                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
 │                       ├ [35] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
