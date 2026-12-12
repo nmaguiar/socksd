@@ -153,12 +153,13 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -231,10 +232,12 @@
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [3]  ╭ VulnerabilityID : CVE-2026-124709 
@@ -310,12 +313,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -387,10 +391,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [4]  ╭ VulnerabilityID : CVE-2026-107496 
@@ -470,14 +476,15 @@
 │                       │      │                   reached. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -549,10 +556,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
 │                       ├ [5]  ╭ VulnerabilityID : CVE-2026-121482 
@@ -626,12 +635,13 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -704,10 +714,12 @@
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
 │                       ├ [6]  ╭ VulnerabilityID : CVE-2026-84786 
@@ -768,12 +780,13 @@
 │                       │      │                   The DANE API is outside the FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -846,10 +859,12 @@
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
 │                       ├ [7]  ╭ VulnerabilityID : CVE-2026-95691 
@@ -909,12 +924,13 @@
 │                       │      │                   the OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 8.1 
@@ -986,10 +1002,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
 │                       ├ [8]  ╭ VulnerabilityID : CVE-2026-95692 
@@ -1069,13 +1087,14 @@
 │                       │      │                   approved algorithm. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -1147,10 +1166,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
 │                       ├ [9]  ╭ VulnerabilityID : CVE-2026-107493 
@@ -1242,14 +1263,15 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.7 
@@ -1321,10 +1343,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
 │                       ├ [10] ╭ VulnerabilityID : CVE-2026-120666 
@@ -1485,12 +1509,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -1562,9 +1587,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                       ├ [12] ╭ VulnerabilityID : CVE-2026-88822 
@@ -1629,13 +1656,14 @@
 │                       │      │                   module. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-457 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -1707,9 +1735,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
 │                       ├ [13] ╭ VulnerabilityID : CVE-2026-88823 
@@ -1774,13 +1804,14 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -1852,10 +1883,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [14] ╭ VulnerabilityID : CVE-2026-107494 
@@ -1910,12 +1943,13 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -1988,10 +2022,12 @@
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [15] ╭ VulnerabilityID : CVE-2026-124709 
@@ -2067,12 +2103,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -2144,10 +2181,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [16] ╭ VulnerabilityID : CVE-2026-107496 
@@ -2227,14 +2266,15 @@
 │                       │      │                   reached. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -2306,10 +2346,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
 │                       ├ [17] ╭ VulnerabilityID : CVE-2026-121482 
@@ -2383,12 +2425,13 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -2461,10 +2504,12 @@
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
 │                       ├ [18] ╭ VulnerabilityID : CVE-2026-84786 
@@ -2525,12 +2570,13 @@
 │                       │      │                   The DANE API is outside the FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -2603,10 +2649,12 @@
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
 │                       ├ [19] ╭ VulnerabilityID : CVE-2026-95691 
@@ -2666,12 +2714,13 @@
 │                       │      │                   the OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 8.1 
@@ -2743,10 +2792,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
 │                       ├ [20] ╭ VulnerabilityID : CVE-2026-95692 
@@ -2826,13 +2877,14 @@
 │                       │      │                   approved algorithm. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -2904,10 +2956,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
 │                       ├ [21] ╭ VulnerabilityID : CVE-2026-107493 
@@ -2999,14 +3053,15 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.7 
@@ -3078,10 +3133,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
 │                       ├ [22] ╭ VulnerabilityID : CVE-2026-120666 
@@ -3242,12 +3299,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -3319,9 +3377,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                       ├ [24] ╭ VulnerabilityID : CVE-2026-88822 
@@ -3386,13 +3446,14 @@
 │                       │      │                   module. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-457 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -3464,9 +3525,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
 │                       ├ [25] ╭ VulnerabilityID : CVE-2026-88823 
@@ -3531,13 +3594,14 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -3609,10 +3673,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [26] ╭ VulnerabilityID : CVE-2026-107494 
@@ -3667,12 +3733,13 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -3745,10 +3812,12 @@
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
 │                       ├ [27] ╭ VulnerabilityID : CVE-2026-124709 
@@ -3824,12 +3893,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-401 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 3 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 3 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -3901,10 +3971,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
 │                       ├ [28] ╭ VulnerabilityID : CVE-2026-107496 
@@ -3984,14 +4056,15 @@
 │                       │      │                   reached. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-835 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -4063,10 +4136,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
 │                       ├ [29] ╭ VulnerabilityID : CVE-2026-121482 
@@ -4140,12 +4215,13 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ╭ [0]: CWE-407 
 │                       │      │                  ╰ [1]: CWE-400 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -4218,10 +4294,12 @@
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
 │                       ├ [30] ╭ VulnerabilityID : CVE-2026-84786 
@@ -4282,12 +4360,13 @@
 │                       │      │                   The DANE API is outside the FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-476 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -4360,10 +4439,12 @@
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
 │                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [50]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
-│                       │      │                  ├ [51]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ├ [52]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
+│                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
+│                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
+│                       │      │                  ├ [53]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ├ [54]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
 │                       ├ [31] ╭ VulnerabilityID : CVE-2026-95691 
@@ -4423,12 +4504,13 @@
 │                       │      │                   the OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 8.1 
@@ -4500,10 +4582,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
 │                       ├ [32] ╭ VulnerabilityID : CVE-2026-95692 
@@ -4583,13 +4667,14 @@
 │                       │      │                   approved algorithm. 
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-125 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 2 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 2 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -4661,10 +4746,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
 │                       ├ [33] ╭ VulnerabilityID : CVE-2026-107493 
@@ -4756,14 +4843,15 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 3 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ photon: 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 3 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ photon     : 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 7.7 
@@ -4835,10 +4923,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261117.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261117.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
 │                       ├ [34] ╭ VulnerabilityID : CVE-2026-120666 
@@ -4999,12 +5089,13 @@
 │                       │      │                   The affected code is outside the FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-770 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                  │        │           /A:H 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -5076,9 +5167,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261124.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261124.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
 │                       ├ [36] ╭ VulnerabilityID : CVE-2026-88822 
@@ -5143,13 +5236,14 @@
 │                       │      │                   module. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-457 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 2 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 2 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 6.5 
@@ -5221,9 +5315,11 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ╰ [51]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ╰ [53]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
 │                       ├ [37] ╭ VulnerabilityID : CVE-2026-88823 
@@ -5288,13 +5384,14 @@
 │                       │      │                   OpenSSL FIPS module boundary. 
 │                       │      ├ Severity        : LOW 
 │                       │      ├ CweIDs           ─ [0]: CWE-325 
-│                       │      ├ VendorSeverity   ╭ alma  : 3 
-│                       │      │                  ├ amazon: 2 
-│                       │      │                  ├ azure : 2 
-│                       │      │                  ├ julia : 3 
-│                       │      │                  ├ redhat: 1 
-│                       │      │                  ├ rocky : 3 
-│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ VendorSeverity   ╭ alma       : 3 
+│                       │      │                  ├ amazon     : 2 
+│                       │      │                  ├ azure      : 2 
+│                       │      │                  ├ julia      : 3 
+│                       │      │                  ├ oracle-oval: 3 
+│                       │      │                  ├ redhat     : 1 
+│                       │      │                  ├ rocky      : 3 
+│                       │      │                  ╰ ubuntu     : 2 
 │                       │      ├ CVSS             ╭ julia  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H
 │                       │      │                  │        │           /A:N 
 │                       │      │                  │        ╰ V3Score : 7.5 
@@ -5366,10 +5463,12 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
 │                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
-│                       │      │                  ├ [49]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
-│                       │      │                  ├ [50]: https://openssl-library.org/news/secadv/20261110.txt 
-│                       │      │                  ├ [51]: https://ubuntu.com/security/notices/USN-9466-1 
-│                       │      │                  ╰ [52]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
+│                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
+│                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
+│                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
+│                       │      │                  ├ [52]: https://openssl-library.org/news/secadv/20261110.txt 
+│                       │      │                  ├ [53]: https://ubuntu.com/security/notices/USN-9466-1 
+│                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
 │                       ├ [38] ╭ VulnerabilityID : CVE-2026-140044 
