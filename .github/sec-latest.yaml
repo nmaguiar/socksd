@@ -129,6 +129,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -190,6 +191,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -256,6 +259,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -317,6 +321,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -389,6 +395,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -450,6 +457,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -517,6 +526,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -578,6 +588,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -640,6 +652,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -701,6 +714,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -759,6 +774,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -819,6 +835,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -889,6 +907,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -949,6 +968,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1029,6 +1050,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -1090,6 +1112,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1229,6 +1253,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -1289,6 +1314,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -1347,6 +1374,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -1407,6 +1435,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -1467,6 +1497,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -1527,6 +1558,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1581,6 +1614,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -1642,6 +1676,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1708,6 +1744,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -1769,6 +1806,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1841,6 +1880,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -1902,6 +1942,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -1969,6 +2011,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -2030,6 +2073,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -2092,6 +2137,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -2153,6 +2199,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -2211,6 +2259,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -2271,6 +2320,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -2341,6 +2392,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -2401,6 +2453,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -2481,6 +2535,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -2542,6 +2597,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -2681,6 +2738,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -2741,6 +2799,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -2799,6 +2859,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -2859,6 +2920,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -2919,6 +2982,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -2979,6 +3043,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3033,6 +3099,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -3094,6 +3161,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3160,6 +3229,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -3221,6 +3291,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3293,6 +3365,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -3354,6 +3427,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3421,6 +3496,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -3482,6 +3558,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3544,6 +3622,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -3605,6 +3684,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3663,6 +3744,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -3723,6 +3805,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3793,6 +3877,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -3853,6 +3938,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -3933,6 +4020,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -3994,6 +4082,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -4133,6 +4223,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -4193,6 +4284,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -4251,6 +4344,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -4311,6 +4405,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -4371,6 +4467,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -4431,6 +4528,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289828
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
