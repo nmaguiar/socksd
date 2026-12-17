@@ -3,7 +3,87 @@
 │     ├ Class          : os-pkgs 
 │     ├ Type           : alpine 
 │     ├ Packages        
-│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-111480 
+│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-38753 
+│                       │      ├ PkgID           : busybox@1.38.0-r9 
+│                       │      ├ PkgName         : busybox 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3
+│                       │      │                  │       .25.0 
+│                       │      │                  ╰ UID : 4192c7a8c91e27a8 
+│                       │      ├ InstalledVersion: 1.38.0-r9 
+│                       │      ├ FixedVersion    : 1.38.0-r10 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:d9a83a4357219100e284f37ebf0cdd6171274c9813bf
+│                       │      │                  │         7095a774a1868d787252 
+│                       │      │                  ╰ DiffID: sha256:d032a6f62815fdea453ffc71c661acd7ea9ba7b2834f
+│                       │      │                            ec528f8ffa4092e37007 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:82aee39c81511708481d8ff9c0dd58eb26bc7b4485685767dbe0a
+│                       │      │                   64ad0e83c4d 
+│                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
+│                       │      │                   in awk_sub() function 
+│                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
+│                       │      │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                       │      │                   Service (DoS) via supplying a crafted AWK script. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs           ─ [0]: CWE-416 
+│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      │                  ╰ redhat: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: http://busybox.com 
+│                       │      │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-38753 
+│                       │      │                  ├ [2]: https://busybox.net 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                       │      │                  │      092352.html 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38753 
+│                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
+│                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
+│                       │      ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
+│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-38753 
+│                       │      ├ PkgID           : busybox-binsh@1.38.0-r9 
+│                       │      ├ PkgName         : busybox-binsh 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&di
+│                       │      │                  │       stro=3.25.0 
+│                       │      │                  ╰ UID : 48629a8347323c3e 
+│                       │      ├ InstalledVersion: 1.38.0-r9 
+│                       │      ├ FixedVersion    : 1.38.0-r10 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:d9a83a4357219100e284f37ebf0cdd6171274c9813bf
+│                       │      │                  │         7095a774a1868d787252 
+│                       │      │                  ╰ DiffID: sha256:d032a6f62815fdea453ffc71c661acd7ea9ba7b2834f
+│                       │      │                            ec528f8ffa4092e37007 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:56e30eb71b031a7b2861bf3f21985245c4c5ce39b180b9df690f0
+│                       │      │                   7347ecb7ce4 
+│                       │      ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
+│                       │      │                   in awk_sub() function 
+│                       │      ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
+│                       │      │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                       │      │                   Service (DoS) via supplying a crafted AWK script. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs           ─ [0]: CWE-416 
+│                       │      ├ VendorSeverity   ╭ azure : 2 
+│                       │      │                  ╰ redhat: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: http://busybox.com 
+│                       │      │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-38753 
+│                       │      │                  ├ [2]: https://busybox.net 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                       │      │                  │      092352.html 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38753 
+│                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
+│                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
+│                       │      ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
+│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-111480 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -39,7 +119,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
-│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-111484 
+│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -77,7 +157,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
-│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-111878 
+│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -112,7 +192,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
-│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-111952 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -150,7 +230,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
-│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-111954 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -187,7 +267,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-125700 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -224,7 +304,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-111481 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -262,7 +342,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-111950 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -299,7 +379,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-111951 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-111951 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -334,7 +414,7 @@
 │                       │                         ├ [2]: https://github.com/curl/curl-www/pull/660 
 │                       │                         ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
 │                       │                         ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-124333 
+│                       ├ [11] ╭ VulnerabilityID : CVE-2026-124333 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -372,7 +452,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-124333.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124333 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124333 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-124334 
+│                       ├ [12] ╭ VulnerabilityID : CVE-2026-124334 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -408,7 +488,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
-│                       ├ [11] ╭ VulnerabilityID : CVE-2026-125701 
+│                       ├ [13] ╭ VulnerabilityID : CVE-2026-125701 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0 
@@ -443,7 +523,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
-│                       ├ [12] ╭ VulnerabilityID : CVE-2026-111480 
+│                       ├ [14] ╭ VulnerabilityID : CVE-2026-111480 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -480,7 +560,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
-│                       ├ [13] ╭ VulnerabilityID : CVE-2026-111484 
+│                       ├ [15] ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -519,7 +599,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
-│                       ├ [14] ╭ VulnerabilityID : CVE-2026-111878 
+│                       ├ [16] ╭ VulnerabilityID : CVE-2026-111878 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -555,7 +635,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
-│                       ├ [15] ╭ VulnerabilityID : CVE-2026-111952 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-111952 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -594,7 +674,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
-│                       ├ [16] ╭ VulnerabilityID : CVE-2026-111954 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-111954 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -632,7 +712,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
-│                       ├ [17] ╭ VulnerabilityID : CVE-2026-125700 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-125700 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -670,7 +750,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
-│                       ├ [18] ╭ VulnerabilityID : CVE-2026-111481 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-111481 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -709,7 +789,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
-│                       ├ [19] ╭ VulnerabilityID : CVE-2026-111950 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-111950 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -747,7 +827,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
-│                       ├ [20] ╭ VulnerabilityID : CVE-2026-111951 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-111951 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -783,7 +863,7 @@
 │                       │                         ├ [2]: https://github.com/curl/curl-www/pull/660 
 │                       │                         ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
 │                       │                         ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
-│                       ├ [21] ╭ VulnerabilityID : CVE-2026-124333 
+│                       ├ [23] ╭ VulnerabilityID : CVE-2026-124333 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -822,7 +902,7 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-124333.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124333 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124333 
-│                       ├ [22] ╭ VulnerabilityID : CVE-2026-124334 
+│                       ├ [24] ╭ VulnerabilityID : CVE-2026-124334 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
@@ -859,42 +939,82 @@
 │                       │                         ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
 │                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
 │                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
-│                       ╰ [23] ╭ VulnerabilityID : CVE-2026-125701 
-│                              ├ PkgID           : libcurl@8.23.0-r0 
-│                              ├ PkgName         : libcurl 
-│                              ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
-│                              │                  │       .25.0 
-│                              │                  ╰ UID : f47dd287e80a9d1f 
-│                              ├ InstalledVersion: 8.23.0-r0 
-│                              ├ FixedVersion    : 8.24.0-r0 
+│                       ├ [25] ╭ VulnerabilityID : CVE-2026-125701 
+│                       │      ├ PkgID           : libcurl@8.23.0-r0 
+│                       │      ├ PkgName         : libcurl 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3
+│                       │      │                  │       .25.0 
+│                       │      │                  ╰ UID : f47dd287e80a9d1f 
+│                       │      ├ InstalledVersion: 8.23.0-r0 
+│                       │      ├ FixedVersion    : 8.24.0-r0 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:d9a83a4357219100e284f37ebf0cdd6171274c9813bf
+│                       │      │                  │         7095a774a1868d787252 
+│                       │      │                  ╰ DiffID: sha256:d032a6f62815fdea453ffc71c661acd7ea9ba7b2834f
+│                       │      │                            ec528f8ffa4092e37007 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125701 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:95fa885329e0571881ef054e5aa84105c780bfdb6e7125c2d9b00
+│                       │      │                   33b5988d0fe 
+│                       │      ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
+│                       │      ├ Description     : A flaw was found in curl. A malicious remote server can
+│                       │      │                   improperly receive the user name and password configured for
+│                       │      │                    a user's proxy server. This issue occurs when curl connects
+│                       │      │                    to an HTTPS destination using the HTTP/3 protocol through
+│                       │      │                   an HTTP/2 proxy. Consequently, an attacker controlling the
+│                       │      │                   destination server can obtain proxy authentication
+│                       │      │                   credentials, resulting in information disclosure. 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ VendorSeverity   ─ redhat: 1 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.9 
+│                       │      ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
+│                       │                         ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
+│                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
+│                       │                         ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                       ╰ [26] ╭ VulnerabilityID : CVE-2026-38753 
+│                              ├ PkgID           : ssl_client@1.38.0-r9 
+│                              ├ PkgName         : ssl_client 
+│                              ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distr
+│                              │                  │       o=3.25.0 
+│                              │                  ╰ UID : ec82c431ba667847 
+│                              ├ InstalledVersion: 1.38.0-r9 
+│                              ├ FixedVersion    : 1.38.0-r10 
 │                              ├ Status          : fixed 
 │                              ├ Layer            ╭ Digest: sha256:d9a83a4357219100e284f37ebf0cdd6171274c9813bf
 │                              │                  │         7095a774a1868d787252 
 │                              │                  ╰ DiffID: sha256:d032a6f62815fdea453ffc71c661acd7ea9ba7b2834f
 │                              │                            ec528f8ffa4092e37007 
-│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125701 
+│                              ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38753 
 │                              ├ DataSource       ╭ ID  : alpine 
 │                              │                  ├ Name: Alpine Secdb 
 │                              │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                              ├ Fingerprint     : sha256:95fa885329e0571881ef054e5aa84105c780bfdb6e7125c2d9b00
-│                              │                   33b5988d0fe 
-│                              ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
-│                              ├ Description     : A flaw was found in curl. A malicious remote server can
-│                              │                   improperly receive the user name and password configured for
-│                              │                    a user's proxy server. This issue occurs when curl connects
-│                              │                    to an HTTPS destination using the HTTP/3 protocol through
-│                              │                   an HTTP/2 proxy. Consequently, an attacker controlling the
-│                              │                   destination server can obtain proxy authentication
-│                              │                   credentials, resulting in information disclosure. 
-│                              ├ Severity        : LOW 
-│                              ├ VendorSeverity   ─ redhat: 1 
-│                              ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+│                              ├ Fingerprint     : sha256:c9573414a8255cfa7f5b85c4654934583ea7225f3e419970a2abf
+│                              │                   4dbc3ed2341 
+│                              ├ Title           : busybox: Busybox: Denial of Service via crafted AWK script
+│                              │                   in awk_sub() function 
+│                              ├ Description     : A use-after-free in the awk_sub() function (editors/awk.c)
+│                              │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                              │                   Service (DoS) via supplying a crafted AWK script. 
+│                              ├ Severity        : MEDIUM 
+│                              ├ CweIDs           ─ [0]: CWE-416 
+│                              ├ VendorSeverity   ╭ azure : 2 
+│                              │                  ╰ redhat: 2 
+│                              ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                              │                           │           /A:H 
-│                              │                           ╰ V3Score : 5.9 
-│                              ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
-│                                                 ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
-│                                                 ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
-│                                                 ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                              │                           ╰ V3Score : 7.5 
+│                              ├ References       ╭ [0]: http://busybox.com 
+│                              │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-38753 
+│                              │                  ├ [2]: https://busybox.net 
+│                              │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                              │                  │      092352.html 
+│                              │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38753 
+│                              │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
+│                              ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
+│                              ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
 ╰ [1] ╭ Target  : Java 
       ├ Class   : lang-pkgs 
       ├ Type    : jar 
