@@ -280,9 +280,7 @@
 │                       │      │                  ╰ DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e
 │                       │      │                            9c151eb4f04a104fd6c9 
 │                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-125700 
-│                       │      ├ DataSource       ╭ ID  : alpine 
-│                       │      │                  ├ Name: Alpine Secdb 
-│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+
 │                       │      ├ Fingerprint     : sha256:1b17b544fddc616aad41f4e6ef81316d8b856bbd9189db97579d9
 │                       │      │                   90bddb2dad4 
 │                       │      ├ Title           : curl: borrowed header list duphandle UAF 
