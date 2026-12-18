@@ -3,7 +3,50 @@
 │     ├ Class          : os-pkgs 
 │     ├ Type           : alpine 
 │     ├ Packages        
-│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-140044 
+│     ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-124747 
+│                       │      ├ PkgID           : busybox@1.37.0-r31 
+│                       │      ├ PkgName         : busybox 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
+│                       │      │                  │       3.24.4 
+│                       │      │                  ╰ UID : 63ae16521d12b65a 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:3b255dabaeb78dd03f038b319917a469c52a34f7edf75e83e9963
+│                       │      │                   16402c457d4 
+│                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
+│                       │      │                   resume offset exceeds the reported file size 
+│                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
+│                       │      │                   File Transfer Protocol (FTP), the wget utility fails to
+│                       │      │                   verify that the resume offset does not exceed the file size
+│                       │      │                   reported by the server, resulting in an integer calculation
+│                       │      │                   error. A malicious FTP server or an on-path network attacker
+│                       │      │                    can exploit this issue by returning crafted file size
+│                       │      │                   metadata, triggering a heap-based buffer overflow with
+│                       │      │                   attacker-controlled data. Successful exploitation may allow
+│                       │      │                   an attacker to execute arbitrary code or crash the
+│                       │      │                   application, resulting in a denial of service (DoS). 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-787 
+│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124747 
+│                       │      │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2569520 
+│                       │      │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124747 
+│                       │      │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124747 
+│                       │      ├ PublishedDate   : 2026-11-10T13:18:22.343Z 
+│                       │      ╰ LastModifiedDate: 2026-11-14T03:17:23.86Z 
+│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-140044 
 │                       │      ├ PkgID           : busybox@1.37.0-r31 
 │                       │      ├ PkgName         : busybox 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
@@ -52,7 +95,7 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-140044 
 │                       │      ├ PublishedDate   : 2026-12-01T18:17:26.577Z 
 │                       │      ╰ LastModifiedDate: 2026-12-01T22:17:59.123Z 
-│                       ├ [1]  ╭ VulnerabilityID : CVE-2026-38754 
+│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-38754 
 │                       │      ├ PkgID           : busybox@1.37.0-r31 
 │                       │      ├ PkgName         : busybox 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
@@ -94,7 +137,7 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38754 
 │                       │      ├ PublishedDate   : 2026-07-15T22:16:47.233Z 
 │                       │      ╰ LastModifiedDate: 2026-07-22T15:16:54.52Z 
-│                       ├ [2]  ╭ VulnerabilityID : CVE-2026-38753 
+│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-38753 
 │                       │      ├ PkgID           : busybox@1.37.0-r31 
 │                       │      ├ PkgName         : busybox 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
@@ -134,7 +177,143 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
 │                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
 │                       │      ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
-│                       ├ [3]  ╭ VulnerabilityID : CVE-2026-140044 
+│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-38755 
+│                       │      ├ PkgID           : busybox@1.37.0-r31 
+│                       │      ├ PkgName         : busybox 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
+│                       │      │                  │       3.24.4 
+│                       │      │                  ╰ UID : 63ae16521d12b65a 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:56b8e5e28afb8cea3c3477a68858f23ed9aa507ffea5c6dff069b
+│                       │      │                   d45cc243d4b 
+│                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
+│                       │      │                   evalcommand() function 
+│                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
+│                       │      │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                       │      │                   Service (DoS) via supplying a crafted input. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs           ╭ [0]: CWE-674 
+│                       │      │                  ╰ [1]: CWE-122 
+│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      │                  ╰ redhat: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-38755 
+│                       │      │                  ├ [1]: https://busybox.com 
+│                       │      │                  ├ [2]: https://busybox.net 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                       │      │                  │      092354.html 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38755 
+│                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38755 
+│                       │      ├ PublishedDate   : 2026-07-15T22:16:47.34Z 
+│                       │      ╰ LastModifiedDate: 2026-07-20T16:16:59.113Z 
+│                       ├ [5]  ╭ VulnerabilityID : CVE-2025-60876 
+│                       │      ├ PkgID           : busybox@1.37.0-r31 
+│                       │      ├ PkgName         : busybox 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox@1.37.0-r31?arch=x86_64&distro=
+│                       │      │                  │       3.24.4 
+│                       │      │                  ╰ UID : 63ae16521d12b65a 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:84cdc38fd85edc4a73d3dfd517eaf7b0a28194a1b754d076bbc4c
+│                       │      │                   294baf93df8 
+│                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
+│                       │      │                   injection 
+│                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
+│                       │      │                    other C0 control bytes in the HTTP request-target
+│                       │      │                   (path/query), allowing the request line to be split and
+│                       │      │                   attacker-controlled headers to be injected. To preserve the
+│                       │      │                   HTTP/1.1 request-line shape METHOD SP request-target SP
+│                       │      │                   HTTP/1.1, a raw space (0x20) in the request-target must also
+│                       │      │                    be rejected (clients should use %20). 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-284 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 5.4 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2025-60876 
+│                       │      │                  ├ [1]: https://cert-portal.siemens.com/productcert/html/ssa-2
+│                       │      │                  │      53495.html 
+│                       │      │                  ├ [2]: https://gist.github.com/subyumatest/41554af6a72aedaaca
+│                       │      │                  │      ec026adc311092 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091817.html 
+│                       │      │                  ├ [4]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091818.html 
+│                       │      │                  ├ [5]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250823/ccdc96ef/attachment-0001.htm 
+│                       │      │                  ├ [6]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250828/e7f90492/attachment.htm 
+│                       │      │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2025-60876 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-60876 
+│                       │      ├ PublishedDate   : 2025-11-10T20:15:48.683Z 
+│                       │      ╰ LastModifiedDate: 2026-06-17T09:50:10.33Z 
+│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-124747 
+│                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
+│                       │      ├ PkgName         : busybox-binsh 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
+│                       │      │                  │       istro=3.24.4 
+│                       │      │                  ╰ UID : 42f1f2dd65d3cfe7 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:2a40c4c9bfc759a7b994b82315b9dafdb66c999a1da0dbd432925
+│                       │      │                   38fa7e7f153 
+│                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
+│                       │      │                   resume offset exceeds the reported file size 
+│                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
+│                       │      │                   File Transfer Protocol (FTP), the wget utility fails to
+│                       │      │                   verify that the resume offset does not exceed the file size
+│                       │      │                   reported by the server, resulting in an integer calculation
+│                       │      │                   error. A malicious FTP server or an on-path network attacker
+│                       │      │                    can exploit this issue by returning crafted file size
+│                       │      │                   metadata, triggering a heap-based buffer overflow with
+│                       │      │                   attacker-controlled data. Successful exploitation may allow
+│                       │      │                   an attacker to execute arbitrary code or crash the
+│                       │      │                   application, resulting in a denial of service (DoS). 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-787 
+│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124747 
+│                       │      │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2569520 
+│                       │      │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124747 
+│                       │      │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124747 
+│                       │      ├ PublishedDate   : 2026-11-10T13:18:22.343Z 
+│                       │      ╰ LastModifiedDate: 2026-11-14T03:17:23.86Z 
+│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-140044 
 │                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
 │                       │      ├ PkgName         : busybox-binsh 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
@@ -183,7 +362,7 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-140044 
 │                       │      ├ PublishedDate   : 2026-12-01T18:17:26.577Z 
 │                       │      ╰ LastModifiedDate: 2026-12-01T22:17:59.123Z 
-│                       ├ [4]  ╭ VulnerabilityID : CVE-2026-38754 
+│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-38754 
 │                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
 │                       │      ├ PkgName         : busybox-binsh 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
@@ -225,7 +404,7 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38754 
 │                       │      ├ PublishedDate   : 2026-07-15T22:16:47.233Z 
 │                       │      ╰ LastModifiedDate: 2026-07-22T15:16:54.52Z 
-│                       ├ [5]  ╭ VulnerabilityID : CVE-2026-38753 
+│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-38753 
 │                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
 │                       │      ├ PkgName         : busybox-binsh 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
@@ -265,7 +444,100 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
 │                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
 │                       │      ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
-│                       ├ [6]  ╭ VulnerabilityID : CVE-2026-107494 
+│                       ├ [10] ╭ VulnerabilityID : CVE-2026-38755 
+│                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
+│                       │      ├ PkgName         : busybox-binsh 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
+│                       │      │                  │       istro=3.24.4 
+│                       │      │                  ╰ UID : 42f1f2dd65d3cfe7 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:6d2a176a40766cfa7d6ca94e9b5b71d63ab4aa01af0b305bb4917
+│                       │      │                   6d6f03b0de0 
+│                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
+│                       │      │                   evalcommand() function 
+│                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
+│                       │      │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                       │      │                   Service (DoS) via supplying a crafted input. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs           ╭ [0]: CWE-674 
+│                       │      │                  ╰ [1]: CWE-122 
+│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      │                  ╰ redhat: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-38755 
+│                       │      │                  ├ [1]: https://busybox.com 
+│                       │      │                  ├ [2]: https://busybox.net 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                       │      │                  │      092354.html 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38755 
+│                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38755 
+│                       │      ├ PublishedDate   : 2026-07-15T22:16:47.34Z 
+│                       │      ╰ LastModifiedDate: 2026-07-20T16:16:59.113Z 
+│                       ├ [11] ╭ VulnerabilityID : CVE-2025-60876 
+│                       │      ├ PkgID           : busybox-binsh@1.37.0-r31 
+│                       │      ├ PkgName         : busybox-binsh 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/busybox-binsh@1.37.0-r31?arch=x86_64&d
+│                       │      │                  │       istro=3.24.4 
+│                       │      │                  ╰ UID : 42f1f2dd65d3cfe7 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:2f49201a0209c491f47e4eb0875c2a985e3346263d082993886f4
+│                       │      │                   5d0cf1844a1 
+│                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
+│                       │      │                   injection 
+│                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
+│                       │      │                    other C0 control bytes in the HTTP request-target
+│                       │      │                   (path/query), allowing the request line to be split and
+│                       │      │                   attacker-controlled headers to be injected. To preserve the
+│                       │      │                   HTTP/1.1 request-line shape METHOD SP request-target SP
+│                       │      │                   HTTP/1.1, a raw space (0x20) in the request-target must also
+│                       │      │                    be rejected (clients should use %20). 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-284 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 5.4 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2025-60876 
+│                       │      │                  ├ [1]: https://cert-portal.siemens.com/productcert/html/ssa-2
+│                       │      │                  │      53495.html 
+│                       │      │                  ├ [2]: https://gist.github.com/subyumatest/41554af6a72aedaaca
+│                       │      │                  │      ec026adc311092 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091817.html 
+│                       │      │                  ├ [4]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091818.html 
+│                       │      │                  ├ [5]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250823/ccdc96ef/attachment-0001.htm 
+│                       │      │                  ├ [6]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250828/e7f90492/attachment.htm 
+│                       │      │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2025-60876 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-60876 
+│                       │      ├ PublishedDate   : 2025-11-10T20:15:48.683Z 
+│                       │      ╰ LastModifiedDate: 2026-06-17T09:50:10.33Z 
+│                       ├ [12] ╭ VulnerabilityID : CVE-2026-107494 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -386,8 +658,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -396,7 +668,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -405,7 +677,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
-│                       ├ [7]  ╭ VulnerabilityID : CVE-2026-124709 
+│                       ├ [13] ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -547,8 +819,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -556,7 +828,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -565,7 +837,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
-│                       ├ [8]  ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [14] ╭ VulnerabilityID : CVE-2026-107496 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -713,8 +985,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -722,7 +994,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -731,7 +1003,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [9]  ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [15] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -871,8 +1143,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -881,7 +1153,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -890,7 +1162,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [10] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [16] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1017,8 +1289,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -1027,7 +1299,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -1036,7 +1308,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [11] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [17] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1162,8 +1434,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -1171,7 +1443,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -1180,7 +1452,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [12] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [18] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1327,8 +1599,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -1336,7 +1608,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -1345,7 +1617,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [13] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [19] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1505,8 +1777,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -1514,7 +1786,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -1523,7 +1795,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                       ├ [14] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [20] ╭ VulnerabilityID : CVE-2026-120666 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1610,7 +1882,7 @@
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
 │                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
-│                       ├ [15] ╭ VulnerabilityID : CVE-2026-84785 
+│                       ├ [21] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1750,8 +2022,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -1759,7 +2031,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -1767,7 +2039,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
-│                       ├ [16] ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [22] ╭ VulnerabilityID : CVE-2026-88822 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -1899,8 +2171,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -1908,7 +2180,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -1916,7 +2188,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [17] ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [23] ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │      ├ PkgName         : libcrypto3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro
@@ -2048,8 +2320,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -2057,7 +2329,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
@@ -2066,7 +2338,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ├ [18] ╭ VulnerabilityID : CVE-2026-107494 
+│                       ├ [24] ╭ VulnerabilityID : CVE-2026-107494 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2187,8 +2459,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -2197,7 +2469,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -2206,7 +2478,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
-│                       ├ [19] ╭ VulnerabilityID : CVE-2026-124709 
+│                       ├ [25] ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2348,8 +2620,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -2357,7 +2629,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -2366,7 +2638,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
-│                       ├ [20] ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [26] ╭ VulnerabilityID : CVE-2026-107496 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2514,8 +2786,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -2523,7 +2795,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -2532,7 +2804,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [21] ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [27] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2672,8 +2944,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -2682,7 +2954,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -2691,7 +2963,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [22] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [28] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2818,8 +3090,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -2828,7 +3100,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -2837,7 +3109,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [23] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [29] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -2963,8 +3235,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -2972,7 +3244,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -2981,7 +3253,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [24] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [30] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3128,8 +3400,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -3137,7 +3409,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -3146,7 +3418,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [25] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [31] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3306,8 +3578,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -3315,7 +3587,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -3324,7 +3596,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                       ├ [26] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [32] ╭ VulnerabilityID : CVE-2026-120666 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3411,7 +3683,7 @@
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
 │                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
-│                       ├ [27] ╭ VulnerabilityID : CVE-2026-84785 
+│                       ├ [33] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3551,8 +3823,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -3560,7 +3832,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -3568,7 +3840,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
-│                       ├ [28] ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [34] ╭ VulnerabilityID : CVE-2026-88822 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3700,8 +3972,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -3709,7 +3981,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -3717,7 +3989,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [29] ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [35] ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : libssl3@3.5.9-r0 
 │                       │      ├ PkgName         : libssl3 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.
@@ -3849,8 +4121,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -3858,7 +4130,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
@@ -3867,7 +4139,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ├ [30] ╭ VulnerabilityID : CVE-2026-107494 
+│                       ├ [36] ╭ VulnerabilityID : CVE-2026-107494 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -3988,8 +4260,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -3998,7 +4270,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -4007,7 +4279,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-107494 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:01.347Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:15.133Z 
-│                       ├ [31] ╭ VulnerabilityID : CVE-2026-124709 
+│                       ├ [37] ╭ VulnerabilityID : CVE-2026-124709 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4149,8 +4421,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -4158,7 +4430,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -4167,7 +4439,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-124709 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:27.227Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:22.377Z 
-│                       ├ [32] ╭ VulnerabilityID : CVE-2026-107496 
+│                       ├ [38] ╭ VulnerabilityID : CVE-2026-107496 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4315,8 +4587,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -4324,7 +4596,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -4333,7 +4605,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107496 
 │                       │      ├ PublishedDate   : 2026-11-10T19:18:02.583Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:24.6Z 
-│                       ├ [33] ╭ VulnerabilityID : CVE-2026-121482 
+│                       ├ [39] ╭ VulnerabilityID : CVE-2026-121482 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4473,8 +4745,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -4483,7 +4755,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -4492,7 +4764,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-121482 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:04.423Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:17.953Z 
-│                       ├ [34] ╭ VulnerabilityID : CVE-2026-84786 
+│                       ├ [40] ╭ VulnerabilityID : CVE-2026-84786 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4619,8 +4891,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -4629,7 +4901,7 @@
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [49]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [50]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [51]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [52]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [53]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -4638,7 +4910,7 @@
 │                       │      │                  ╰ [56]: https://www.cve.org/CVERecord?id=CVE-2026-84786 
 │                       │      ├ PublishedDate   : 2026-11-18T12:17:23.473Z 
 │                       │      ╰ LastModifiedDate: 2026-11-24T12:17:26.13Z 
-│                       ├ [35] ╭ VulnerabilityID : CVE-2026-95691 
+│                       ├ [41] ╭ VulnerabilityID : CVE-2026-95691 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4764,8 +5036,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -4773,7 +5045,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -4782,7 +5054,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95691 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.377Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:19.43Z 
-│                       ├ [36] ╭ VulnerabilityID : CVE-2026-95692 
+│                       ├ [42] ╭ VulnerabilityID : CVE-2026-95692 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -4929,8 +5201,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -4938,7 +5210,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -4947,7 +5219,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-95692 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:39.53Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T19:17:54.88Z 
-│                       ├ [37] ╭ VulnerabilityID : CVE-2026-107493 
+│                       ├ [43] ╭ VulnerabilityID : CVE-2026-107493 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -5107,8 +5379,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -5116,7 +5388,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -5125,7 +5397,7 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-107493 
 │                       │      ├ PublishedDate   : 2026-11-17T09:17:25.87Z 
 │                       │      ╰ LastModifiedDate: 2026-11-17T22:17:20.83Z 
-│                       ├ [38] ╭ VulnerabilityID : CVE-2026-120666 
+│                       ├ [44] ╭ VulnerabilityID : CVE-2026-120666 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -5212,7 +5484,7 @@
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-120666 
 │                       │      ├ PublishedDate   : 2026-12-01T17:17:20.363Z 
 │                       │      ╰ LastModifiedDate: 2026-12-07T19:17:30Z 
-│                       ├ [39] ╭ VulnerabilityID : CVE-2026-84785 
+│                       ├ [45] ╭ VulnerabilityID : CVE-2026-84785 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -5352,8 +5624,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -5361,7 +5633,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -5369,7 +5641,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-84785 
 │                       │      ├ PublishedDate   : 2026-11-24T12:17:25.983Z 
 │                       │      ╰ LastModifiedDate: 2026-11-30T17:18:57.517Z 
-│                       ├ [40] ╭ VulnerabilityID : CVE-2026-88822 
+│                       ├ [46] ╭ VulnerabilityID : CVE-2026-88822 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -5501,8 +5773,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -5510,7 +5782,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -5518,7 +5790,7 @@
 │                       │      │                  ╰ [54]: https://www.cve.org/CVERecord?id=CVE-2026-88822 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.623Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.693Z 
-│                       ├ [41] ╭ VulnerabilityID : CVE-2026-88823 
+│                       ├ [47] ╭ VulnerabilityID : CVE-2026-88823 
 │                       │      ├ PkgID           : openssl@3.5.9-r0 
 │                       │      ├ PkgName         : openssl 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.
@@ -5650,8 +5922,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [42]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [43]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
-│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [43]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
+│                       │      │                  ├ [44]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [45]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [46]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -5659,7 +5931,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-111468.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
@@ -5668,7 +5940,50 @@
 │                       │      │                  ╰ [55]: https://www.cve.org/CVERecord?id=CVE-2026-88823 
 │                       │      ├ PublishedDate   : 2026-11-10T19:21:34.847Z 
 │                       │      ╰ LastModifiedDate: 2026-11-16T20:19:17.89Z 
-│                       ├ [42] ╭ VulnerabilityID : CVE-2026-140044 
+│                       ├ [48] ╭ VulnerabilityID : CVE-2026-124747 
+│                       │      ├ PkgID           : ssl_client@1.37.0-r31 
+│                       │      ├ PkgName         : ssl_client 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
+│                       │      │                  │       ro=3.24.4 
+│                       │      │                  ╰ UID : e7a04ba8086a4e40 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-124747 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:db277f1e83a571ecebf286458bf1413e85bdb1d9a107654981ec2
+│                       │      │                   d2062ceb7d7 
+│                       │      ├ Title           : busybox: Heap buffer overflow in wget FTP resume when the
+│                       │      │                   resume offset exceeds the reported file size 
+│                       │      ├ Description     : A flaw was found in BusyBox. When resuming a download over
+│                       │      │                   File Transfer Protocol (FTP), the wget utility fails to
+│                       │      │                   verify that the resume offset does not exceed the file size
+│                       │      │                   reported by the server, resulting in an integer calculation
+│                       │      │                   error. A malicious FTP server or an on-path network attacker
+│                       │      │                    can exploit this issue by returning crafted file size
+│                       │      │                   metadata, triggering a heap-based buffer overflow with
+│                       │      │                   attacker-controlled data. Successful exploitation may allow
+│                       │      │                   an attacker to execute arbitrary code or crash the
+│                       │      │                   application, resulting in a denial of service (DoS). 
+│                       │      ├ Severity        : HIGH 
+│                       │      ├ CweIDs           ─ [0]: CWE-787 
+│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 7.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124747 
+│                       │      │                  ├ [1]: https://bugzilla.redhat.com/show_bug.cgi?id=2569520 
+│                       │      │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124747 
+│                       │      │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124747 
+│                       │      ├ PublishedDate   : 2026-11-10T13:18:22.343Z 
+│                       │      ╰ LastModifiedDate: 2026-11-14T03:17:23.86Z 
+│                       ├ [49] ╭ VulnerabilityID : CVE-2026-140044 
 │                       │      ├ PkgID           : ssl_client@1.37.0-r31 
 │                       │      ├ PkgName         : ssl_client 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
@@ -5717,7 +6032,7 @@
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-140044 
 │                       │      ├ PublishedDate   : 2026-12-01T18:17:26.577Z 
 │                       │      ╰ LastModifiedDate: 2026-12-01T22:17:59.123Z 
-│                       ├ [43] ╭ VulnerabilityID : CVE-2026-38754 
+│                       ├ [50] ╭ VulnerabilityID : CVE-2026-38754 
 │                       │      ├ PkgID           : ssl_client@1.37.0-r31 
 │                       │      ├ PkgName         : ssl_client 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
@@ -5759,7 +6074,7 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38754 
 │                       │      ├ PublishedDate   : 2026-07-15T22:16:47.233Z 
 │                       │      ╰ LastModifiedDate: 2026-07-22T15:16:54.52Z 
-│                       ├ [44] ╭ VulnerabilityID : CVE-2026-38753 
+│                       ├ [51] ╭ VulnerabilityID : CVE-2026-38753 
 │                       │      ├ PkgID           : ssl_client@1.37.0-r31 
 │                       │      ├ PkgName         : ssl_client 
 │                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
@@ -5799,7 +6114,100 @@
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38753 
 │                       │      ├ PublishedDate   : 2026-07-15T21:16:36.677Z 
 │                       │      ╰ LastModifiedDate: 2026-07-20T16:16:58.763Z 
-│                       ╰ [45] ╭ VulnerabilityID : CVE-2026-4738 
+│                       ├ [52] ╭ VulnerabilityID : CVE-2026-38755 
+│                       │      ├ PkgID           : ssl_client@1.37.0-r31 
+│                       │      ├ PkgName         : ssl_client 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
+│                       │      │                  │       ro=3.24.4 
+│                       │      │                  ╰ UID : e7a04ba8086a4e40 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-38755 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:cd7d1ee8897dd6442800cf596604cdc05e595d1e08db23beb5831
+│                       │      │                   a6d002983b4 
+│                       │      ├ Title           : busybox: Busybox: Denial of Service via heap overflow in
+│                       │      │                   evalcommand() function 
+│                       │      ├ Description     : A heap overflow in the evalcommand() function (shell/ash.c)
+│                       │      │                   of Busybox v1.38.0 allows attackers to cause a Denial of
+│                       │      │                   Service (DoS) via supplying a crafted input. 
+│                       │      ├ Severity        : MEDIUM 
+│                       │      ├ CweIDs           ╭ [0]: CWE-674 
+│                       │      │                  ╰ [1]: CWE-122 
+│                       │      ├ VendorSeverity   ╭ azure : 3 
+│                       │      │                  ╰ redhat: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
+│                       │      │                           │           /A:H 
+│                       │      │                           ╰ V3Score : 5.5 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-38755 
+│                       │      │                  ├ [1]: https://busybox.com 
+│                       │      │                  ├ [2]: https://busybox.net 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2026-June/
+│                       │      │                  │      092354.html 
+│                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-38755 
+│                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-38755 
+│                       │      ├ PublishedDate   : 2026-07-15T22:16:47.34Z 
+│                       │      ╰ LastModifiedDate: 2026-07-20T16:16:59.113Z 
+│                       ├ [53] ╭ VulnerabilityID : CVE-2025-60876 
+│                       │      ├ PkgID           : ssl_client@1.37.0-r31 
+│                       │      ├ PkgName         : ssl_client 
+│                       │      ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/ssl_client@1.37.0-r31?arch=x86_64&dist
+│                       │      │                  │       ro=3.24.4 
+│                       │      │                  ╰ UID : e7a04ba8086a4e40 
+│                       │      ├ InstalledVersion: 1.37.0-r31 
+│                       │      ├ FixedVersion    : 1.37.0-r35 
+│                       │      ├ Status          : fixed 
+│                       │      ├ Layer            ╭ Digest: sha256:1d38e2efa4c15953c314236bb63f0202ff2cba4d9c2f
+│                       │      │                  │         b12a38f23cb1c3680a84 
+│                       │      │                  ╰ DiffID: sha256:b734bf6f3c38b8eb54022b3a27269c98ed62b063fe61
+│                       │      │                            e4a8cd078d20e9dc33a4 
+│                       │      ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-60876 
+│                       │      ├ DataSource       ╭ ID  : alpine 
+│                       │      │                  ├ Name: Alpine Secdb 
+│                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │      ├ Fingerprint     : sha256:8cfa28f6d92355feeadbcf50f88a4d9b2bd194bec086b92c35209
+│                       │      │                   7913a6a75d5 
+│                       │      ├ Title           : busybox: BusyBox wget: HTTP request-target allows header
+│                       │      │                   injection 
+│                       │      ├ Description     : BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and
+│                       │      │                    other C0 control bytes in the HTTP request-target
+│                       │      │                   (path/query), allowing the request line to be split and
+│                       │      │                   attacker-controlled headers to be injected. To preserve the
+│                       │      │                   HTTP/1.1 request-line shape METHOD SP request-target SP
+│                       │      │                   HTTP/1.1, a raw space (0x20) in the request-target must also
+│                       │      │                    be rejected (clients should use %20). 
+│                       │      ├ Severity        : LOW 
+│                       │      ├ CweIDs           ─ [0]: CWE-284 
+│                       │      ├ VendorSeverity   ╭ redhat: 1 
+│                       │      │                  ╰ ubuntu: 2 
+│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L
+│                       │      │                           │           /A:N 
+│                       │      │                           ╰ V3Score : 5.4 
+│                       │      ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2025-60876 
+│                       │      │                  ├ [1]: https://cert-portal.siemens.com/productcert/html/ssa-2
+│                       │      │                  │      53495.html 
+│                       │      │                  ├ [2]: https://gist.github.com/subyumatest/41554af6a72aedaaca
+│                       │      │                  │      ec026adc311092 
+│                       │      │                  ├ [3]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091817.html 
+│                       │      │                  ├ [4]: https://lists.busybox.net/pipermail/busybox/2025-Novem
+│                       │      │                  │      ber/091818.html 
+│                       │      │                  ├ [5]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250823/ccdc96ef/attachment-0001.htm 
+│                       │      │                  ├ [6]: https://lists.busybox.net/pipermail/busybox/attachment
+│                       │      │                  │      s/20250828/e7f90492/attachment.htm 
+│                       │      │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2025-60876 
+│                       │      │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2025-60876 
+│                       │      ├ PublishedDate   : 2025-11-10T20:15:48.683Z 
+│                       │      ╰ LastModifiedDate: 2026-06-17T09:50:10.33Z 
+│                       ╰ [54] ╭ VulnerabilityID : CVE-2026-4738 
 │                              ├ PkgID           : zlib@1.3.2-r1 
 │                              ├ PkgName         : zlib 
 │                              ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/zlib@1.3.2-r1?arch=x86_64&distro=3.24.4 
