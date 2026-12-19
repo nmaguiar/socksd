@@ -1,26 +1,62 @@
-- Target: nmaguiar/socksd:edge (alpine 3.25.0)
+- Target: nmaguiar/socksd:edge (alpine 3.25.1)
   Class: os-pkgs
   Type: alpine
   Packages: []
   Vulnerabilities:
+  - VulnerabilityID: CVE-2026-124747
+    PkgID: busybox@1.38.0-r9
+    PkgName: busybox
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 4192c7a8c91e27a8
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r12
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:11a482f3d54d02097a54ee2e4ca22bcaebc16a8324cfcd57c84d3f8bcd1d5b8a
+    Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
+    Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
+    Severity: HIGH
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124747
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569520
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124747
+    - https://www.cve.org/CVERecord?id=CVE-2026-124747
+    PublishedDate: '2026-11-10T13:18:22.343Z'
+    LastModifiedDate: '2026-11-14T03:17:23.86Z'
   - VulnerabilityID: CVE-2026-38753
     PkgID: busybox@1.38.0-r9
     PkgName: busybox
     PkgIdentifier:
-      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.0
+      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.1
       UID: 4192c7a8c91e27a8
     InstalledVersion: 1.38.0-r9
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:5eb0f912f3fa568290ef39fcc60d487e054e89aaba7c26d71685d635c5a52dc8
+    Fingerprint: sha256:3d206089780fbaf50ce2493fb677bf74e395306e6dbf1e4956490d47c1684ac6
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -42,24 +78,142 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-38753
     PublishedDate: '2026-07-15T21:16:36.677Z'
     LastModifiedDate: '2026-07-20T16:16:58.763Z'
+  - VulnerabilityID: CVE-2026-38755
+    PkgID: busybox@1.38.0-r9
+    PkgName: busybox
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 4192c7a8c91e27a8
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r13
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:849594996d80b4411573241e63214bda2e2c5bb64b0627007c70826a9dca5874
+    Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
+    Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-674
+    - CWE-122
+    VendorSeverity:
+      azure: 3
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-38755
+    - https://busybox.com
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092354.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38755
+    - https://www.cve.org/CVERecord?id=CVE-2026-38755
+    PublishedDate: '2026-07-15T22:16:47.34Z'
+    LastModifiedDate: '2026-07-20T16:16:59.113Z'
+  - VulnerabilityID: CVE-2025-60876
+    PkgID: busybox@1.38.0-r9
+    PkgName: busybox
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 4192c7a8c91e27a8
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r11
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:612e66a98f55e31dee8ac4b72babdfd6c4abc0770a59a7424e902638f2c012b7
+    Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
+    Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
+    Severity: LOW
+    CweIDs:
+    - CWE-284
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 5.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2025-60876
+    - https://cert-portal.siemens.com/productcert/html/ssa-253495.html
+    - https://gist.github.com/subyumatest/41554af6a72aedaacaec026adc311092
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091817.html
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091818.html
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250823/ccdc96ef/attachment-0001.htm
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250828/e7f90492/attachment.htm
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-60876
+    - https://www.cve.org/CVERecord?id=CVE-2025-60876
+    PublishedDate: '2025-11-10T20:15:48.683Z'
+    LastModifiedDate: '2026-06-17T09:50:10.33Z'
+  - VulnerabilityID: CVE-2026-124747
+    PkgID: busybox-binsh@1.38.0-r9
+    PkgName: busybox-binsh
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 48629a8347323c3e
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r12
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:27272ce5b7945b8f2fd26f1e77987daa5aa3bd3fb66db37082b641a321c2dea3
+    Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
+    Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
+    Severity: HIGH
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124747
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569520
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124747
+    - https://www.cve.org/CVERecord?id=CVE-2026-124747
+    PublishedDate: '2026-11-10T13:18:22.343Z'
+    LastModifiedDate: '2026-11-14T03:17:23.86Z'
   - VulnerabilityID: CVE-2026-38753
     PkgID: busybox-binsh@1.38.0-r9
     PkgName: busybox-binsh
     PkgIdentifier:
-      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.0
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.1
       UID: 48629a8347323c3e
     InstalledVersion: 1.38.0-r9
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:fa54300a0ba87c78bf420402066f411ea1028b00d4b859d55baacd146b1df98a
+    Fingerprint: sha256:daf9911e052b67424f702efe5d125e415086efbdc44627db363549aa7b470ef9
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -81,814 +235,142 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-38753
     PublishedDate: '2026-07-15T21:16:36.677Z'
     LastModifiedDate: '2026-07-20T16:16:58.763Z'
-  - VulnerabilityID: CVE-2026-111480
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
+  - VulnerabilityID: CVE-2026-38755
+    PkgID: busybox-binsh@1.38.0-r9
+    PkgName: busybox-binsh
     PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 48629a8347323c3e
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r13
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:d9deed6fdd5a00f8343a824909ff9d665d0e94e1f83a3600c37728a1e885b0ad
-    Title: 'curl: curl_easy_pause UAF from within callback - #653'
-    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Fingerprint: sha256:de4be888ab6b06020d05f696eaa061355d7d7f7a1caee25b79491365ac61c759
+    Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
+    Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-674
+    - CWE-122
     VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
-        V3Score: 6.2
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111480
-    - https://curl.se/docs/CVE-2026-111480.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
-    - https://www.cve.org/CVERecord?id=CVE-2026-111480
-  - VulnerabilityID: CVE-2026-111484
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:97f56b2b62ee4dec92c071a80f24dbb52a43503fee39a55b053ec876d4564541
-    Title: 'curl: OpenSSL with SecTrust accepts bad OCSP staples'
-    Description: A flaw was found in curl. When verifying security certificates using Apple SecTrust, curl defers Online Certificate Status Protocol (OCSP) staple evaluation entirely to the system framework without conducting its own validation checks. A remote server or network attacker can exploit this weakness by serving unverified, stale, or forged certificate status information during connection setup. This flaw allows the connection to succeed despite invalid status data, leading to improper certificate validation.
-    Severity: MEDIUM
-    VendorSeverity:
+      azure: 3
       redhat: 2
     CVSS:
       redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.5
     References:
-    - https://access.redhat.com/security/cve/CVE-2026-111484
-    - https://curl.se/docs/CVE-2026-111484.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
-    - https://www.cve.org/CVERecord?id=CVE-2026-111484
-  - VulnerabilityID: CVE-2026-111878
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
+    - https://access.redhat.com/security/cve/CVE-2026-38755
+    - https://busybox.com
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092354.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38755
+    - https://www.cve.org/CVERecord?id=CVE-2026-38755
+    PublishedDate: '2026-07-15T22:16:47.34Z'
+    LastModifiedDate: '2026-07-20T16:16:59.113Z'
+  - VulnerabilityID: CVE-2025-60876
+    PkgID: busybox-binsh@1.38.0-r9
+    PkgName: busybox-binsh
     PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: 48629a8347323c3e
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r11
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:9d2d4119d2c6fe0f8a382f4a55cac18b6740ff4b8a4fd0dc4e51102c076815f9
-    Title: 'curl: OpenSSL provider UAF on TLS shutdown'
-    Description: A flaw was found in curl. When tearing down a network connection that uses an OpenSSL provider via the multi interface, curl can access memory after it has been freed. A remote attacker could exploit this Use-After-Free (UAF) memory corruption vulnerability to crash the application, resulting in a denial of service.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111878
-    - https://curl.se/docs/CVE-2026-111878.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111878
-    - https://www.cve.org/CVERecord?id=CVE-2026-111878
-  - VulnerabilityID: CVE-2026-111952
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:faa8577ceaf4fa28018eeb9f772c6fc8c29493ea36841369d1b8b7d01dfb8de8
-    Title: 'curl: OpenSSL provider use-after-free again'
-    Description: A flaw was found in curl. An attacker could cause a denial of service (DoS) or potentially execute arbitrary code when an application shuts down reusable secure network connections. This issue occurs when libcurl improperly manages memory context references for reusable Transport Layer Security (TLS) connections configured with OpenSSL. When a transfer handle is destroyed prematurely, the active connection retains a pointer to freed memory, resulting in a use-after-free condition upon connection shutdown.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111952
-    - https://curl.se/docs/CVE-2026-111952.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111952
-    - https://www.cve.org/CVERecord?id=CVE-2026-111952
-  - VulnerabilityID: CVE-2026-111954
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:56564b78df362f3e56d53925639ecce5cd06241c319948f0fd6ba13a8d2d3b80
-    Title: 'curl: upload reader failed redirect UAF'
-    Description: A flaw was found in curl. When curl reuses a session handle after a redirected request fails, it does not properly clear the internal request state. A subsequent transfer using a non-HTTP protocol on the reused handle can trigger a read of previously freed memory. A remote attacker could exploit this issue to cause an application crash, leading to a denial of service, or potentially expose sensitive memory contents.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111954
-    - https://curl.se/docs/CVE-2026-111954.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111954
-    - https://www.cve.org/CVERecord?id=CVE-2026-111954
-  - VulnerabilityID: CVE-2026-125700
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:1b17b544fddc616aad41f4e6ef81316d8b856bbd9189db97579d990bddb2dad4
-    Title: 'curl: borrowed header list duphandle UAF'
-    Description: A flaw was found in curl. When performing email transfers over Simple Mail Transfer Protocol (SMTP) or Internet Message Access Protocol (IMAP), clearing the header list and subsequently duplicating the session handle causes curl to access previously freed memory. An attacker could exploit this vulnerability to crash the application, resulting in a denial of service (DoS), or potentially access unauthorized memory contents.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-125700
-    - https://curl.se/docs/CVE-2026-125700.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-125700
-    - https://www.cve.org/CVERecord?id=CVE-2026-125700
-  - VulnerabilityID: CVE-2026-111481
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:cc072cb875946a4d51e1e6df01963af19eabd70f2d4b27acab65b9b22390ec7e
-    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
-    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Fingerprint: sha256:90358b9a7e7ef26975e4e916301762e4b7a519532d3b18df84508be6c4ca5275
+    Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
+    Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
     Severity: LOW
+    CweIDs:
+    - CWE-284
     VendorSeverity:
       redhat: 1
       ubuntu: 2
     CVSS:
       redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 5.4
     References:
-    - https://access.redhat.com/security/cve/CVE-2026-111481
-    - https://curl.se/docs/CVE-2026-111481.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
-    - https://www.cve.org/CVERecord?id=CVE-2026-111481
-  - VulnerabilityID: CVE-2026-111950
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
+    - https://access.redhat.com/security/cve/CVE-2025-60876
+    - https://cert-portal.siemens.com/productcert/html/ssa-253495.html
+    - https://gist.github.com/subyumatest/41554af6a72aedaacaec026adc311092
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091817.html
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091818.html
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250823/ccdc96ef/attachment-0001.htm
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250828/e7f90492/attachment.htm
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-60876
+    - https://www.cve.org/CVERecord?id=CVE-2025-60876
+    PublishedDate: '2025-11-10T20:15:48.683Z'
+    LastModifiedDate: '2026-06-17T09:50:10.33Z'
+  - VulnerabilityID: CVE-2026-124747
+    PkgID: ssl_client@1.38.0-r9
+    PkgName: ssl_client
     PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: ec82c431ba667847
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r12
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124747
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:3b1d71f025148ff7f85b083f438272535e79d45ab61dfcbb6320e43c4cebe465
-    Title: 'curl: TLS session cache diff scheme reuse'
-    Description: A flaw was found in curl. When establishing secure connections, curl may improperly reuse a Transport Layer Security (TLS) session created for one URL scheme when connecting to the same hostname and port using a different scheme. An unauthenticated remote attacker could exploit this flaw by triggering requests across different protocols, leading to connection failures and a denial of service (DoS).
-    Severity: LOW
+    Fingerprint: sha256:d1010bc740e5bb061a21d18e8df41097179d1af54441f62c97184a4c9ad2161a
+    Title: 'busybox: Heap buffer overflow in wget FTP resume when the resume offset exceeds the reported file size'
+    Description: A flaw was found in BusyBox. When resuming a download over File Transfer Protocol (FTP), the wget utility fails to verify that the resume offset does not exceed the file size reported by the server, resulting in an integer calculation error. A malicious FTP server or an on-path network attacker can exploit this issue by returning crafted file size metadata, triggering a heap-based buffer overflow with attacker-controlled data. Successful exploitation may allow an attacker to execute arbitrary code or crash the application, resulting in a denial of service (DoS).
+    Severity: HIGH
+    CweIDs:
+    - CWE-787
     VendorSeverity:
-      redhat: 1
-      ubuntu: 2
+      redhat: 3
     CVSS:
       redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.5
     References:
-    - https://access.redhat.com/security/cve/CVE-2026-111950
-    - https://curl.se/docs/CVE-2026-111950.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111950
-    - https://www.cve.org/CVERecord?id=CVE-2026-111950
-  - VulnerabilityID: CVE-2026-111951
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:ec511e31875e37324e5306503f0daa8afd720c3e417397d69c4f982bec46ca76
-    Title: 'curl: curl -OJ truncate without filename'
-    Description: A flaw was found in curl. When curl is instructed to save downloads using server-provided filenames, a malicious remote server can supply crafted HTTP response headers. This flaw allows the server to trigger the unintended truncation of existing local files, resulting in data loss.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111951
-    - https://curl.se/docs/CVE-2026-111951.html
-    - https://github.com/curl/curl-www/pull/660
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111951
-    - https://www.cve.org/CVERecord?id=CVE-2026-111951
-  - VulnerabilityID: CVE-2026-124333
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:5674569feee99faf64fdf8baf6e3e1b01dc2bc5d9b4b094834dd092ba2ae590d
-    Title: 'curl: pinning bypass with TLS early data'
-    Description: A flaw was found in curl. When TLS early data—a feature allowing data transmission before completing the secure connection handshake—is enabled alongside public key pinning, curl fails to properly enforce public key validation. An on-path attacker holding a certificate issued by a trusted Certificate Authority (CA) can exploit this vulnerability to bypass the public key pin check. This flaw may allow an attacker to intercept or tamper with encrypted network traffic.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-124333
-    - https://curl.se/docs/CVE-2026-124333.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-124333
-    - https://www.cve.org/CVERecord?id=CVE-2026-124333
-  - VulnerabilityID: CVE-2026-124334
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:d4a125e294f53705987186bb9392d0d8d0543024600a633bf5274337867be1d0
-    Title: 'curl: SCP upload failure ignored'
-    Description: A flaw was found in curl. An on-path attacker (a network attacker positioned between the client and server) can truncate a Secure Copy Protocol (SCP) file upload when curl uses the libssh2 backend. By prematurely terminating the transfer stream, the attacker causes curl to incorrectly report a successful upload, leading to undetected incomplete file transfers.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
-        V3Score: 3.7
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-124334
-    - https://curl.se/docs/CVE-2026-124334.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-124334
-    - https://www.cve.org/CVERecord?id=CVE-2026-124334
-  - VulnerabilityID: CVE-2026-125701
-    PkgID: curl@8.23.0-r0
-    PkgName: curl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: 907f92fad0889328
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:df1ba9b2627ebe93474974e022c41bdb100d7e40c7a44726b3d67b008915ddd7
-    Title: 'curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin'
-    Description: A flaw was found in curl. A malicious remote server can improperly receive the user name and password configured for a user's proxy server. This issue occurs when curl connects to an HTTPS destination using the HTTP/3 protocol through an HTTP/2 proxy. Consequently, an attacker controlling the destination server can obtain proxy authentication credentials, resulting in information disclosure.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-125701
-    - https://curl.se/docs/CVE-2026-125701.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
-    - https://www.cve.org/CVERecord?id=CVE-2026-125701
-  - VulnerabilityID: CVE-2026-111480
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2403555e845708b17f0ca7cdd5fcfcfeae34fe2cf43dc44390f00cf9a1fe670b
-    Title: 'curl: curl_easy_pause UAF from within callback - #653'
-    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
-        V3Score: 6.2
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111480
-    - https://curl.se/docs/CVE-2026-111480.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
-    - https://www.cve.org/CVERecord?id=CVE-2026-111480
-  - VulnerabilityID: CVE-2026-111484
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:74f8a54a939e26f742a2d24efffa43ece6b524f26de02cac51352891c1eaa7ac
-    Title: 'curl: OpenSSL with SecTrust accepts bad OCSP staples'
-    Description: A flaw was found in curl. When verifying security certificates using Apple SecTrust, curl defers Online Certificate Status Protocol (OCSP) staple evaluation entirely to the system framework without conducting its own validation checks. A remote server or network attacker can exploit this weakness by serving unverified, stale, or forged certificate status information during connection setup. This flaw allows the connection to succeed despite invalid status data, leading to improper certificate validation.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111484
-    - https://curl.se/docs/CVE-2026-111484.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
-    - https://www.cve.org/CVERecord?id=CVE-2026-111484
-  - VulnerabilityID: CVE-2026-111878
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:a93ffb80e407b5c187a40df865d4d69767431d4160f88d4e0363f0d0e4c92f43
-    Title: 'curl: OpenSSL provider UAF on TLS shutdown'
-    Description: A flaw was found in curl. When tearing down a network connection that uses an OpenSSL provider via the multi interface, curl can access memory after it has been freed. A remote attacker could exploit this Use-After-Free (UAF) memory corruption vulnerability to crash the application, resulting in a denial of service.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111878
-    - https://curl.se/docs/CVE-2026-111878.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111878
-    - https://www.cve.org/CVERecord?id=CVE-2026-111878
-  - VulnerabilityID: CVE-2026-111952
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:d401c8872e8563f73afe7d06b9eeaa8382f39ed5c7b8d65f810da1daa9fe238c
-    Title: 'curl: OpenSSL provider use-after-free again'
-    Description: A flaw was found in curl. An attacker could cause a denial of service (DoS) or potentially execute arbitrary code when an application shuts down reusable secure network connections. This issue occurs when libcurl improperly manages memory context references for reusable Transport Layer Security (TLS) connections configured with OpenSSL. When a transfer handle is destroyed prematurely, the active connection retains a pointer to freed memory, resulting in a use-after-free condition upon connection shutdown.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111952
-    - https://curl.se/docs/CVE-2026-111952.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111952
-    - https://www.cve.org/CVERecord?id=CVE-2026-111952
-  - VulnerabilityID: CVE-2026-111954
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:0a0a3b8c62c3ef913b6ef0272866567a7f7e3326dde332c73c9328b501152ae4
-    Title: 'curl: upload reader failed redirect UAF'
-    Description: A flaw was found in curl. When curl reuses a session handle after a redirected request fails, it does not properly clear the internal request state. A subsequent transfer using a non-HTTP protocol on the reused handle can trigger a read of previously freed memory. A remote attacker could exploit this issue to cause an application crash, leading to a denial of service, or potentially expose sensitive memory contents.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111954
-    - https://curl.se/docs/CVE-2026-111954.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111954
-    - https://www.cve.org/CVERecord?id=CVE-2026-111954
-  - VulnerabilityID: CVE-2026-125700
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:2af56e14f7f65e7dc32d9702049fc20d252749321a8f0a0312046b4919f780fe
-    Title: 'curl: borrowed header list duphandle UAF'
-    Description: A flaw was found in curl. When performing email transfers over Simple Mail Transfer Protocol (SMTP) or Internet Message Access Protocol (IMAP), clearing the header list and subsequently duplicating the session handle causes curl to access previously freed memory. An attacker could exploit this vulnerability to crash the application, resulting in a denial of service (DoS), or potentially access unauthorized memory contents.
-    Severity: MEDIUM
-    VendorSeverity:
-      redhat: 2
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
-        V3Score: 6.5
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-125700
-    - https://curl.se/docs/CVE-2026-125700.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-125700
-    - https://www.cve.org/CVERecord?id=CVE-2026-125700
-  - VulnerabilityID: CVE-2026-111481
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:920ff3bb80a3dd72b1c198483e3910e479e54a7ad263a44ac32e69296e367a6e
-    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
-    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111481
-    - https://curl.se/docs/CVE-2026-111481.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
-    - https://www.cve.org/CVERecord?id=CVE-2026-111481
-  - VulnerabilityID: CVE-2026-111950
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:808bd9301bb7615072143f2820e6c538619ed918510ca56177ef3f5b2bd123f0
-    Title: 'curl: TLS session cache diff scheme reuse'
-    Description: A flaw was found in curl. When establishing secure connections, curl may improperly reuse a Transport Layer Security (TLS) session created for one URL scheme when connecting to the same hostname and port using a different scheme. An unauthenticated remote attacker could exploit this flaw by triggering requests across different protocols, leading to connection failures and a denial of service (DoS).
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111950
-    - https://curl.se/docs/CVE-2026-111950.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111950
-    - https://www.cve.org/CVERecord?id=CVE-2026-111950
-  - VulnerabilityID: CVE-2026-111951
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:4eb216cdc78758e59f4bb46315a9ddf632df488d9f77ded1a610ffc6e2a6f049
-    Title: 'curl: curl -OJ truncate without filename'
-    Description: A flaw was found in curl. When curl is instructed to save downloads using server-provided filenames, a malicious remote server can supply crafted HTTP response headers. This flaw allows the server to trigger the unintended truncation of existing local files, resulting in data loss.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-111951
-    - https://curl.se/docs/CVE-2026-111951.html
-    - https://github.com/curl/curl-www/pull/660
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-111951
-    - https://www.cve.org/CVERecord?id=CVE-2026-111951
-  - VulnerabilityID: CVE-2026-124333
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:af7b69c77f5cc8796e637f2372b346876c1b2845cc48b3250d266bf1c842864b
-    Title: 'curl: pinning bypass with TLS early data'
-    Description: A flaw was found in curl. When TLS early data—a feature allowing data transmission before completing the secure connection handshake—is enabled alongside public key pinning, curl fails to properly enforce public key validation. An on-path attacker holding a certificate issued by a trusted Certificate Authority (CA) can exploit this vulnerability to bypass the public key pin check. This flaw may allow an attacker to intercept or tamper with encrypted network traffic.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-124333
-    - https://curl.se/docs/CVE-2026-124333.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-124333
-    - https://www.cve.org/CVERecord?id=CVE-2026-124333
-  - VulnerabilityID: CVE-2026-124334
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:0ccb66842e262a52598e69fc92a0436f51e4c804419856b69e77ee072a88cead
-    Title: 'curl: SCP upload failure ignored'
-    Description: A flaw was found in curl. An on-path attacker (a network attacker positioned between the client and server) can truncate a Secure Copy Protocol (SCP) file upload when curl uses the libssh2 backend. By prematurely terminating the transfer stream, the attacker causes curl to incorrectly report a successful upload, leading to undetected incomplete file transfers.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-      ubuntu: 2
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
-        V3Score: 3.7
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-124334
-    - https://curl.se/docs/CVE-2026-124334.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-124334
-    - https://www.cve.org/CVERecord?id=CVE-2026-124334
-  - VulnerabilityID: CVE-2026-125701
-    PkgID: libcurl@8.23.0-r0
-    PkgName: libcurl
-    PkgIdentifier:
-      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0
-      UID: f47dd287e80a9d1f
-    InstalledVersion: 8.23.0-r0
-    FixedVersion: 8.24.0-r0
-    Status: fixed
-    Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
-    DataSource:
-      ID: alpine
-      Name: Alpine Secdb
-      URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:a9687fffde4f0bb49c56b87623d7b5348264d5c2237aae3f059827cfbac20301
-    Title: 'curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin'
-    Description: A flaw was found in curl. A malicious remote server can improperly receive the user name and password configured for a user's proxy server. This issue occurs when curl connects to an HTTPS destination using the HTTP/3 protocol through an HTTP/2 proxy. Consequently, an attacker controlling the destination server can obtain proxy authentication credentials, resulting in information disclosure.
-    Severity: LOW
-    VendorSeverity:
-      redhat: 1
-    CVSS:
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
-        V3Score: 5.9
-    References:
-    - https://access.redhat.com/security/cve/CVE-2026-125701
-    - https://curl.se/docs/CVE-2026-125701.html
-    - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
-    - https://www.cve.org/CVERecord?id=CVE-2026-125701
+    - https://access.redhat.com/security/cve/CVE-2026-124747
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2569520
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124747
+    - https://www.cve.org/CVERecord?id=CVE-2026-124747
+    PublishedDate: '2026-11-10T13:18:22.343Z'
+    LastModifiedDate: '2026-11-14T03:17:23.86Z'
   - VulnerabilityID: CVE-2026-38753
     PkgID: ssl_client@1.38.0-r9
     PkgName: ssl_client
     PkgIdentifier:
-      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.0
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.1
       UID: ec82c431ba667847
     InstalledVersion: 1.38.0-r9
     FixedVersion: 1.38.0-r10
     Status: fixed
     Layer:
-      Digest: sha256:a562345ffa980785e6b2859420f454453aa68d8f9f8c228249ac02b90c9e5d68
-      DiffID: sha256:7725c173e28a7eea80c5430f3cf2f613092ab0276b0e9c151eb4f04a104fd6c9
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38753
     DataSource:
       ID: alpine
       Name: Alpine Secdb
       URL: https://secdb.alpinelinux.org/
-    Fingerprint: sha256:440c1497a4c415af27e9fee56f30b6e7911682261e55a165e6cef9013cd709be
+    Fingerprint: sha256:c793784569eca4c3acf2c20725bb7e91c5c868fb8c0445659cd1059b159b5a60
     Title: 'busybox: Busybox: Denial of Service via crafted AWK script in awk_sub() function'
     Description: A use-after-free in the awk_sub() function (editors/awk.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted AWK script.
     Severity: MEDIUM
@@ -910,6 +392,88 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-38753
     PublishedDate: '2026-07-15T21:16:36.677Z'
     LastModifiedDate: '2026-07-20T16:16:58.763Z'
+  - VulnerabilityID: CVE-2026-38755
+    PkgID: ssl_client@1.38.0-r9
+    PkgName: ssl_client
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: ec82c431ba667847
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r13
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-38755
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:8f39a2657bb3db18db402bf76d1a741b198486480b754b78f97455a98f8f2548
+    Title: 'busybox: Busybox: Denial of Service via heap overflow in evalcommand() function'
+    Description: A heap overflow in the evalcommand() function (shell/ash.c) of Busybox v1.38.0 allows attackers to cause a Denial of Service (DoS) via supplying a crafted input.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-674
+    - CWE-122
+    VendorSeverity:
+      azure: 3
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-38755
+    - https://busybox.com
+    - https://busybox.net
+    - https://lists.busybox.net/pipermail/busybox/2026-June/092354.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-38755
+    - https://www.cve.org/CVERecord?id=CVE-2026-38755
+    PublishedDate: '2026-07-15T22:16:47.34Z'
+    LastModifiedDate: '2026-07-20T16:16:59.113Z'
+  - VulnerabilityID: CVE-2025-60876
+    PkgID: ssl_client@1.38.0-r9
+    PkgName: ssl_client
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r9?arch=x86_64&distro=3.25.1
+      UID: ec82c431ba667847
+    InstalledVersion: 1.38.0-r9
+    FixedVersion: 1.38.0-r11
+    Status: fixed
+    Layer:
+      Digest: sha256:89d973836b6800a1713458ecac9434d2b6eaa10b54e818db467f241c38daa822
+      DiffID: sha256:bd535d375a44133632277cba33d27a68d9f248184384d2ebd264f1593e24e2e2
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-60876
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c7b7bc899092581b96036cabb9c62f546581fa34d5527cb1d8d87c245354eac3
+    Title: 'busybox: BusyBox wget: HTTP request-target allows header injection'
+    Description: BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw space (0x20) in the request-target must also be rejected (clients should use %20).
+    Severity: LOW
+    CweIDs:
+    - CWE-284
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 5.4
+    References:
+    - https://access.redhat.com/security/cve/CVE-2025-60876
+    - https://cert-portal.siemens.com/productcert/html/ssa-253495.html
+    - https://gist.github.com/subyumatest/41554af6a72aedaacaec026adc311092
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091817.html
+    - https://lists.busybox.net/pipermail/busybox/2025-November/091818.html
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250823/ccdc96ef/attachment-0001.htm
+    - https://lists.busybox.net/pipermail/busybox/attachments/20250828/e7f90492/attachment.htm
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-60876
+    - https://www.cve.org/CVERecord?id=CVE-2025-60876
+    PublishedDate: '2025-11-10T20:15:48.683Z'
+    LastModifiedDate: '2026-06-17T09:50:10.33Z'
 - Target: Java
   Class: lang-pkgs
   Type: jar
