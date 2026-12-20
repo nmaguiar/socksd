@@ -36,7 +36,8 @@
 │                       │      │                   application, resulting in a denial of service (DoS). 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-787 
-│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -73,7 +74,8 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -114,7 +116,8 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-674 
 │                       │      │                  ╰ [1]: CWE-122 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.5 
@@ -212,7 +215,8 @@
 │                       │      │                   application, resulting in a denial of service (DoS). 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-787 
-│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -249,7 +253,8 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -290,7 +295,8 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-674 
 │                       │      │                  ╰ [1]: CWE-122 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.5 
@@ -373,25 +379,13 @@
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
 │                       │      ├ Fingerprint     : sha256:11fca3eb3159c8b674f370d4ad0de93d102eee2ffca2371feaf40
 │                       │      │                   342002d4d71 
-│                       │      ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
-│                       │      ├ Description     : A flaw was found in curl. Calling the curl_easy_pause
-│                       │      │                   function from within an application callback triggers a
-│                       │      │                   use-after-free (UAF) condition, where the system attempts to
-│                       │      │                    access memory that has already been released. An attacker
-│                       │      │                   capable of influencing application callback execution could
-│                       │      │                   exploit this issue to crash the application, causing a
-│                       │      │                   denial of service. 
+│                       │      ├ Title           : Title Not Available 
+│                       │      ├ Description     : [Unknown description] 
 │                       │      ├ Severity        : MEDIUM 
-│                       │      ├ VendorSeverity   ╭ redhat: 2 
-│                       │      │                  ╰ ubuntu: 2 
-│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L
-│                       │      │                           │           /A:H 
-│                       │      │                           ╰ V3Score : 6.2 
-│                       │      ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111480 
-│                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
-│                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
-│                       │                         ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                         ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │      ├ VendorSeverity   ─ ubuntu: 2 
+│                       │      ╰ References       ╭ [0]: https://curl.se/docs/CVE-2026-111480.html 
+│                       │                         ├ [1]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │                         ╰ [2]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       ├ [9]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -824,25 +818,13 @@
 │                       │      │                  ╰ URL : https://secdb.alpinelinux.org/ 
 │                       │      ├ Fingerprint     : sha256:0cb6406f9ce899597470f4995f702cb6b498b827dda333273c27c
 │                       │      │                   13f7fdf4813 
-│                       │      ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
-│                       │      ├ Description     : A flaw was found in curl. Calling the curl_easy_pause
-│                       │      │                   function from within an application callback triggers a
-│                       │      │                   use-after-free (UAF) condition, where the system attempts to
-│                       │      │                    access memory that has already been released. An attacker
-│                       │      │                   capable of influencing application callback execution could
-│                       │      │                   exploit this issue to crash the application, causing a
-│                       │      │                   denial of service. 
+│                       │      ├ Title           : Title Not Available 
+│                       │      ├ Description     : [Unknown description] 
 │                       │      ├ Severity        : MEDIUM 
-│                       │      ├ VendorSeverity   ╭ redhat: 2 
-│                       │      │                  ╰ ubuntu: 2 
-│                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L
-│                       │      │                           │           /A:H 
-│                       │      │                           ╰ V3Score : 6.2 
-│                       │      ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111480 
-│                       │                         ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
-│                       │                         ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
-│                       │                         ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                         ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │      ├ VendorSeverity   ─ ubuntu: 2 
+│                       │      ╰ References       ╭ [0]: https://curl.se/docs/CVE-2026-111480.html 
+│                       │                         ├ [1]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │                         ╰ [2]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       ├ [21] ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1300,7 +1282,8 @@
 │                       │      │                   application, resulting in a denial of service (DoS). 
 │                       │      ├ Severity        : HIGH 
 │                       │      ├ CweIDs           ─ [0]: CWE-787 
-│                       │      ├ VendorSeverity   ─ redhat: 3 
+│                       │      ├ VendorSeverity   ╭ redhat: 3 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -1337,7 +1320,8 @@
 │                       │      ├ Severity        : MEDIUM 
 │                       │      ├ CweIDs           ─ [0]: CWE-416 
 │                       │      ├ VendorSeverity   ╭ azure : 2 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
@@ -1378,7 +1362,8 @@
 │                       │      ├ CweIDs           ╭ [0]: CWE-674 
 │                       │      │                  ╰ [1]: CWE-122 
 │                       │      ├ VendorSeverity   ╭ azure : 3 
-│                       │      │                  ╰ redhat: 2 
+│                       │      │                  ├ redhat: 2 
+│                       │      │                  ╰ ubuntu: 2 
 │                       │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.5 
