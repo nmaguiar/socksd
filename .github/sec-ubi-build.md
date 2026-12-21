@@ -1937,14 +1937,26 @@
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111480 
 │                       │       ├ Fingerprint     : sha256:5a53df31db3b8a63e16913a641795d21aedb92f10e3e634a8197
 │                       │       │                   0fbf3549bf60 
-│                       │       ├ Title           : Title Not Available 
-│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
+│                       │       ├ Description     : Doing pause or unpause of a transfer from within the write
+│                       │       │                   callback could
+│                       │       │                    result in a heap use-after-free and potentially a
+│                       │       │                   double-free. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
-│                       │       ╰ References       ╭ [0]: https://curl.se/docs/CVE-2026-111480.html 
-│                       │                          ├ [1]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [2]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111480 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111480.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4102061 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
 │                       ├ [37]  ╭ VulnerabilityID : CVE-2026-111483 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -1962,22 +1974,28 @@
 │                       │       ├ Fingerprint     : sha256:0d3284315481a4fbde98546428a578e3a1bfa3587497cd036dc5
 │                       │       │                   8ffe7a0c9d32 
 │                       │       ├ Title           : curl: GnuTLS accepts non-successful OCSP staples 
-│                       │       ├ Description     : A flaw was found in curl when built with the GnuTLS library
-│                       │       │                    backend. When certificate status checking is enabled, a
-│                       │       │                   malicious server presenting a revoked certificate can
-│                       │       │                   staple an invalid Online Certificate Status Protocol (OCSP)
-│                       │       │                    response. Because curl fails to verify the status inside
-│                       │       │                   the response, it accepts the revoked certificate and
-│                       │       │                   completes the data transfer. 
+│                       │       ├ Description     : curl built with GnuTLS, `--cert-status`
+│                       │       │                   (`CURLOPT_SSL_VERIFYSTATUS`) only
+│                       │       │                   checks that some stapled OCSP response was received. It no
+│                       │       │                   longer checks the
+│                       │       │                   response status or the certificate status inside it. A
+│                       │       │                   server presenting a
+│                       │       │                   revoked certificate can staple a bogus, unsigned 5-byte
+│                       │       │                   OCSP response and curl
+│                       │       │                   completes the transfer. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111483 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111483.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111483 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111483 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111483 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111483.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111483.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4116076 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111483 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111483 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:32Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32Z 
 │                       ├ [38]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -1995,25 +2013,29 @@
 │                       │       ├ Fingerprint     : sha256:9d563bec009ee319e35f33c8e8e5526c3e0241b0432dc4a2d108
 │                       │       │                   a87cb02aca83 
 │                       │       ├ Title           : curl: OpenSSL with SecTrust accepts bad OCSP staples 
-│                       │       ├ Description     : A flaw was found in curl. When verifying security
-│                       │       │                   certificates using Apple SecTrust, curl defers Online
-│                       │       │                   Certificate Status Protocol (OCSP) staple evaluation
-│                       │       │                   entirely to the system framework without conducting its own
-│                       │       │                    validation checks. A remote server or network attacker can
-│                       │       │                    exploit this weakness by serving unverified, stale, or
-│                       │       │                   forged certificate status information during connection
-│                       │       │                   setup. This flaw allows the connection to succeed despite
-│                       │       │                   invalid status data, leading to improper certificate
-│                       │       │                   validation. 
+│                       │       ├ Description     : When Apple SecTrust handles certificate chain verification
+│                       │       │                   during OCSP
+│                       │       │                   stapling, curl skips its internal check and defers staple
+│                       │       │                   evaluation entirely
+│                       │       │                   to SecTrust. A staple it cannot validate counts as 'no
+│                       │       │                   information' and the
+│                       │       │                   handshake succeeds. This makes curl wrongly accept a staple
+│                       │       │                    with a forged
+│                       │       │                   signature, a stale 'good' staple and an 'unknown' staple.[
+│                       │       │                   m 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111484 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111484 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111484.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4118610 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
 │                       ├ [39]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2031,23 +2053,26 @@
 │                       │       ├ Fingerprint     : sha256:3ecfc57176691d62aaf209a50362e532d072f999ecd3e3e2e1f1
 │                       │       │                   8028ea1372e5 
 │                       │       ├ Title           : curl: OpenSSL provider UAF on TLS shutdown 
-│                       │       ├ Description     : A flaw was found in curl. When tearing down a network
-│                       │       │                   connection that uses an OpenSSL provider via the multi
-│                       │       │                   interface, curl can access memory after it has been freed.
-│                       │       │                   A remote attacker could exploit this Use-After-Free (UAF)
-│                       │       │                   memory corruption vulnerability to crash the application,
-│                       │       │                   resulting in a denial of service. 
+│                       │       ├ Description     : A mistake in libcurl made it do a Use-After-Free in some
+│                       │       │                   circumstances with
+│                       │       │                   the libcurl multi interface when tearing down a connection
+│                       │       │                   that used an
+│                       │       │                   OpenSSL provider. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111878 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111878 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111878.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4116527 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
 │                       ├ [40]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2065,26 +2090,30 @@
 │                       │       ├ Fingerprint     : sha256:fb8f840cb0723565f6c2aaeb6e8671c52835c67e5aad0cdaf7e3
 │                       │       │                   62b4668d2f6b 
 │                       │       ├ Title           : curl: OpenSSL provider use-after-free again 
-│                       │       ├ Description     : A flaw was found in curl. An attacker could cause a denial
-│                       │       │                   of service (DoS) or potentially execute arbitrary code when
-│                       │       │                    an application shuts down reusable secure network
-│                       │       │                   connections. This issue occurs when libcurl improperly
-│                       │       │                   manages memory context references for reusable Transport
-│                       │       │                   Layer Security (TLS) connections configured with OpenSSL.
-│                       │       │                   When a transfer handle is destroyed prematurely, the active
-│                       │       │                    connection retains a pointer to freed memory, resulting in
-│                       │       │                    a use-after-free condition upon connection shutdown. 
+│                       │       ├ Description     : When performing transfers using OpenSSL 3 providers,
+│                       │       │                   libcurl can cache a CA
+│                       │       │                   certificate store on the multi handle. Certificates loaded
+│                       │       │                   under a provider
+│                       │       │                   library context can remain in this shared store after the
+│                       │       │                   context is freed,
+│                       │       │                   leaving dangling references and causing a
+│                       │       │                   heap-use-after-free upon a
+│                       │       │                   subsequent connection shutdown. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111952 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111952 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111952.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122239 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
 │                       ├ [41]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2102,25 +2131,35 @@
 │                       │       ├ Fingerprint     : sha256:1ca82372bf51e4b02322c6366e4740f6ec9cb74a4cc508f11be0
 │                       │       │                   f093f4eeefef 
 │                       │       ├ Title           : curl: upload reader failed redirect UAF 
-│                       │       ├ Description     : A flaw was found in curl. When curl reuses a session handle
-│                       │       │                    after a redirected request fails, it does not properly
-│                       │       │                   clear the internal request state. A subsequent transfer
-│                       │       │                   using a non-HTTP protocol on the reused handle can trigger
-│                       │       │                   a read of previously freed memory. A remote attacker could
-│                       │       │                   exploit this issue to cause an application crash, leading
-│                       │       │                   to a denial of service, or potentially expose sensitive
-│                       │       │                   memory contents. 
+│                       │       ├ Description     : When resetting the request state between two requests, the
+│                       │       │                   function does not
+│                       │       │                   properly clear the pending rewind flag, which leaves an
+│                       │       │                   outdated client reader
+│                       │       │                   stack attached to the session handle.
+│                       │       │                   
+│                       │       │                   If a redirected request fails because of for example an
+│                       │       │                   invalid URL, the
+│                       │       │                   orphaned stack persists into subsequent transfers instead
+│                       │       │                   of being
+│                       │       │                   reinitialized or freed.
+│                       │       │                   When a subsequent non-HTTP protocol transfer reuses the
+│                       │       │                   same handle, it might
+│                       │       │                   read already freed memory. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111954 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111954 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111954.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4123190 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
 │                       ├ [42]  ╭ VulnerabilityID : CVE-2026-115528 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2138,22 +2177,25 @@
 │                       │       ├ Fingerprint     : sha256:2188af7bb40864aa6f6287bfda4c0b2247e774f73e89bb8bf849
 │                       │       │                   77a370020196 
 │                       │       ├ Title           : curl: wolfSSL TLS connect without cert 
-│                       │       ├ Description     : A flaw was found in curl. When built against the wolfSSL
-│                       │       │                   library, curl incorrectly completes Transport Layer
-│                       │       │                   Security (TLS) handshakes with servers that present no
-│                       │       │                   digital certificate. A remote attacker conducting a
-│                       │       │                   man-in-the-middle attack could exploit this vulnerability
-│                       │       │                   to intercept or tamper with encrypted network traffic
-│                       │       │                   without triggering security warnings. 
+│                       │       ├ Description     : With curl built against wolfSSL, curl successfully and
+│                       │       │                   without complaints
+│                       │       │                   completes a TLS 1.2 handshake with a server that sends no
+│                       │       │                   certificate at all
+│                       │       │                   (anonymous DH suite), without using `--insecure` or
+│                       │       │                   similar. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115528 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-115528.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-115528 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-115528 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115528 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-115528.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-115528.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4128428 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115528 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115528 
+│                       │       ├ PublishedDate   : 2026-12-20T20:26:39.677Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:26:39.677Z 
 │                       ├ [43]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2171,25 +2213,26 @@
 │                       │       ├ Fingerprint     : sha256:69deb2c840ee391357d010c3ba6df4211e9d31cfa200b52083e6
 │                       │       │                   5e9298edaeff 
 │                       │       ├ Title           : curl: borrowed header list duphandle UAF 
-│                       │       ├ Description     : A flaw was found in curl. When performing email transfers
-│                       │       │                   over Simple Mail Transfer Protocol (SMTP) or Internet
-│                       │       │                   Message Access Protocol (IMAP), clearing the header list
-│                       │       │                   and subsequently duplicating the session handle causes curl
-│                       │       │                    to access previously freed memory. An attacker could
-│                       │       │                   exploit this vulnerability to crash the application,
-│                       │       │                   resulting in a denial of service (DoS), or potentially
-│                       │       │                   access unauthorized memory contents. 
+│                       │       ├ Description     : A flaw in libcurl makes use an already freed list of
+│                       │       │                   headers when the transfer
+│                       │       │                   first sent an email over SMTP or IMAP, the header list is
+│                       │       │                   cleared and then the
+│                       │       │                   curl handle is duplicated. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125700 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125700 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-125700.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/24144 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
+│                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
 │                       ├ [44]  ╭ VulnerabilityID : CVE-2026-19931 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -2267,7 +2310,8 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ╭ [0]: CWE-319 
 │                       │       │                  ╰ [1]: CWE-295 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ azure : 2 
 │                       │       │                  ├ julia : 2 
 │                       │       │                  ├ photon: 2 
 │                       │       │                  ├ redhat: 2 
@@ -2331,7 +2375,8 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ╭ [0]: CWE-488 
 │                       │       │                  ╰ [1]: CWE-918 
-│                       │       ├ VendorSeverity   ╭ julia : 3 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ nvd   : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 2 
@@ -2963,26 +3008,32 @@
 │                       │       ├ Fingerprint     : sha256:61877c399bdb6f8e3750251e415c27f15bdec989c2bf414b80e6
 │                       │       │                   b83cff640302 
 │                       │       ├ Title           : curl: server-set cookie still aborts cookie jar load - #654 
-│                       │       ├ Description     : A flaw was found in curl. A remote HTTP (Hypertext Transfer
-│                       │       │                    Protocol) server can supply an excessively long cookie
-│                       │       │                   name and value, causing curl to save a record in its cookie
-│                       │       │                    storage file that exceeds line-length parsing limits.
-│                       │       │                   Consequently, subsequent curl operations reading from that
-│                       │       │                   cookie storage file prematurely stop parsing and ignore all
-│                       │       │                    remaining valid cookies. This can result in unexpected
-│                       │       │                   session or authentication failures for applications that
-│                       │       │                   rely on saved cookies. 
+│                       │       ├ Description     : When writing a long cookie name and value to a Netscape
+│                       │       │                   cookie jar, when
+│                       │       │                   accessing a long request path, a remote HTTP server can
+│                       │       │                   make `curl` write a
+│                       │       │                   record that exceeds its line-length parsing limit.
+│                       │       │                   Consequently, any
+│                       │       │                   subsequent `curl` invocation reading from that same cookie
+│                       │       │                   jar using
+│                       │       │                   `--cookie` silently aborts parsing prematurely upon
+│                       │       │                   encountering the too long
+│                       │       │                   line, ignoring all subsequent valid cookies in the file. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111481 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111481 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111481.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4112912 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
 │                       ├ [54]  ╭ VulnerabilityID : CVE-2026-111482 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3000,25 +3051,31 @@
 │                       │       ├ Fingerprint     : sha256:126bf97eb48e3712a8b27a01675c2ee5f4fbc49071d9ed3a0bfa
 │                       │       │                   05c869686818 
 │                       │       ├ Title           : curl: libssh2 known hosts prefix match 
-│                       │       ├ Description     : A flaw was found in curl when compiled with libssh2. When
-│                       │       │                   performing transfers using Secure File Transfer Protocol
-│                       │       │                   (SFTP) or Secure Copy Protocol (SCP), the host verification
-│                       │       │                    logic compares target host names against trusted entries
-│                       │       │                   using prefix matching rather than an exact match. This
-│                       │       │                   issue allows a remote attacker to impersonate a trusted
-│                       │       │                   server and trick curl into accepting unauthorized
-│                       │       │                   connections. 
+│                       │       ├ Description     : When curl is built with libssh2, its host-key type
+│                       │       │                   selection can match a
+│                       │       │                   `[host]:port` entry in the known hosts file against a
+│                       │       │                   longer URL hostname
+│                       │       │                   with the same prefix and port. This can select the wrong
+│                       │       │                   host-key algorithm
+│                       │       │                   and cause connection failures. Subsequent host-key
+│                       │       │                   verification still checks
+│                       │       │                   the requested hostname, port and server key, rejecting
+│                       │       │                   mismatches by default. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111482 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111482.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111482 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111482 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111482 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111482.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111482.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4112709 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111482 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111482 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.87Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.87Z 
 │                       ├ [55]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3036,25 +3093,30 @@
 │                       │       ├ Fingerprint     : sha256:e23e24b3b38b502f483c0c40a5c41842f3ddf9e8ae1742d95f3b
 │                       │       │                   747bc3b8d8ce 
 │                       │       ├ Title           : curl: TLS session cache diff scheme reuse 
-│                       │       ├ Description     : A flaw was found in curl. When establishing secure
-│                       │       │                   connections, curl may improperly reuse a Transport Layer
-│                       │       │                   Security (TLS) session created for one URL scheme when
-│                       │       │                   connecting to the same hostname and port using a different
-│                       │       │                   scheme. An unauthenticated remote attacker could exploit
-│                       │       │                   this flaw by triggering requests across different
-│                       │       │                   protocols, leading to connection failures and a denial of
-│                       │       │                   service (DoS). 
+│                       │       ├ Description     : curl can reuse a TLS session created for a transfer using a
+│                       │       │                    particular scheme
+│                       │       │                   when opening a new connection to the same hostname and port
+│                       │       │                    using a different
+│                       │       │                   scheme. The TLS session-cache key contains the hostname,
+│                       │       │                   port, transport, TLS
+│                       │       │                   backend, and TLS configuration, but it does not contain the
+│                       │       │                    URL scheme or
+│                       │       │                   application protocol family. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111950 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111950 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111950.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122175 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
 │                       ├ [56]  ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3072,24 +3134,33 @@
 │                       │       ├ Fingerprint     : sha256:55b837d4db657fb6e84984e365ea19f144788d89fd17b968b4c7
 │                       │       │                   de07ddc7792e 
 │                       │       ├ Title           : curl: curl -OJ truncate without filename 
-│                       │       ├ Description     : A flaw was found in curl. When curl is instructed to save
-│                       │       │                   downloads using server-provided filenames, a malicious
-│                       │       │                   remote server can supply crafted HTTP response headers.
-│                       │       │                   This flaw allows the server to trigger the unintended
-│                       │       │                   truncation of existing local files, resulting in data
-│                       │       │                   loss. 
+│                       │       ├ Description     : When `curl -O -J` encounters a `Content-Disposition:`
+│                       │       │                   header lacking a usable
+│                       │       │                   `filename=`, it can prematurely open and truncate an
+│                       │       │                   existing file whose name
+│                       │       │                   matches the URL-derived output filename. If a later
+│                       │       │                   `Content-Disposition:`
+│                       │       │                   header specifies that same filename, curl terminates with
+│                       │       │                   return code 23,
+│                       │       │                   but the file has already been truncated, violating its
+│                       │       │                   documented no-overwrite
+│                       │       │                   behavior. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111951 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111951.html 
-│                       │                          ├ [2]: https://github.com/curl/curl-www/pull/660 
-│                       │                          ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
-│                       │                          ├ [4]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111951 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111951.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111951.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl-www/pull/660 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4124849 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
 │                       ├ [57]  ╭ VulnerabilityID : CVE-2026-111953 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3107,22 +3178,23 @@
 │                       │       ├ Fingerprint     : sha256:5ea5215953ea031170f80c297a6c9683c9ceb7d053cc268ad1de
 │                       │       │                   d0d6a3dec80c 
 │                       │       ├ Title           : curl: GnuTLS SecTrust OCSP staple bypass 
-│                       │       ├ Description     : A flaw was found in curl. When built with specific
-│                       │       │                   cryptographic libraries, a remote server or attacker can
-│                       │       │                   provide an invalid certificate status response during
-│                       │       │                   secure connection establishment. This causes curl to
-│                       │       │                   improperly accept invalid Online Certificate Status
-│                       │       │                   Protocol (OCSP) staples, potentially bypassing certificate
-│                       │       │                   revocation checks. 
+│                       │       ├ Description     : When curl is built with GnuTLS and Apple SecTrust, a flaw
+│                       │       │                   in the OCSP stapling
+│                       │       │                   logic makes curl accept some staples as fine when it should
+│                       │       │                    not. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111953 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111953.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111953 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111953 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111953 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111953.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111953.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122300 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111953 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111953 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.93Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.93Z 
 │                       ├ [58]  ╭ VulnerabilityID : CVE-2026-115529 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3140,22 +3212,23 @@
 │                       │       ├ Fingerprint     : sha256:a6ba97eb7d93f70187869895cb681ab27ba3979e4b0b507fb43a
 │                       │       │                   a25f6602b40a 
 │                       │       ├ Title           : curl: Schannel TLS auto client session resumption 
-│                       │       ├ Description     : A flaw was found in curl. When configured with Secure
-│                       │       │                   Channel (Schannel), the native Microsoft Windows Transport
-│                       │       │                   Layer Security (TLS) implementation, curl fails to update
-│                       │       │                   session cache keys after client certificate selection is
-│                       │       │                   toggled. This behavior may cause improper session reuse,
-│                       │       │                   potentially leading to connection disruptions or a denial
-│                       │       │                   of service (DoS). 
+│                       │       ├ Description     : Using curl with Schannel, a TLS session resumption
+│                       │       │                   preserved the same cache
+│                       │       │                   key even after automatic client certificate selection was
+│                       │       │                   toggled. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115529 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-115529.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-115529 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-115529 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115529 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-115529.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-115529.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4136767 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115529 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115529 
+│                       │       ├ PublishedDate   : 2026-12-20T20:26:39.87Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:26:39.87Z 
 │                       ├ [59]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3210,24 +3283,26 @@
 │                       │       ├ Fingerprint     : sha256:3d683014abe6a32ea0424b98368b7444c2861b8531e33b9bfc74
 │                       │       │                   614bffe761f6 
 │                       │       ├ Title           : curl: SCP upload failure ignored 
-│                       │       ├ Description     : A flaw was found in curl. An on-path attacker (a network
-│                       │       │                   attacker positioned between the client and server) can
-│                       │       │                   truncate a Secure Copy Protocol (SCP) file upload when curl
-│                       │       │                    uses the libssh2 backend. By prematurely terminating the
-│                       │       │                   transfer stream, the attacker causes curl to incorrectly
-│                       │       │                   report a successful upload, leading to undetected
-│                       │       │                   incomplete file transfers. 
+│                       │       ├ Description     : With the libssh2 backend, an on-path attacker who holds no
+│                       │       │                   keys can cut the
+│                       │       │                   end off an SCP upload while curl `-T` still exits 0 and
+│                       │       │                   `curl_easy_perform()`
+│                       │       │                   returns CURLE_OK, even with host key verification on. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124334 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124334 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-124334.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23774 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
+│                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
 │                       ├ [61]  ╭ VulnerabilityID : CVE-2026-124335 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3245,23 +3320,24 @@
 │                       │       ├ Fingerprint     : sha256:f27137db5ff1ecae94e816501f71cda3c59553974e4fd68eff8f
 │                       │       │                   063d04223274 
 │                       │       ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683 
-│                       │       ├ Description     : A flaw was found in curl. A malicious web server can
-│                       │       │                   exploit this vulnerability to obtain sensitive proxy
-│                       │       │                   authentication credentials, such as a configured username
-│                       │       │                   and password, sent by a client. This issue occurs when curl
-│                       │       │                    connects to an HTTP/3 destination through an HTTP/2 proxy
-│                       │       │                   server. Successful exploitation results in information
-│                       │       │                   disclosure of proxy credentials to an untrusted remote
-│                       │       │                   server. 
+│                       │       ├ Description     : In Schannel builds of libcurl, multi-threaded applications
+│                       │       │                   that share the TLS
+│                       │       │                   session cache between threads can hit a heap
+│                       │       │                   use-after-free, and later a
+│                       │       │                   double free. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124335 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-124335.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124335 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124335 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124335 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-124335.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-124335.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23785 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124335 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-124335 
+│                       │       ├ PublishedDate   : 2026-12-20T20:38:31.52Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.52Z 
 │                       ├ [62]  ╭ VulnerabilityID : CVE-2026-125701 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3279,23 +3355,24 @@
 │                       │       ├ Fingerprint     : sha256:55c416a2aa33f8228cfe9003cf80f50d65b752216ffca42e7527
 │                       │       │                   067a584cdef4 
 │                       │       ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
-│                       │       ├ Description     : A flaw was found in curl. A malicious remote server can
-│                       │       │                   improperly receive the user name and password configured
-│                       │       │                   for a user's proxy server. This issue occurs when curl
-│                       │       │                   connects to an HTTPS destination using the HTTP/3 protocol
-│                       │       │                   through an HTTP/2 proxy. Consequently, an attacker
-│                       │       │                   controlling the destination server can obtain proxy
-│                       │       │                   authentication credentials, resulting in information
-│                       │       │                   disclosure. 
+│                       │       ├ Description     : A malicious HTTPS origin can unexpectedly receive the
+│                       │       │                   username and password a 
+│                       │       │                   curl user has configured for their HTTPS proxy. This only
+│                       │       │                   happens when curl
+│                       │       │                   reaches that origin over HTTP/3 through an HTTP/2 proxy. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-125701.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23802 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                       │       ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
 │                       ├ [63]  ╭ VulnerabilityID : CVE-2026-18924 
 │                       │       ├ PkgID           : curl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : curl-minimal 
@@ -3396,7 +3473,8 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ╭ [0]: CWE-346 
 │                       │       │                  ╰ [1]: CWE-319 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ azure : 2 
 │                       │       │                  ├ julia : 3 
 │                       │       │                  ├ nvd   : 3 
 │                       │       │                  ├ photon: 3 
@@ -7569,13 +7647,17 @@
 │                       │       │                   (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N). 
 │                       │       ├ Severity        : HIGH 
 │                       │       ├ CweIDs           ─ [0]: CWE-327 
-│                       │       ├ VendorSeverity   ╭ amazon: 3 
-│                       │       │                  ├ photon: 4 
-│                       │       │                  ├ redhat: 3 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:
-│                       │       │                           │           H/A:N 
-│                       │       │                           ╰ V3Score : 6.8 
+│                       │       ├ VendorSeverity   ╭ amazon : 3 
+│                       │       │                  ├ bitnami: 4 
+│                       │       │                  ├ photon : 4 
+│                       │       │                  ├ redhat : 3 
+│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I
+│                       │       │                  │         │           :H/A:N 
+│                       │       │                  │         ╰ V3Score : 9.1 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I
+│                       │       │                            │           :H/A:N 
+│                       │       │                            ╰ V3Score : 6.8 
 │                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-91403 
 │                       │       │                  ├ [1] : https://nvd.nist.gov/vuln/detail/CVE-2026-91403 
 │                       │       │                  ├ [2] : https://openjdk.org/groups/vulnerability/advisories/
@@ -9457,14 +9539,26 @@
 │                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-111480 
 │                       │       ├ Fingerprint     : sha256:180f0b9aa00239148638a9e8531a0f9726e5a6709af8047d1adb
 │                       │       │                   8af60cee2ec8 
-│                       │       ├ Title           : Title Not Available 
-│                       │       ├ Description     : [Unknown description] 
+│                       │       ├ Title           : curl: curl_easy_pause UAF from within callback - #653 
+│                       │       ├ Description     : Doing pause or unpause of a transfer from within the write
+│                       │       │                   callback could
+│                       │       │                    result in a heap use-after-free and potentially a
+│                       │       │                   double-free. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
-│                       │       ╰ References       ╭ [0]: https://curl.se/docs/CVE-2026-111480.html 
-│                       │                          ├ [1]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [2]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:
+│                       │       │                           │           L/A:H 
+│                       │       │                           ╰ V3Score : 6.2 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111480 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111480.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111480.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4102061 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111480 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
 │                       ├ [181] ╭ VulnerabilityID : CVE-2026-111483 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9482,22 +9576,28 @@
 │                       │       ├ Fingerprint     : sha256:3651af2e6ba7876a2b6721b26775940f1e438cf2b531c599c816
 │                       │       │                   c16cf56b5e1b 
 │                       │       ├ Title           : curl: GnuTLS accepts non-successful OCSP staples 
-│                       │       ├ Description     : A flaw was found in curl when built with the GnuTLS library
-│                       │       │                    backend. When certificate status checking is enabled, a
-│                       │       │                   malicious server presenting a revoked certificate can
-│                       │       │                   staple an invalid Online Certificate Status Protocol (OCSP)
-│                       │       │                    response. Because curl fails to verify the status inside
-│                       │       │                   the response, it accepts the revoked certificate and
-│                       │       │                   completes the data transfer. 
+│                       │       ├ Description     : curl built with GnuTLS, `--cert-status`
+│                       │       │                   (`CURLOPT_SSL_VERIFYSTATUS`) only
+│                       │       │                   checks that some stapled OCSP response was received. It no
+│                       │       │                   longer checks the
+│                       │       │                   response status or the certificate status inside it. A
+│                       │       │                   server presenting a
+│                       │       │                   revoked certificate can staple a bogus, unsigned 5-byte
+│                       │       │                   OCSP response and curl
+│                       │       │                   completes the transfer. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111483 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111483.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111483 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111483 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111483 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111483.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111483.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4116076 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111483 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111483 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:32Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32Z 
 │                       ├ [182] ╭ VulnerabilityID : CVE-2026-111484 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9515,25 +9615,29 @@
 │                       │       ├ Fingerprint     : sha256:036f803b4898193e0e551bf99c6bd6ab74500a8b0bb0f06868d4
 │                       │       │                   7a702ff34f51 
 │                       │       ├ Title           : curl: OpenSSL with SecTrust accepts bad OCSP staples 
-│                       │       ├ Description     : A flaw was found in curl. When verifying security
-│                       │       │                   certificates using Apple SecTrust, curl defers Online
-│                       │       │                   Certificate Status Protocol (OCSP) staple evaluation
-│                       │       │                   entirely to the system framework without conducting its own
-│                       │       │                    validation checks. A remote server or network attacker can
-│                       │       │                    exploit this weakness by serving unverified, stale, or
-│                       │       │                   forged certificate status information during connection
-│                       │       │                   setup. This flaw allows the connection to succeed despite
-│                       │       │                   invalid status data, leading to improper certificate
-│                       │       │                   validation. 
+│                       │       ├ Description     : When Apple SecTrust handles certificate chain verification
+│                       │       │                   during OCSP
+│                       │       │                   stapling, curl skips its internal check and defers staple
+│                       │       │                   evaluation entirely
+│                       │       │                   to SecTrust. A staple it cannot validate counts as 'no
+│                       │       │                   information' and the
+│                       │       │                   handshake succeeds. This makes curl wrongly accept a staple
+│                       │       │                    with a forged
+│                       │       │                   signature, a stale 'good' staple and an 'unknown' staple.[
+│                       │       │                   m 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111484 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111484 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111484.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111484.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4118610 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
 │                       ├ [183] ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9551,23 +9655,26 @@
 │                       │       ├ Fingerprint     : sha256:60a3e72bf97af3d69cf62f589590a8f37f420e7f71d0c67d85b3
 │                       │       │                   89f953ae8ebc 
 │                       │       ├ Title           : curl: OpenSSL provider UAF on TLS shutdown 
-│                       │       ├ Description     : A flaw was found in curl. When tearing down a network
-│                       │       │                   connection that uses an OpenSSL provider via the multi
-│                       │       │                   interface, curl can access memory after it has been freed.
-│                       │       │                   A remote attacker could exploit this Use-After-Free (UAF)
-│                       │       │                   memory corruption vulnerability to crash the application,
-│                       │       │                   resulting in a denial of service. 
+│                       │       ├ Description     : A mistake in libcurl made it do a Use-After-Free in some
+│                       │       │                   circumstances with
+│                       │       │                   the libcurl multi interface when tearing down a connection
+│                       │       │                   that used an
+│                       │       │                   OpenSSL provider. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111878 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111878 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111878.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111878.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4116527 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111878 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
 │                       ├ [184] ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9585,26 +9692,30 @@
 │                       │       ├ Fingerprint     : sha256:c4742da3df87653aa19f36dca4d2b3c6a9d1c2ac22b5e65f5196
 │                       │       │                   f92638b953bd 
 │                       │       ├ Title           : curl: OpenSSL provider use-after-free again 
-│                       │       ├ Description     : A flaw was found in curl. An attacker could cause a denial
-│                       │       │                   of service (DoS) or potentially execute arbitrary code when
-│                       │       │                    an application shuts down reusable secure network
-│                       │       │                   connections. This issue occurs when libcurl improperly
-│                       │       │                   manages memory context references for reusable Transport
-│                       │       │                   Layer Security (TLS) connections configured with OpenSSL.
-│                       │       │                   When a transfer handle is destroyed prematurely, the active
-│                       │       │                    connection retains a pointer to freed memory, resulting in
-│                       │       │                    a use-after-free condition upon connection shutdown. 
+│                       │       ├ Description     : When performing transfers using OpenSSL 3 providers,
+│                       │       │                   libcurl can cache a CA
+│                       │       │                   certificate store on the multi handle. Certificates loaded
+│                       │       │                   under a provider
+│                       │       │                   library context can remain in this shared store after the
+│                       │       │                   context is freed,
+│                       │       │                   leaving dangling references and causing a
+│                       │       │                   heap-use-after-free upon a
+│                       │       │                   subsequent connection shutdown. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111952 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111952 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111952.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111952.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122239 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111952 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
 │                       ├ [185] ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9622,25 +9733,35 @@
 │                       │       ├ Fingerprint     : sha256:3f7d09da331290c3351ea862da7f82625b65d879f22270a51db0
 │                       │       │                   689d22488734 
 │                       │       ├ Title           : curl: upload reader failed redirect UAF 
-│                       │       ├ Description     : A flaw was found in curl. When curl reuses a session handle
-│                       │       │                    after a redirected request fails, it does not properly
-│                       │       │                   clear the internal request state. A subsequent transfer
-│                       │       │                   using a non-HTTP protocol on the reused handle can trigger
-│                       │       │                   a read of previously freed memory. A remote attacker could
-│                       │       │                   exploit this issue to cause an application crash, leading
-│                       │       │                   to a denial of service, or potentially expose sensitive
-│                       │       │                   memory contents. 
+│                       │       ├ Description     : When resetting the request state between two requests, the
+│                       │       │                   function does not
+│                       │       │                   properly clear the pending rewind flag, which leaves an
+│                       │       │                   outdated client reader
+│                       │       │                   stack attached to the session handle.
+│                       │       │                   
+│                       │       │                   If a redirected request fails because of for example an
+│                       │       │                   invalid URL, the
+│                       │       │                   orphaned stack persists into subsequent transfers instead
+│                       │       │                   of being
+│                       │       │                   reinitialized or freed.
+│                       │       │                   When a subsequent non-HTTP protocol transfer reuses the
+│                       │       │                   same handle, it might
+│                       │       │                   read already freed memory. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111954 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111954 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111954.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111954.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4123190 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111954 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
 │                       ├ [186] ╭ VulnerabilityID : CVE-2026-115528 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9658,22 +9779,25 @@
 │                       │       ├ Fingerprint     : sha256:c892f320f8761f7077ac467600e373a35cfa200fa60000d621ca
 │                       │       │                   d392eaab9f6f 
 │                       │       ├ Title           : curl: wolfSSL TLS connect without cert 
-│                       │       ├ Description     : A flaw was found in curl. When built against the wolfSSL
-│                       │       │                   library, curl incorrectly completes Transport Layer
-│                       │       │                   Security (TLS) handshakes with servers that present no
-│                       │       │                   digital certificate. A remote attacker conducting a
-│                       │       │                   man-in-the-middle attack could exploit this vulnerability
-│                       │       │                   to intercept or tamper with encrypted network traffic
-│                       │       │                   without triggering security warnings. 
+│                       │       ├ Description     : With curl built against wolfSSL, curl successfully and
+│                       │       │                   without complaints
+│                       │       │                   completes a TLS 1.2 handshake with a server that sends no
+│                       │       │                   certificate at all
+│                       │       │                   (anonymous DH suite), without using `--insecure` or
+│                       │       │                   similar. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ─ redhat: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115528 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-115528.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-115528 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-115528 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115528 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-115528.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-115528.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4128428 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115528 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115528 
+│                       │       ├ PublishedDate   : 2026-12-20T20:26:39.677Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:26:39.677Z 
 │                       ├ [187] ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9691,25 +9815,26 @@
 │                       │       ├ Fingerprint     : sha256:c7c97cedadf26059460d8f54e58ad987ab04666c1b55962e73b8
 │                       │       │                   6148c77c951a 
 │                       │       ├ Title           : curl: borrowed header list duphandle UAF 
-│                       │       ├ Description     : A flaw was found in curl. When performing email transfers
-│                       │       │                   over Simple Mail Transfer Protocol (SMTP) or Internet
-│                       │       │                   Message Access Protocol (IMAP), clearing the header list
-│                       │       │                   and subsequently duplicating the session handle causes curl
-│                       │       │                    to access previously freed memory. An attacker could
-│                       │       │                   exploit this vulnerability to crash the application,
-│                       │       │                   resulting in a denial of service (DoS), or potentially
-│                       │       │                   access unauthorized memory contents. 
+│                       │       ├ Description     : A flaw in libcurl makes use an already freed list of
+│                       │       │                   headers when the transfer
+│                       │       │                   first sent an email over SMTP or IMAP, the header list is
+│                       │       │                   cleared and then the
+│                       │       │                   curl handle is duplicated. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ VendorSeverity   ╭ redhat: 2 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 6.5 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125700 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125700 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-125700.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-125700.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/24144 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125700 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
+│                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
 │                       ├ [188] ╭ VulnerabilityID : CVE-2026-19931 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -9787,7 +9912,8 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ╭ [0]: CWE-319 
 │                       │       │                  ╰ [1]: CWE-295 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ azure : 2 
 │                       │       │                  ├ julia : 2 
 │                       │       │                  ├ photon: 2 
 │                       │       │                  ├ redhat: 2 
@@ -9851,7 +9977,8 @@
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ╭ [0]: CWE-488 
 │                       │       │                  ╰ [1]: CWE-918 
-│                       │       ├ VendorSeverity   ╭ julia : 3 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ julia : 3 
 │                       │       │                  ├ nvd   : 3 
 │                       │       │                  ├ photon: 3 
 │                       │       │                  ├ redhat: 2 
@@ -10483,26 +10610,32 @@
 │                       │       ├ Fingerprint     : sha256:d2689e94d8d60c69d1c04a02655837edae93b0fefbac58d4e1fd
 │                       │       │                   be9f583826d1 
 │                       │       ├ Title           : curl: server-set cookie still aborts cookie jar load - #654 
-│                       │       ├ Description     : A flaw was found in curl. A remote HTTP (Hypertext Transfer
-│                       │       │                    Protocol) server can supply an excessively long cookie
-│                       │       │                   name and value, causing curl to save a record in its cookie
-│                       │       │                    storage file that exceeds line-length parsing limits.
-│                       │       │                   Consequently, subsequent curl operations reading from that
-│                       │       │                   cookie storage file prematurely stop parsing and ignore all
-│                       │       │                    remaining valid cookies. This can result in unexpected
-│                       │       │                   session or authentication failures for applications that
-│                       │       │                   rely on saved cookies. 
+│                       │       ├ Description     : When writing a long cookie name and value to a Netscape
+│                       │       │                   cookie jar, when
+│                       │       │                   accessing a long request path, a remote HTTP server can
+│                       │       │                   make `curl` write a
+│                       │       │                   record that exceeds its line-length parsing limit.
+│                       │       │                   Consequently, any
+│                       │       │                   subsequent `curl` invocation reading from that same cookie
+│                       │       │                   jar using
+│                       │       │                   `--cookie` silently aborts parsing prematurely upon
+│                       │       │                   encountering the too long
+│                       │       │                   line, ignoring all subsequent valid cookies in the file. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111481 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111481 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111481.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111481.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4112912 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111481 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
 │                       ├ [198] ╭ VulnerabilityID : CVE-2026-111482 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10520,25 +10653,31 @@
 │                       │       ├ Fingerprint     : sha256:d8ed0f74e28b2ab2e86d52650eed265930cb0dd6195f33de6fae
 │                       │       │                   7f1f0249ab46 
 │                       │       ├ Title           : curl: libssh2 known hosts prefix match 
-│                       │       ├ Description     : A flaw was found in curl when compiled with libssh2. When
-│                       │       │                   performing transfers using Secure File Transfer Protocol
-│                       │       │                   (SFTP) or Secure Copy Protocol (SCP), the host verification
-│                       │       │                    logic compares target host names against trusted entries
-│                       │       │                   using prefix matching rather than an exact match. This
-│                       │       │                   issue allows a remote attacker to impersonate a trusted
-│                       │       │                   server and trick curl into accepting unauthorized
-│                       │       │                   connections. 
+│                       │       ├ Description     : When curl is built with libssh2, its host-key type
+│                       │       │                   selection can match a
+│                       │       │                   `[host]:port` entry in the known hosts file against a
+│                       │       │                   longer URL hostname
+│                       │       │                   with the same prefix and port. This can select the wrong
+│                       │       │                   host-key algorithm
+│                       │       │                   and cause connection failures. Subsequent host-key
+│                       │       │                   verification still checks
+│                       │       │                   the requested hostname, port and server key, rejecting
+│                       │       │                   mismatches by default. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111482 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111482.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111482 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111482 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111482 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111482.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111482.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4112709 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111482 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111482 
+│                       │       ├ PublishedDate   : 2026-12-20T20:20:31.87Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.87Z 
 │                       ├ [199] ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10556,25 +10695,30 @@
 │                       │       ├ Fingerprint     : sha256:ed15b7e43483ad8ef9886361f755173f7bb337099fe7ca99fa90
 │                       │       │                   e3d8381a8c1a 
 │                       │       ├ Title           : curl: TLS session cache diff scheme reuse 
-│                       │       ├ Description     : A flaw was found in curl. When establishing secure
-│                       │       │                   connections, curl may improperly reuse a Transport Layer
-│                       │       │                   Security (TLS) session created for one URL scheme when
-│                       │       │                   connecting to the same hostname and port using a different
-│                       │       │                   scheme. An unauthenticated remote attacker could exploit
-│                       │       │                   this flaw by triggering requests across different
-│                       │       │                   protocols, leading to connection failures and a denial of
-│                       │       │                   service (DoS). 
+│                       │       ├ Description     : curl can reuse a TLS session created for a transfer using a
+│                       │       │                    particular scheme
+│                       │       │                   when opening a new connection to the same hostname and port
+│                       │       │                    using a different
+│                       │       │                   scheme. The TLS session-cache key contains the hostname,
+│                       │       │                   port, transport, TLS
+│                       │       │                   backend, and TLS configuration, but it does not contain the
+│                       │       │                    URL scheme or
+│                       │       │                   application protocol family. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111950 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111950 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111950.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111950.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122175 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111950 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
 │                       ├ [200] ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10592,24 +10736,33 @@
 │                       │       ├ Fingerprint     : sha256:7fab04293ed02a45053b115c7c55c5f221a1df622d626f8f69e8
 │                       │       │                   d0c4ff857aa0 
 │                       │       ├ Title           : curl: curl -OJ truncate without filename 
-│                       │       ├ Description     : A flaw was found in curl. When curl is instructed to save
-│                       │       │                   downloads using server-provided filenames, a malicious
-│                       │       │                   remote server can supply crafted HTTP response headers.
-│                       │       │                   This flaw allows the server to trigger the unintended
-│                       │       │                   truncation of existing local files, resulting in data
-│                       │       │                   loss. 
+│                       │       ├ Description     : When `curl -O -J` encounters a `Content-Disposition:`
+│                       │       │                   header lacking a usable
+│                       │       │                   `filename=`, it can prematurely open and truncate an
+│                       │       │                   existing file whose name
+│                       │       │                   matches the URL-derived output filename. If a later
+│                       │       │                   `Content-Disposition:`
+│                       │       │                   header specifies that same filename, curl terminates with
+│                       │       │                   return code 23,
+│                       │       │                   but the file has already been truncated, violating its
+│                       │       │                   documented no-overwrite
+│                       │       │                   behavior. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111951 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111951.html 
-│                       │                          ├ [2]: https://github.com/curl/curl-www/pull/660 
-│                       │                          ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
-│                       │                          ├ [4]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111951 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111951.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111951.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl-www/pull/660 
+│                       │       │                  ├ [4]: https://hackerone.com/reports/4124849 
+│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-111951 
+│                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
 │                       ├ [201] ╭ VulnerabilityID : CVE-2026-111953 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10627,22 +10780,23 @@
 │                       │       ├ Fingerprint     : sha256:48f3da59a16c1a340362d9e5d15cfc384ee910cb57be2625c8e8
 │                       │       │                   8f5bd7cd96b2 
 │                       │       ├ Title           : curl: GnuTLS SecTrust OCSP staple bypass 
-│                       │       ├ Description     : A flaw was found in curl. When built with specific
-│                       │       │                   cryptographic libraries, a remote server or attacker can
-│                       │       │                   provide an invalid certificate status response during
-│                       │       │                   secure connection establishment. This causes curl to
-│                       │       │                   improperly accept invalid Online Certificate Status
-│                       │       │                   Protocol (OCSP) staples, potentially bypassing certificate
-│                       │       │                   revocation checks. 
+│                       │       ├ Description     : When curl is built with GnuTLS and Apple SecTrust, a flaw
+│                       │       │                   in the OCSP stapling
+│                       │       │                   logic makes curl accept some staples as fine when it should
+│                       │       │                    not. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111953 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-111953.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-111953 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-111953 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-111953 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-111953.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-111953.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4122300 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111953 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111953 
+│                       │       ├ PublishedDate   : 2026-12-20T20:21:08.93Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.93Z 
 │                       ├ [202] ╭ VulnerabilityID : CVE-2026-115529 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10660,22 +10814,23 @@
 │                       │       ├ Fingerprint     : sha256:feee876cef5974b8b7ae03d10b4e0947a0b0920ac6ba5aaf0fa0
 │                       │       │                   08216c0385ce 
 │                       │       ├ Title           : curl: Schannel TLS auto client session resumption 
-│                       │       ├ Description     : A flaw was found in curl. When configured with Secure
-│                       │       │                   Channel (Schannel), the native Microsoft Windows Transport
-│                       │       │                   Layer Security (TLS) implementation, curl fails to update
-│                       │       │                   session cache keys after client certificate selection is
-│                       │       │                   toggled. This behavior may cause improper session reuse,
-│                       │       │                   potentially leading to connection disruptions or a denial
-│                       │       │                   of service (DoS). 
+│                       │       ├ Description     : Using curl with Schannel, a TLS session resumption
+│                       │       │                   preserved the same cache
+│                       │       │                   key even after automatic client certificate selection was
+│                       │       │                   toggled. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115529 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-115529.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-115529 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-115529 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115529 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-115529.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-115529.json 
+│                       │       │                  ├ [3]: https://hackerone.com/reports/4136767 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115529 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-115529 
+│                       │       ├ PublishedDate   : 2026-12-20T20:26:39.87Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:26:39.87Z 
 │                       ├ [203] ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10730,24 +10885,26 @@
 │                       │       ├ Fingerprint     : sha256:742b4291b2eadd639761f405725f592a33ba11d7a2ad791bb707
 │                       │       │                   2d2d082e9cfe 
 │                       │       ├ Title           : curl: SCP upload failure ignored 
-│                       │       ├ Description     : A flaw was found in curl. An on-path attacker (a network
-│                       │       │                   attacker positioned between the client and server) can
-│                       │       │                   truncate a Secure Copy Protocol (SCP) file upload when curl
-│                       │       │                    uses the libssh2 backend. By prematurely terminating the
-│                       │       │                   transfer stream, the attacker causes curl to incorrectly
-│                       │       │                   report a successful upload, leading to undetected
-│                       │       │                   incomplete file transfers. 
+│                       │       ├ Description     : With the libssh2 backend, an on-path attacker who holds no
+│                       │       │                   keys can cut the
+│                       │       │                   end off an SCP upload while curl `-T` still exits 0 and
+│                       │       │                   `curl_easy_perform()`
+│                       │       │                   returns CURLE_OK, even with host key verification on. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ╭ redhat: 1 
 │                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124334 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
-│                       │                          ├ [3]: https://ubuntu.com/security/notices/USN-9886-1 
-│                       │                          ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124334 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-124334.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-124334.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23774 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124334 
+│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
+│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
+│                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
 │                       ├ [205] ╭ VulnerabilityID : CVE-2026-124335 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10765,23 +10922,24 @@
 │                       │       ├ Fingerprint     : sha256:adc6d42caa849945b39dcfc97fb4b37af853b788f302cc5e59c9
 │                       │       │                   bfdd03e61aae 
 │                       │       ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin - #683 
-│                       │       ├ Description     : A flaw was found in curl. A malicious web server can
-│                       │       │                   exploit this vulnerability to obtain sensitive proxy
-│                       │       │                   authentication credentials, such as a configured username
-│                       │       │                   and password, sent by a client. This issue occurs when curl
-│                       │       │                    connects to an HTTP/3 destination through an HTTP/2 proxy
-│                       │       │                   server. Successful exploitation results in information
-│                       │       │                   disclosure of proxy credentials to an untrusted remote
-│                       │       │                   server. 
+│                       │       ├ Description     : In Schannel builds of libcurl, multi-threaded applications
+│                       │       │                   that share the TLS
+│                       │       │                   session cache between threads can hit a heap
+│                       │       │                   use-after-free, and later a
+│                       │       │                   double free. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:L 
 │                       │       │                           ╰ V3Score : 3.7 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124335 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-124335.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-124335 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-124335 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-124335 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-124335.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-124335.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23785 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-124335 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-124335 
+│                       │       ├ PublishedDate   : 2026-12-20T20:38:31.52Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.52Z 
 │                       ├ [206] ╭ VulnerabilityID : CVE-2026-125701 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10799,23 +10957,24 @@
 │                       │       ├ Fingerprint     : sha256:30d1d6a10e89609f31bf2084bda067102f4ab329f6262cce9504
 │                       │       │                   c0918150b2e2 
 │                       │       ├ Title           : curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin 
-│                       │       ├ Description     : A flaw was found in curl. A malicious remote server can
-│                       │       │                   improperly receive the user name and password configured
-│                       │       │                   for a user's proxy server. This issue occurs when curl
-│                       │       │                   connects to an HTTPS destination using the HTTP/3 protocol
-│                       │       │                   through an HTTP/2 proxy. Consequently, an attacker
-│                       │       │                   controlling the destination server can obtain proxy
-│                       │       │                   authentication credentials, resulting in information
-│                       │       │                   disclosure. 
+│                       │       ├ Description     : A malicious HTTPS origin can unexpectedly receive the
+│                       │       │                   username and password a 
+│                       │       │                   curl user has configured for their HTTPS proxy. This only
+│                       │       │                   happens when curl
+│                       │       │                   reaches that origin over HTTP/3 through an HTTP/2 proxy. 
 │                       │       ├ Severity        : LOW 
 │                       │       ├ VendorSeverity   ─ redhat: 1 
 │                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:
 │                       │       │                           │           N/A:H 
 │                       │       │                           ╰ V3Score : 5.9 
-│                       │       ╰ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
-│                       │                          ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
-│                       │                          ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
-│                       │                          ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-125701 
+│                       │       │                  ├ [1]: https://curl.se/docs/CVE-2026-125701.html 
+│                       │       │                  ├ [2]: https://curl.se/docs/CVE-2026-125701.json 
+│                       │       │                  ├ [3]: https://github.com/curl/curl/issues/23802 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
+│                       │       ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
 │                       ├ [207] ╭ VulnerabilityID : CVE-2026-18924 
 │                       │       ├ PkgID           : libcurl-minimal@7.76.1-44.el9_9.1.x86_64 
 │                       │       ├ PkgName         : libcurl-minimal 
@@ -10916,7 +11075,8 @@
 │                       │       ├ Severity        : LOW 
 │                       │       ├ CweIDs           ╭ [0]: CWE-346 
 │                       │       │                  ╰ [1]: CWE-319 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
+│                       │       ├ VendorSeverity   ╭ amazon: 2 
+│                       │       │                  ├ azure : 2 
 │                       │       │                  ├ julia : 3 
 │                       │       │                  ├ nvd   : 3 
 │                       │       │                  ├ photon: 3 
@@ -16125,12 +16285,16 @@
 │                       │       │                   one, as required by RFC 6265 section 5.3. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-346 
-│                       │       ├ VendorSeverity   ╭ amazon: 2 
-│                       │       │                  ├ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
-│                       │       │                           │           L/A:N 
-│                       │       │                           ╰ V3Score : 5.3 
+│                       │       ├ VendorSeverity   ╭ amazon : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6.3 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                            │           :L/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/0
 │                       │       │                  │       9/24 
 │                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124249 
@@ -18873,12 +19037,16 @@
 │                       │       │                   one, as required by RFC 6265 section 5.3. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-346 
-│                       │       ├ VendorSeverity   ╭ amazon: 2 
-│                       │       │                  ├ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
-│                       │       │                           │           L/A:N 
-│                       │       │                           ╰ V3Score : 5.3 
+│                       │       ├ VendorSeverity   ╭ amazon : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6.3 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                            │           :L/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/0
 │                       │       │                  │       9/24 
 │                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124249 
@@ -21621,12 +21789,16 @@
 │                       │       │                   one, as required by RFC 6265 section 5.3. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-346 
-│                       │       ├ VendorSeverity   ╭ amazon: 2 
-│                       │       │                  ├ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
-│                       │       │                           │           L/A:N 
-│                       │       │                           ╰ V3Score : 5.3 
+│                       │       ├ VendorSeverity   ╭ amazon : 2 
+│                       │       │                  ├ bitnami: 2 
+│                       │       │                  ├ redhat : 2 
+│                       │       │                  ╰ ubuntu : 2 
+│                       │       ├ CVSS             ╭ bitnami ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:
+│                       │       │                  │         │            N/VI:L/VA:N/SC:N/SI:N/SA:N 
+│                       │       │                  │         ╰ V40Score : 6.3 
+│                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
+│                       │       │                            │           :L/A:N 
+│                       │       │                            ╰ V3Score : 5.3 
 │                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/0
 │                       │       │                  │       9/24 
 │                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124249 
