@@ -398,7 +398,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [9]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -439,7 +439,7 @@
 │                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [10] ╭ VulnerabilityID : CVE-2026-111878 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -478,7 +478,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [11] ╭ VulnerabilityID : CVE-2026-111952 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -521,7 +521,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [12] ╭ VulnerabilityID : CVE-2026-111954 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -569,7 +569,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [13] ╭ VulnerabilityID : CVE-2026-125700 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -608,7 +608,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
 │                       │      ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [14] ╭ VulnerabilityID : CVE-2026-111481 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -653,7 +653,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [15] ╭ VulnerabilityID : CVE-2026-111950 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -696,7 +696,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [16] ╭ VulnerabilityID : CVE-2026-111951 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -742,7 +742,7 @@
 │                       │      │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [17] ╭ VulnerabilityID : CVE-2026-124333 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -820,7 +820,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
 │                       │      ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [19] ╭ VulnerabilityID : CVE-2026-125701 
 │                       │      ├ PkgID           : curl@8.23.0-r0 
 │                       │      ├ PkgName         : curl 
@@ -857,7 +857,7 @@
 │                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
 │                       │      ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [20] ╭ VulnerabilityID : CVE-2026-111480 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -896,7 +896,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [21] ╭ VulnerabilityID : CVE-2026-111484 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -938,7 +938,7 @@
 │                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [22] ╭ VulnerabilityID : CVE-2026-111878 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -978,7 +978,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [23] ╭ VulnerabilityID : CVE-2026-111952 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1022,7 +1022,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [24] ╭ VulnerabilityID : CVE-2026-111954 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1071,7 +1071,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [25] ╭ VulnerabilityID : CVE-2026-125700 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1111,7 +1111,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
 │                       │      ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [26] ╭ VulnerabilityID : CVE-2026-111481 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1157,7 +1157,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
 │                       │      ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [27] ╭ VulnerabilityID : CVE-2026-111950 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1201,7 +1201,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [28] ╭ VulnerabilityID : CVE-2026-111951 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1248,7 +1248,7 @@
 │                       │      │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
 │                       │      ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [29] ╭ VulnerabilityID : CVE-2026-124333 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1328,7 +1328,7 @@
 │                       │      │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │      │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
 │                       │      ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [31] ╭ VulnerabilityID : CVE-2026-125701 
 │                       │      ├ PkgID           : libcurl@8.23.0-r0 
 │                       │      ├ PkgName         : libcurl 
@@ -1366,7 +1366,7 @@
 │                       │      │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │      │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
 │                       │      ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
-│                       │      ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
+│                       │      ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [32] ╭ VulnerabilityID : CVE-2026-124747 
 │                       │      ├ PkgID           : ssl_client@1.38.0-r9 
 │                       │      ├ PkgName         : ssl_client 
