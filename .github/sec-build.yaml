@@ -346,6 +346,8 @@
       Doing pause or unpause of a transfer from within the write callback could
        result in a heap use-after-free and potentially a double-free.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -362,7 +364,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111480
     PublishedDate: '2026-12-20T20:20:31.113Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:23.733Z'
   - VulnerabilityID: CVE-2026-111484
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -389,6 +391,8 @@
       handshake succeeds. This makes curl wrongly accept a staple with a forged
       signature, a stale 'good' staple and an 'unknown' staple.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-295
     VendorSeverity:
       redhat: 2
     CVSS:
@@ -403,7 +407,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
     - https://www.cve.org/CVERecord?id=CVE-2026-111484
     PublishedDate: '2026-12-20T20:20:32.103Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:24.45Z'
   - VulnerabilityID: CVE-2026-111878
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -428,6 +432,8 @@
       the libcurl multi interface when tearing down a connection that used an
       OpenSSL provider.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -444,7 +450,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111878
     PublishedDate: '2026-12-20T20:21:01.3Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.05Z'
   - VulnerabilityID: CVE-2026-111952
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -471,6 +477,8 @@
       leaving dangling references and causing a heap-use-after-free upon a
       subsequent connection shutdown.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -487,7 +495,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111952
     PublishedDate: '2026-12-20T20:21:08.813Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:43.103Z'
   - VulnerabilityID: CVE-2026-111954
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -519,6 +527,8 @@
       When a subsequent non-HTTP protocol transfer reuses the same handle, it might
       read already freed memory.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -535,7 +545,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111954
     PublishedDate: '2026-12-20T20:21:09.03Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:43.48Z'
   - VulnerabilityID: CVE-2026-125700
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -560,6 +570,8 @@
       first sent an email over SMTP or IMAP, the header list is cleared and then the
       curl handle is duplicated.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -576,7 +588,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-125700
     PublishedDate: '2026-12-20T20:40:15.417Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:14.507Z'
   - VulnerabilityID: CVE-2026-111481
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -604,6 +616,8 @@
       `--cookie` silently aborts parsing prematurely upon encountering the too long
       line, ignoring all subsequent valid cookies in the file.
     Severity: LOW
+    CweIDs:
+    - CWE-1284
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -620,7 +634,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111481
     PublishedDate: '2026-12-20T20:20:31.743Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:23.913Z'
   - VulnerabilityID: CVE-2026-111950
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -647,6 +661,8 @@
       backend, and TLS configuration, but it does not contain the URL scheme or
       application protocol family.
     Severity: LOW
+    CweIDs:
+    - CWE-295
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -663,7 +679,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111950
     PublishedDate: '2026-12-20T20:21:08.567Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.42Z'
   - VulnerabilityID: CVE-2026-111951
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -691,6 +707,8 @@
       but the file has already been truncated, violating its documented no-overwrite
       behavior.
     Severity: LOW
+    CweIDs:
+    - CWE-73
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -708,7 +726,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111951
     PublishedDate: '2026-12-20T20:21:08.667Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.583Z'
   - VulnerabilityID: CVE-2026-124333
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -767,6 +785,8 @@
       end off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`
       returns CURLE_OK, even with host key verification on.
     Severity: LOW
+    CweIDs:
+    - CWE-390
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -783,7 +803,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-124334
     PublishedDate: '2026-12-20T20:38:31.307Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:01.867Z'
   - VulnerabilityID: CVE-2026-125701
     PkgID: curl@8.23.0-r0
     PkgName: curl
@@ -808,6 +828,8 @@
       curl user has configured for their HTTPS proxy. This only happens when curl
       reaches that origin over HTTP/3 through an HTTP/2 proxy.
     Severity: LOW
+    CweIDs:
+    - CWE-200
     VendorSeverity:
       redhat: 1
     CVSS:
@@ -822,7 +844,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
     - https://www.cve.org/CVERecord?id=CVE-2026-125701
     PublishedDate: '2026-12-20T20:40:25.39Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:14.71Z'
   - VulnerabilityID: CVE-2026-111480
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -846,6 +868,8 @@
       Doing pause or unpause of a transfer from within the write callback could
        result in a heap use-after-free and potentially a double-free.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -862,7 +886,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111480
     PublishedDate: '2026-12-20T20:20:31.113Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:23.733Z'
   - VulnerabilityID: CVE-2026-111484
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -889,6 +913,8 @@
       handshake succeeds. This makes curl wrongly accept a staple with a forged
       signature, a stale 'good' staple and an 'unknown' staple.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-295
     VendorSeverity:
       redhat: 2
     CVSS:
@@ -903,7 +929,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
     - https://www.cve.org/CVERecord?id=CVE-2026-111484
     PublishedDate: '2026-12-20T20:20:32.103Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:24.45Z'
   - VulnerabilityID: CVE-2026-111878
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -928,6 +954,8 @@
       the libcurl multi interface when tearing down a connection that used an
       OpenSSL provider.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -944,7 +972,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111878
     PublishedDate: '2026-12-20T20:21:01.3Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.05Z'
   - VulnerabilityID: CVE-2026-111952
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -971,6 +999,8 @@
       leaving dangling references and causing a heap-use-after-free upon a
       subsequent connection shutdown.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -987,7 +1017,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111952
     PublishedDate: '2026-12-20T20:21:08.813Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:43.103Z'
   - VulnerabilityID: CVE-2026-111954
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1019,6 +1049,8 @@
       When a subsequent non-HTTP protocol transfer reuses the same handle, it might
       read already freed memory.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -1035,7 +1067,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111954
     PublishedDate: '2026-12-20T20:21:09.03Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:43.48Z'
   - VulnerabilityID: CVE-2026-125700
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1060,6 +1092,8 @@
       first sent an email over SMTP or IMAP, the header list is cleared and then the
       curl handle is duplicated.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-416
     VendorSeverity:
       redhat: 2
       ubuntu: 2
@@ -1076,7 +1110,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-125700
     PublishedDate: '2026-12-20T20:40:15.417Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:14.507Z'
   - VulnerabilityID: CVE-2026-111481
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1104,6 +1138,8 @@
       `--cookie` silently aborts parsing prematurely upon encountering the too long
       line, ignoring all subsequent valid cookies in the file.
     Severity: LOW
+    CweIDs:
+    - CWE-1284
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -1120,7 +1156,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111481
     PublishedDate: '2026-12-20T20:20:31.743Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T14:19:23.913Z'
   - VulnerabilityID: CVE-2026-111950
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1147,6 +1183,8 @@
       backend, and TLS configuration, but it does not contain the URL scheme or
       application protocol family.
     Severity: LOW
+    CweIDs:
+    - CWE-295
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -1163,7 +1201,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111950
     PublishedDate: '2026-12-20T20:21:08.567Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.42Z'
   - VulnerabilityID: CVE-2026-111951
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1191,6 +1229,8 @@
       but the file has already been truncated, violating its documented no-overwrite
       behavior.
     Severity: LOW
+    CweIDs:
+    - CWE-73
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -1208,7 +1248,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-111951
     PublishedDate: '2026-12-20T20:21:08.667Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:19:42.583Z'
   - VulnerabilityID: CVE-2026-124333
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1267,6 +1307,8 @@
       end off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`
       returns CURLE_OK, even with host key verification on.
     Severity: LOW
+    CweIDs:
+    - CWE-390
     VendorSeverity:
       redhat: 1
       ubuntu: 2
@@ -1283,7 +1325,7 @@
     - https://ubuntu.com/security/notices/USN-9886-1
     - https://www.cve.org/CVERecord?id=CVE-2026-124334
     PublishedDate: '2026-12-20T20:38:31.307Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:01.867Z'
   - VulnerabilityID: CVE-2026-125701
     PkgID: libcurl@8.23.0-r0
     PkgName: libcurl
@@ -1308,6 +1350,8 @@
       curl user has configured for their HTTPS proxy. This only happens when curl
       reaches that origin over HTTP/3 through an HTTP/2 proxy.
     Severity: LOW
+    CweIDs:
+    - CWE-200
     VendorSeverity:
       redhat: 1
     CVSS:
@@ -1322,7 +1366,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
     - https://www.cve.org/CVERecord?id=CVE-2026-125701
     PublishedDate: '2026-12-20T20:40:25.39Z'
-    LastModifiedDate: '2026-12-21T22:22:17.373Z'
+    LastModifiedDate: '2026-12-22T16:21:14.71Z'
   - VulnerabilityID: CVE-2026-124747
     PkgID: ssl_client@1.38.0-r9
     PkgName: ssl_client
