@@ -610,7 +610,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107494 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -665,8 +665,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -675,7 +675,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -770,7 +770,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124709 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -825,8 +825,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -834,7 +834,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -935,7 +935,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107496 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -990,8 +990,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -999,7 +999,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -1092,7 +1092,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.3 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-121482 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -1147,8 +1147,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -1157,7 +1157,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -1237,7 +1237,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84786 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -1292,8 +1292,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -1302,7 +1302,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -1381,7 +1381,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.4 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95691 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -1436,8 +1436,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -1445,7 +1445,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -1545,7 +1545,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 4.8 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95692 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -1600,8 +1600,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -1609,7 +1609,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -1722,7 +1722,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107493 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -1777,8 +1777,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -1786,7 +1786,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -1966,7 +1966,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84785 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2021,8 +2021,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -2030,7 +2030,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -2114,7 +2114,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88822 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2169,8 +2169,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -2178,7 +2178,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -2262,7 +2262,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88823 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2317,8 +2317,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -2326,7 +2326,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
@@ -2400,7 +2400,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107494 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2455,8 +2455,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -2465,7 +2465,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -2560,7 +2560,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124709 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2615,8 +2615,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -2624,7 +2624,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -2725,7 +2725,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107496 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2780,8 +2780,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -2789,7 +2789,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -2882,7 +2882,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.3 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-121482 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -2937,8 +2937,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -2947,7 +2947,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -3027,7 +3027,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84786 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3082,8 +3082,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -3092,7 +3092,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -3171,7 +3171,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.4 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95691 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3226,8 +3226,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -3235,7 +3235,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -3335,7 +3335,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 4.8 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95692 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3390,8 +3390,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -3399,7 +3399,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -3512,7 +3512,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107493 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3567,8 +3567,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -3576,7 +3576,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -3756,7 +3756,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84785 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3811,8 +3811,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -3820,7 +3820,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -3904,7 +3904,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88822 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -3959,8 +3959,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -3968,7 +3968,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -4052,7 +4052,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88823 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4107,8 +4107,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -4116,7 +4116,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
@@ -4190,7 +4190,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107494 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4245,8 +4245,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-9x26-7724-x23j 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/734c6cd7444
 │                       │      │                  │       bdbf589bfec917e47598c1b21ddd3 
@@ -4255,7 +4255,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/dec00b87a89
 │                       │      │                  │       e8f81cef0e50cbbecdfad4d377849 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33544 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-107494.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-107494 
@@ -4350,7 +4350,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 7.5 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-124709 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4405,8 +4405,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-v2xh-2vwr-xq7g 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/22291a6af12
 │                       │      │                  │       f158fbb13bfbd572a33dbdbf290d2 
@@ -4414,7 +4414,7 @@
 │                       │      │                  │       7e7994a6d86c7e862d71ad59c52c7 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f3acb0a3328
 │                       │      │                  │       046741479482c51cec815839e1b05 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-124709.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-124709 
@@ -4515,7 +4515,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107496 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4570,8 +4570,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-vv67-6crp-mvmp 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/36e15b618de
 │                       │      │                  │       cdff1b116eead6747718e6e729ad2 
@@ -4579,7 +4579,7 @@
 │                       │      │                  │       bf5a047bc1c4faef65f80f7987366 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/a8531368ddb
 │                       │      │                  │       1f86d2a2782a8b693926bb67b59e7 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107496.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107496 
@@ -4672,7 +4672,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.3 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-121482 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4727,8 +4727,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-frqh-hqg8-j36v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/14a9f9ad6e8
 │                       │      │                  │       a17437fb75545f33e4fc56e9d41f6 
@@ -4737,7 +4737,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c37874e29c4
 │                       │      │                  │       3e86f5ed94d02275f1c31cf68afb3 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33546 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-121482.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-121482 
@@ -4817,7 +4817,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:H 
 │                       │      │                           ╰ V3Score : 5.9 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84786 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -4872,8 +4872,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-fwhc-6r4g-7gqw 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1ad851363d5
 │                       │      │                  │       b8588b0d40edcc045fd633e93f0c2 
@@ -4882,7 +4882,7 @@
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fecc9ee387f
 │                       │      │                  │       3be48afdaced3aeef243dc1566aab 
 │                       │      │                  ├ [48]: https://github.com/openssl/openssl/pull/33634 
-│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [49]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [50]: https://linux.oracle.com/cve/CVE-2026-84786.html 
 │                       │      │                  ├ [51]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [52]: https://nvd.nist.gov/vuln/detail/CVE-2026-84786 
@@ -4961,7 +4961,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 5.4 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95691 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5016,8 +5016,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-q8c3-jq6j-fc5f 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/dd90ceb99a3
 │                       │      │                  │       c2ddba336bb4a00be9ebabd84c2a1 
@@ -5025,7 +5025,7 @@
 │                       │      │                  │       989b29db5a3d7efdb4c285deaf386 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/f6244675833
 │                       │      │                  │       e097c2429a40d1b206d95385bd42f 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95691.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95691 
@@ -5125,7 +5125,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 4.8 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-95692 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5180,8 +5180,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-529p-7xq5-2rq6 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/257a3427aa0
 │                       │      │                  │       ef8d9dd2ef5b3e2d1c021a221b116 
@@ -5189,7 +5189,7 @@
 │                       │      │                  │       d145cf870868b3d288a23822cb776 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/70a47ac78b6
 │                       │      │                  │       f3be1b22fb1551bd0bfcff4f29613 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-95692.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-95692 
@@ -5302,7 +5302,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107493 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5357,8 +5357,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-jvvm-vvmf-jf3r 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/0486dfadfec
 │                       │      │                  │       558e1808f59d35a8d79e541c4e7d7 
@@ -5366,7 +5366,7 @@
 │                       │      │                  │       60755b5494a6870922b7c6cdd7dd8 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/c8f6d04f8e6
 │                       │      │                  │       d40b1bf83334e4a2ec9daf5943a3d 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-107493.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-107493 
@@ -5546,7 +5546,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
 │                       │      │                           │           /A:L 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-84785 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5601,8 +5601,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-p7pj-vwgw-498c 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/05bfccf6818
 │                       │      │                  │       4665b989dc7001fc5f1f885f84194 
@@ -5610,7 +5610,7 @@
 │                       │      │                  │       881365881596231ea6f88e7d27c6e 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/fead004f52d
 │                       │      │                  │       6e5efffa62019ea451218c0aa79e9 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-84785.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-84785 
@@ -5694,7 +5694,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88822 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5749,8 +5749,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-m2vh-6qf5-47p9 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/1a73dc590cb
 │                       │      │                  │       ad62d6f0329ea4779eadaa8d8fd75 
@@ -5758,7 +5758,7 @@
 │                       │      │                  │       401e7b777640050b5257ed2a70e88 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/911eee8eb75
 │                       │      │                  │       50b95a206f1ad8cbdb986098982f3 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88822.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88822 
@@ -5842,7 +5842,7 @@
 │                       │      │                  ╰ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L
 │                       │      │                           │           /A:N 
 │                       │      │                           ╰ V3Score : 3.7 
-│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111468 
+│                       │      ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:111466 
 │                       │      │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-88823 
 │                       │      │                  ├ [2] : https://bugzilla.redhat.com/2570341 
 │                       │      │                  ├ [3] : https://bugzilla.redhat.com/2570545 
@@ -5897,8 +5897,8 @@
 │                       │      │                  │       26-95691 
 │                       │      │                  ├ [41]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-95692 
-│                       │      │                  ├ [42]: https://errata.almalinux.org/10/ALSA-2026-111468.html 
-│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111468 
+│                       │      │                  ├ [42]: https://errata.almalinux.org/9/ALSA-2026-111466.html 
+│                       │      │                  ├ [43]: https://errata.rockylinux.org/RLSA-2026:111466 
 │                       │      │                  ├ [44]: https://github.com/advisories/GHSA-mwpv-32cf-mj9v 
 │                       │      │                  ├ [45]: https://github.com/openssl/openssl/commit/159e1de0c44
 │                       │      │                  │       8d7b9f09ad768c8e141def4aa1eb4 
@@ -5906,7 +5906,7 @@
 │                       │      │                  │       b5bfe00b32f8b5c74f73c5773c682 
 │                       │      │                  ├ [47]: https://github.com/openssl/openssl/commit/6747b1a2788
 │                       │      │                  │       16dd7db46438040a70b0b5e5e0a90 
-│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289828 
+│                       │      │                  ├ [48]: https://issues.redhat.com/browse/RHEL-289840 
 │                       │      │                  ├ [49]: https://linux.oracle.com/cve/CVE-2026-88823.html 
 │                       │      │                  ├ [50]: https://linux.oracle.com/errata/ELSA-2026-500758.html 
 │                       │      │                  ├ [51]: https://nvd.nist.gov/vuln/detail/CVE-2026-88823 
